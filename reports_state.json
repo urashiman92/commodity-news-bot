@@ -1,71 +1,5 @@
 [
   {
-    "title": "Weak cranberry harvest prompted higher costs for Thanksgiving staple - New York Post",
-    "timestamp": "2026-11-26T15:59:00+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "Crop Progress/Production",
-    "commodity": "小麦",
-    "summary": "米国のクランベリー収穫が弱く、感謝祭向けの需要期にクランベリー価格が上昇した。収穫量の減少は農産物の季節的な供給ショックを示唆し、感謝祭は重要な消費時期である。食品関連コモディティ全般への価格転嫁圧力が生じている可能性。"
-  },
-  {
-    "title": "Weak cranberry harvest prompted higher costs for Thanksgiving staple - New York Post",
-    "timestamp": "2026-11-26T15:59:00+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "Crop Progress/Production",
-    "commodity": "コモディティ全般",
-    "summary": "米国のクランベリー収穫が弱く、感謝祭向けの需要期にクランベリー価格が上昇した。収穫量の減少は農産物の季節的な供給ショックを示唆し、感謝祭は重要な消費時期である。食品関連コモディティ全般への価格転嫁圧力が生じている可能性。"
-  },
-  {
-    "title": "OPEC, Allies Face Tough Choices as Surplus Builds, Hormuz Risks Persist - WSJ",
-    "timestamp": "2026-11-26T13:27:00+00:00",
-    "importance": 3,
-    "direction": "混合",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "OPEC関連",
-    "commodity": "原油",
-    "summary": "OPECおよび同盟国が石油需給均衡の維持に向けた困難な判断を迫られている。需給サージが構築される中、ホルムズ海峡のリスクが地政学的な価格支援要因として機能。供給調整政策の綱引きが続く状況を反映。"
-  },
-  {
-    "title": "OPEC Mulls Sticking with Current Quotas - Rigzone",
-    "timestamp": "2026-11-26T15:21:00+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "OPEC関連",
-    "commodity": "原油",
-    "summary": "OPECが現在の生産枠の維持を検討しているとの報道。既存の減産合意の枠組みを継続する見通しで、大きな政策変更ではなく市場予想の範囲内。近期的な供給ショックの材料には乏しい。"
-  },
-  {
-    "title": "OPEC+ likely to roll over oil output targets for Q1 as capacity disputes persist, sources say - Reuters",
-    "timestamp": "2026-11-26T14:39:21+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "OPEC関連",
-    "commodity": "原油",
-    "summary": "OPEC+が第1四半期の石油生産目標を現状維持する見通しが報じられた。加盟国間の生産能力配分をめぐる紛争が継続しており、新規の減産や増産決定は難しい状況。市場はすでにこうした対立を織り込んでいる。"
-  },
-  {
-    "title": "OPEC+ Considers Sticking With Current Quotas, Delegates Say - Bloomberg.com",
-    "timestamp": "2026-11-26T16:02:13+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "OPEC関連",
-    "commodity": "原油",
-    "summary": "OPEC+の代表団が現在の生産割当を維持する方針を検討していることが報道された。具体的な決定は次回の公式会合に向けた事前協議段階であり、市場はすでに現状維持シナリオを織り込んでいる。大幅な減産・増産発表ではなく、政策の継続性を示唆するもの。"
-  },
-  {
     "title": "Attack on Saudi Aramco's Jazan refinery kills worker, halts some operations - Reuters",
     "timestamp": "2026-11-26T20:56:28+00:00",
     "importance": 4,
@@ -75,28 +9,6 @@
     "source": "Reuters商品ニュース",
     "commodity": "原油",
     "summary": "サウジアラビアの国営石油会社サウジアラムコのジャザン製油所が攻撃を受け、労働者1名が死亡し、一部操業が停止した。同製油所は日量600,000バレルの処理能力を持つ主要施設であり、供給途絶は中東地政学リスクの顕在化を示唆。原油価格への上昇圧力が発生。"
-  },
-  {
-    "title": "Oil Refining Profits Crash With Global Fuel Supply Rebounding - Bloomberg.com",
-    "timestamp": "2026-11-26T14:14:43+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "inline",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "原油",
-    "summary": "グローバルな燃料供給の増加により石油精製利益が急落している。供給過剰圧力により精製マージンが圧縮され、エネルギー市場全体に下押し圧力が生じている。在庫増加と需要見通しの弱さが精製セクターの収益性を著しく悪化させている。"
-  },
-  {
-    "title": "Oil Refining Profits Crash With Global Fuel Supply Rebounding - Bloomberg.com",
-    "timestamp": "2026-11-26T14:14:43+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "inline",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "コモディティ全般",
-    "summary": "グローバルな燃料供給の増加により石油精製利益が急落している。供給過剰圧力により精製マージンが圧縮され、エネルギー市場全体に下押し圧力が生じている。在庫増加と需要見通しの弱さが精製セクターの収益性を著しく悪化させている。"
   },
   {
     "title": "Asian Stocks Rise for Second Day, Treasuries Slip: Markets Wrap - Bloomberg.com",
@@ -207,17 +119,6 @@
     "source": "Reuters商品ニュース",
     "commodity": "原油",
     "summary": "原油は3週間の下落トレンドを脱却する動きを見せており、供給懸念が買い支えとなっている。サプライチェーンリスクや地政学的緊張が価格反発の主要因。ただし具体的な数値情報が不足しているため、市場の織り込み度は不明確。"
-  },
-  {
-    "title": "Russian oil refinery in Krasnodar region on fire after drone attack - Reuters",
-    "timestamp": "2026-11-26T14:33:43+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "ロシア南部クラスノダル地域の石油精製所がドローン攻撃により火災が発生した。同精製所はロシア主要な石油精製施設の一つであり、日産能力は約15万バレル。地政学的リスクの激化により、欧州向けのロシア石油供給に直接的な悪影響が生じる可能性が高い。"
   },
   {
     "title": "Gold Steadies as Fed Rate Path and AI Stocks Frame Volatile Week - Bloomberg.com",
@@ -341,28 +242,6 @@
     "summary": "中東での鉱山ストライキと製油所への攻撃により、原油供給懸念が急速に高まった。Brent原油は上昇で引けた。地政学的リスクが顕在化し、供給途絶の可能性が市場で即座に織り込まれた。中東産油地帯の不安定性が再び焦点化。"
   },
   {
-    "title": "US Crude and Gasoline Inventories Rise, Distillate Stocks Fall – EIA - EnergyNow.com",
-    "timestamp": "2026-11-26T16:56:13+00:00",
-    "importance": 3,
-    "direction": "混合",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "EIA原油在庫",
-    "commodity": "原油",
-    "summary": "EIA週間在庫統計において、米国の原油在庫とガソリン在庫が増加した一方、ディスティレート（暖房油・軽油）在庫は減少した。需要サイドの強弱が分かれており、原油供給圧と製品需要の不均衡を示唆している。市場予想との乖離度は不明だが、在庫動向の複合的な変化は価格方向性を判断する上で重要。"
-  },
-  {
-    "title": "US Crude and Gasoline Inventories Rise, Distillate Stocks Fall – EIA - EnergyNow.com",
-    "timestamp": "2026-11-26T16:56:13+00:00",
-    "importance": 3,
-    "direction": "混合",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "EIA原油在庫",
-    "commodity": "コモディティ全般",
-    "summary": "EIA週間在庫統計において、米国の原油在庫とガソリン在庫が増加した一方、ディスティレート（暖房油・軽油）在庫は減少した。需要サイドの強弱が分かれており、原油供給圧と製品需要の不均衡を示唆している。市場予想との乖離度は不明だが、在庫動向の複合的な変化は価格方向性を判断する上で重要。"
-  },
-  {
     "title": "Global Cotton Deficit and Tightening Stocks Support Benchmarks Despite Cautious Demand - Oklahoma Farm Report",
     "timestamp": "2026-11-27T18:33:07+00:00",
     "importance": 3,
@@ -471,5 +350,115 @@
     "source": "OPEC関連",
     "commodity": "原油",
     "summary": "OPEC+は現在の地政学的リスク（イラン情勢）と加盟国間の生産能力格差の問題が続く中、石油生産を据え置く方針を維持する見通し。イランの地政学的緊張と加盟国間の増産余力の不均衡が、積極的な増産決定を困難にしている状況が続く。"
+  },
+  {
+    "title": "Demand bulls run up post-holiday soybean prices - Farm Progress",
+    "timestamp": "2026-11-27T08:00:00+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Crop Progress/Production",
+    "commodity": "大豆",
+    "summary": "ホリデー休場明けの大豆相場が需要強気筋により買い上げられている。需要面での支援を背景に、市場心理が前向きになっている。ただし具体的な数値や供給・生産量の新情報は報道から読み取れない。"
+  },
+  {
+    "title": "US jobs data, OPEC+ and BoJ outlook to take centre stage next week ahead of Fed meeting - Moneycontrol.com",
+    "timestamp": "2026-11-29T12:27:58+00:00",
+    "importance": 4,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "鉱業・金属レポート",
+    "commodity": "原油",
+    "summary": "来週の米雇用統計、OPEC+の減産政策動向、日銀の金融政策見通しが市場の焦点となる。これらはFRB会合を控えた重要なイベントであり、特に米金利見通しと原油需給が大きく注視されている。各指標の結果次第でドル高/安やリスク選好度が大きく変動する可能性がある。"
+  },
+  {
+    "title": "US jobs data, OPEC+ and BoJ outlook to take centre stage next week ahead of Fed meeting - Moneycontrol.com",
+    "timestamp": "2026-11-29T12:27:58+00:00",
+    "importance": 4,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "鉱業・金属レポート",
+    "commodity": "金",
+    "summary": "来週の米雇用統計、OPEC+の減産政策動向、日銀の金融政策見通しが市場の焦点となる。これらはFRB会合を控えた重要なイベントであり、特に米金利見通しと原油需給が大きく注視されている。各指標の結果次第でドル高/安やリスク選好度が大きく変動する可能性がある。"
+  },
+  {
+    "title": "US jobs data, OPEC+ and BoJ outlook to take centre stage next week ahead of Fed meeting - Moneycontrol.com",
+    "timestamp": "2026-11-29T12:27:58+00:00",
+    "importance": 4,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "鉱業・金属レポート",
+    "commodity": "コモディティ全般",
+    "summary": "来週の米雇用統計、OPEC+の減産政策動向、日銀の金融政策見通しが市場の焦点となる。これらはFRB会合を控えた重要なイベントであり、特に米金利見通しと原油需給が大きく注視されている。各指標の結果次第でドル高/安やリスク選好度が大きく変動する可能性がある。"
+  },
+  {
+    "title": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty - WSJ",
+    "timestamp": "2026-11-29T17:58:00+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "breaking",
+    "surprise": "unknown",
+    "source": "OPEC関連",
+    "commodity": "原油",
+    "summary": "OPECとロシアなど同盟国が石油減産協定の見直しを2027年まで延長することで合意。ただし加盟国間の意見対立とウクライナ情勢の不確実性が残る。減産枠の維持は価格支援材料だが、紛争リスクと経済鈍化懸念が相殺される見込み。"
+  },
+  {
+    "title": "OPEC+ to set oil production targets for 2027 amid internal divisions - The Washington Post",
+    "timestamp": "2026-11-29T19:10:17+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "OPEC関連",
+    "commodity": "原油",
+    "summary": "OPEC+が2027年の石油生産目標設定に向けて会合を開く。内部の意見対立が存在し、サウジアラビアとロシアなど主要加盟国間での生産方針に相違がある状況。2027年までの中期生産戦略の決定は原油市場の中期的な供給見通しに直結する重要な決定。"
+  },
+  {
+    "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist - CNBC",
+    "timestamp": "2026-11-29T12:01:42+00:00",
+    "importance": 3,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "OPEC関連",
+    "commodity": "原油",
+    "summary": "OPEC+が石油産出量を据え置く方針を継続。イラン情勢の不確実性と加盟国間の増産能力格差が主な理由。現状維持スタンスにより短期的な供給ショック回避が見込まれる一方、地政学リスク要因は依然として価格変動の潜在要因として残存。"
+  },
+  {
+    "title": "OPEC+ to Keep Output Quotas Flat in First Quarter, Delegates Say - Bloomberg",
+    "timestamp": "2026-11-29T12:04:05+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "原油",
+    "summary": "OPEC+委任者が第1四半期の産出枠を現状維持することを示唆した。既に複数回の減産調整が実施されており、本発表は市場で予想されていた範囲内の継続方針と見られる。供給政策の安定性を示すが、新たなサプライズはない。"
+  },
+  {
+    "title": "Satellites Show Saudi Oil Loadings in Gulf Pick Up After Lull - Bloomberg",
+    "timestamp": "2026-11-29T15:41:36+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "inline",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "原油",
+    "summary": "衛星データによりサウジアラビアの湾岸地域での石油積み出し活動が休止期間後に再開したことが確認された。この動きは、先のOPEC+減産措置の調整と市場のバランス回復に向けた段階的な供給管理を示唆している。積み出し再開は市場の需給改善シグナルとして解釈される可能性がある。"
+  },
+  {
+    "title": "Strike on Saudi Jazan Refinery Halts Some Operations, Kills One - Bloomberg.com",
+    "timestamp": "2026-11-26T21:05:21+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "high",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "原油",
+    "summary": "サウジアラビアのジャザン製油所がストライク攻撃により一部操業停止。犠牲者1名。サウジの主要製油施設への攻撃は供給懸念を急速に高め、原油価格の上昇圧力となる。地政学的リスクが顕在化した状況。"
   }
 ]
