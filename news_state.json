@@ -1,82 +1,5 @@
 [
   {
-    "title": "金価格が3,500ドルの防衛ラインを割り込む インフレ鈍化見えず、利上げの影が覆う 今年高値から約4割下落 - BigGo ファイナンス",
-    "timestamp": "2026-11-26T02:05:00+00:00",
-    "importance": 4,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "金価格が3,500ドルを割り込み、年初来高値から約4割下落。インフレの鈍化が見られず、米国の利上げ継続圧力が金の重しになっている。実質金利の上昇が金需要を減少させている。"
-  },
-  {
-    "title": "本日（11月26日）の金価格：全般的に下落。 - Vietnam.vn",
-    "timestamp": "2026-11-26T02:31:01+00:00",
-    "importance": 2,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "11月26日の金価格が全般的に下落した。具体的な下落要因や下落幅については記事から特定できない。日次の価格変動に関する定型的な報道。"
-  },
-  {
-    "title": "世界の原油価格が急騰、国内のガソリン価格は本日午後調整された。 - Vietnam.vn",
-    "timestamp": "2026-11-26T02:12:28+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "世界的な原油価格の急騰を受けて、ベトナムが国内ガソリン価格を調整した。国際原油市場における価格上昇が各国の国内エネルギー価格に波及している。"
-  },
-  {
-    "title": "住友鉱など金関連株が大幅反発、金価格の下げ止まりを好感 - 株探",
-    "timestamp": "2026-11-26T04:46:00+00:00",
-    "importance": 2,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "金価格が下げ止まりを見せたことで、金鉱山関連株（住友鉱など）が買い直された。金の技術的リバウンドに伴う株価の反応。"
-  },
-  {
-    "title": "底値買い資金とアルゴリズム取引の共振により、金価格は下げた後に反発し、V字型の大幅な変動を示しました。 - Moomoo",
-    "timestamp": "2026-11-26T09:31:44+00:00",
-    "importance": 2,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "金価格がV字型の値動きを示し、売却後に底値買い資金とアルゴリズム取引によって反発した。技術的な取引要因による短期的な変動であり、ファンダメンタルズ的な支援要因は明記されていない。"
-  },
-  {
-    "title": "AI金採掘が金価格の将来に与える影響とは - EBC Financial Group",
-    "timestamp": "2026-11-26T07:34:00+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "AI技術を活用した金採掘効率の向上が進行中。採掘量増加による供給圧力が金価格に下押し圧力をもたらす可能性。長期的な金市場構造への影響を検討する時間軸が必要。"
-  },
-  {
-    "title": "金価格が節目の3500ドル割れ、今後の見通しを専門家が解説―中国メディア - ｄメニューニュース",
-    "timestamp": "2026-11-26T03:00:00+00:00",
-    "importance": 2,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "金価格が心理的節目の3500ドルを割れた。中国メディアが専門家による今後の見通しを解説している。既に発生した価格推移に対する事後的な分析記事。"
-  },
-  {
     "title": "本日午後（11月26日）、金価格：SJCの金地金と金指輪が急騰。 - Vietnam.vn",
     "timestamp": "2026-11-26T11:22:27+00:00",
     "importance": 2,
@@ -86,28 +9,6 @@
     "source": "Google News",
     "commodity": "金",
     "summary": "ベトナムのSJC金地金と金指輪が11月26日午後に急騰。ローカル市場での短期的な価格変動を報じる地域ニュース。グローバル金市場への直接的な影響は限定的。"
-  },
-  {
-    "title": "原油先物続伸、サウジ製油所攻撃やホルムズ海峡の機雷巡る懸念で - Reuters",
-    "timestamp": "2026-11-26T03:37:00+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "サウジアラビアの製油所攻撃とホルムズ海峡の機雷懸念により、原油先物が続伸している。中東の地政学的リスクが供給途絶への不安を喚起している。"
-  },
-  {
-    "title": "灯油価格が8週連続値上がり…来週も値上がり予想 原油価格が下がるも政府補助金の縮小が要因 秋田 - 日テレNEWS NNN",
-    "timestamp": "2026-11-26T09:00:00+00:00",
-    "importance": 2,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "秋田地域で灯油価格が8週連続で値上がり、来週も上昇予想。原油価格は下落しているものの、政府補助金の縮小が価格上昇の主因。地域的な小売価格動向の報道。"
   },
   {
     "title": "原油は方向感欠く展開、ブレント95ドル未満－戦闘続き輸出減の見方も - Bloomberg.com",
@@ -130,94 +31,6 @@
     "source": "Google News",
     "commodity": "原油",
     "summary": "WTI原油先物が84ドル台前半で強含みで推移している。具体的な材料や値動きの根拠については記事概要では不明。相場の振り返り・観測レベルのニュース。"
-  },
-  {
-    "title": "原油先物続伸、サウジ製油所攻撃やホルムズ海峡の機雷巡る懸念で - ニューズウィーク日本版",
-    "timestamp": "2026-11-26T03:37:00+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "サウジアラビアの製油所への攻撃やホルムズ海峡の機雷懸念により、原油先物が上昇。中東地政学リスクの顕在化が価格を押し上げている。供給途絶への不安が相場を支配。"
-  },
-  {
-    "title": "原油価格が今年3度20％急落 第4波の可能性は - BeInCrypto",
-    "timestamp": "2026-11-26T06:11:13+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "原油価格が今年3度目の20%急落を記録し、第4波の可能性を指摘する分析記事。急落を繰り返す相場が継続的な下押し圧力を示唆している。"
-  },
-  {
-    "title": "道内灯油価格 １リットル１６０．２円に再び上昇 原油価格は値下がり（テレビ北海道） - Yahoo!ニュース",
-    "timestamp": "2026-11-26T09:32:22+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "北海道の灯油小売価格が160.2円/Lに上昇した。しかし国際原油価格は値下がり中である。価格上昇と原油下落の乖離は、流通マージンや地域需給要因を反映している。"
-  },
-  {
-    "title": "湾岸地域における供給リスクの高まりを受け、原油価格は上昇を続けている。 - Vietnam.vn",
-    "timestamp": "2026-11-26T09:05:54+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "湾岸地域の供給リスク高まりを背景に原油価格が上昇している。地政学的緊張が継続する中での価格上昇トレンドを報じたもの。既に織り込まれている構造的な懸念の繰り返し報道。"
-  },
-  {
-    "title": "【納豆サミット】27年大豆コストは高値推移、米国産は代替不可能－朋和商事（食品産業新聞社ニュースWEB） - Yahoo!ニュース",
-    "timestamp": "2026-11-26T02:38:43+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "大豆",
-    "summary": "2027年の大豆コストは高値推移が継続する見通し。国産大豆（納豆用）は米国産での代替が困難であり、調達コスト圧力が継続。業界関係者の認識共有に関する業界イベントでの発言。"
-  },
-  {
-    "title": "【納豆サミット】27年大豆コストは高値推移、米国産は代替不可能－朋和商事 - ニコニコニュース",
-    "timestamp": "2026-11-26T02:39:23+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "大豆",
-    "summary": "2027年の大豆コストは引き続き高値で推移する見通し。米国産大豆での代替は難しく、国内納豆産業にとってコスト圧力が継続する。納豆サミットでの業界関係者からの指摘。"
-  },
-  {
-    "title": "銅価格が最高値から急落…「ドクターカッパー」からのアメリカ経済への警告か（海外） (BUSINESS INSIDER JAPAN) - Yahoo!ニュース",
-    "timestamp": "2026-11-26T02:10:02+00:00",
-    "importance": 4,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "銅",
-    "summary": "銅価格が最高値から急落。銅は「ドクターカッパー」と呼ばれ、経済先行指標として認識されている。急落はアメリカ経済減速の警告信号となる可能性がある。"
-  },
-  {
-    "title": "銅建値が9カ月ぶりに200万円割れ、AI投資警戒とドル高で急落 - BigGo ファイナンス",
-    "timestamp": "2026-11-26T05:35:00+00:00",
-    "importance": 4,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "銅",
-    "summary": "銅建値が9ヶ月ぶりに200万円を割れた。AI投資警戒とドル高が主要な下落要因。景気減速懸念と強気ポジションの巻き戻しが進行中。"
   },
   {
     "title": "NEXT NOTES 金先物 ダブル・ブル ETN【2036】：株価・株式情報 - Yahoo!ファイナンス",
@@ -262,17 +75,6 @@
     "source": "Google News",
     "commodity": "金",
     "summary": "世界的な金価格への下押し圧力が高まっているという解説記事。具体的な要因の詳細は記事本文が必要だが、コモディティ市場の景気見通しやドル高、金利上昇など複数の圧力が存在。"
-  },
-  {
-    "title": "ドル高でスポット金が下落、米金先物は上昇 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-    "timestamp": "2026-11-26T03:20:00+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "ドル高によりスポット金は下落したが、米金先物は上昇する相反する動きが発生。ドル建て金の価格低下とポジション調整による先物買いが同時進行。通常の市場メカニズムの範囲内の値動き。"
   },
   {
     "title": "フーシ派、サウジ最大の製油所を攻撃したと主張 ブレント原油は1バレル96.57ドルで引け - BigGo ファイナンス",
@@ -328,17 +130,6 @@
     "source": "Google News",
     "commodity": "銅",
     "summary": "AI関連株の回復に伴い銅価格が反発。亜鉛も1月以来の最大上昇を記録。リスク資産への買い戻しが金属市場に波及。"
-  },
-  {
-    "title": "銅建値200万円割れ 鉛35万1000円 亜鉛62万5000円（日刊産業新聞） - Yahoo!ニュース",
-    "timestamp": "2026-11-26T05:09:05+00:00",
-    "importance": 2,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "銅",
-    "summary": "銅が200万円を割り込み、鉛・亜鉛も軟調で推移している。ベースメタル全般の価格下落を示す市場レポート。景気減速懸念や需要低迷の継続を反映した動き。"
   },
   {
     "title": "ドル高が買い意欲を抑制、金現物は取引中に下落 11月は3カ月連続で6％超の下落か - BigGo ファイナンス",
@@ -1142,5 +933,137 @@
     "source": "Google News",
     "commodity": "原油",
     "summary": "ブレント原油が1カ月で高値から20%下落し、価格のピーク到来の可能性が指摘されている。2027年のトレンド分析と将来予測についての解説記事。"
+  },
+  {
+    "title": "インドネシアのアンタム金地金価格（2026年11月28日）：ログム・ムリアで1グラム251万ルピア、ペガダイアンで255万ルピア - BigGo ファイナンス",
+    "timestamp": "2026-11-28T23:05:00+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "インドネシアの国営金地金販売業者アンタムの金価格情報を報道。ログム・ムリアで251万ルピア/g、ペガダイアンで255万ルピア/g。単なる日次価格の事実報道。"
+  },
+  {
+    "title": "本日の金価格（11月29日正午）：変動なし - Vietnam.vn",
+    "timestamp": "2026-11-29T06:45:54+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "11月29日正午時点で金価格に変動がないというベトナムからの報道。市場環境に特段の変化がない状況を示唆している。短期的な価格動向の単なる観測記事。"
+  },
+  {
+    "title": "来週の金価格について懸念がある。 - Vietnam.vn",
+    "timestamp": "2026-11-29T04:09:58+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "ベトナムのメディアが来週の金価格について懸念を表明するコメンタリー。具体的な下落要因や根拠は不明だが、短期的な調整圧力がある可能性を示唆。"
+  },
+  {
+    "title": "来週の金価格：変動の激しい1週間を経て、専門家はどのような予測を立てるのか？ - Vietnam.vn",
+    "timestamp": "2026-11-29T05:11:34+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "先週の金価格変動を受けて、専門家が来週の見通しを述べる解説記事。具体的な新規材料や数値予想は不明。市場の振り返りと観測に過ぎない。"
+  },
+  {
+    "title": "力強い週間回復後の金価格予測。 - Vietnam.vn",
+    "timestamp": "2026-11-29T05:33:57+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "金価格が週間で回復した後の予測に関する解説記事。過去のパフォーマンス振り返りと将来見通しについての論評と推測される。具体的なカタリストや新規情報は含まれていない。"
+  },
+  {
+    "title": "世界の金価格は15カ月ぶりの安値から回復し、1オンスあたり3,653ドルとなったが、来週の見通しはまちまちだ。 - Vietnam.vn",
+    "timestamp": "2026-11-29T05:57:45+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "金価格が15カ月ぶりの安値から回復し、1オンスあたり3,653ドルまで上昇した。来週の見通しは不透明で、方向感が定まっていない状況。技術的なリバウンド局面を示唆している。"
+  },
+  {
+    "title": "金価格は3,600ドル台を回復したばかりだが、来週も上昇を続けるのか、それとも反転して下落するのか？ - Vietnam.vn",
+    "timestamp": "2026-11-29T01:30:44+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "金価格が3,600ドル台を回復した直後の相場展開について、アナリストの見方を提示している。来週以降の上昇継続か反転下落かを問う観測記事。"
+  },
+  {
+    "title": "来週の金価格：回復は続くのか？ - Vietnam.vn",
+    "timestamp": "2026-11-29T01:16:43+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "来週の金価格動向について、回復が継続するかを問う解説記事。具体的な材料や予測内容は提示されていない。金市場の短期的な技術的分析や相場観測と推察される。"
+  },
+  {
+    "title": "世界の原油価格が落ち着き、ベトナム国内は次回調整期も続落予想 - BigGo ファイナンス",
+    "timestamp": "2026-11-29T00:55:00+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "世界の原油価格が落ち着いた動きを示しており、ベトナム国内の次回価格調整でも続落が予想されている。すでに織り込まれた市場観測の報道。"
+  },
+  {
+    "title": "本日（11月29日）の原油価格：ブレント原油は1バレル95ドルを突破。OPECプラスの決定を待つ状況。 - Vietnam.vn",
+    "timestamp": "2026-11-29T01:10:47+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "ブレント原油が1バレル95ドルを突破した。OPECプラスの今後の決定が価格動向の重要な注視点となっている。現在のところ既知の材料の範囲内での展開と見られる。"
+  },
+  {
+    "title": "市場最新情報（11月29日）：原油価格、3週連続の下落に終止符 | NewZMoney - Vietnam.vn",
+    "timestamp": "2026-11-29T04:12:24+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "原油価格が3週連続の下落トレンドから反転、上昇に転じた。市場心理の改善やテクニカルリバウンドの可能性。短期的な値動きの転換点の報告。"
+  },
+  {
+    "title": "世界的な人工知能(AI)ブームが日本の紳士を脅かしている。 AIによる需要急増とデータセンター建設、電気自動車普及拡大などで銅価格が高騰すると、泥棒たちが神社にある銅瓦を剥がしていく事件が発生している.. - 매일경제",
+    "timestamp": "2026-11-29T03:14:42+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "銅",
+    "summary": "AI・データセンター・EV需要による銅価格高騰が社会問題化し、神社の銅瓦盗難事件が多発している。銅需要の強気見通しを裏付ける事例だが、市場への新規情報ではない。"
   }
 ]
