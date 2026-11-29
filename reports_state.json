@@ -1,16 +1,5 @@
 [
   {
-    "title": "WTI Crude Oil futures top $83 as EIA reports inventory build. - CME Group",
-    "timestamp": "2026-11-26T00:08:00+00:00",
-    "importance": 3,
-    "direction": "混合",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "EIA原油在庫",
-    "commodity": "原油",
-    "summary": "EIAが原油在庫の積み増しを報告した中、WTI原油先物は$83台まで上昇。在庫増加は通常は下落圧力となるが、価格は堅調を維持。地政学的リスクや需要見通しなど他の要因が上昇を支えている可能性がある。市場の反応は相反する需給シグナルを反映している。"
-  },
-  {
     "title": "EIA reports a rise in US crude oil stocks - https://www.engine.online/",
     "timestamp": "2026-11-26T06:04:20+00:00",
     "importance": 2,
@@ -20,28 +9,6 @@
     "source": "EIA原油在庫",
     "commodity": "原油",
     "summary": "EIAが米国原油在庫の増加を報告。在庫増加は供給過剰またはガソリン需要の低迷を示唆し、原油価格に下押し圧力となる。ただし、具体的な増加幅や週間データが不明であり、予想比での驚きの程度は判断が難しい。"
-  },
-  {
-    "title": "U.S. Rig Count Holds Steady as Oil Production Hits Fifth Straight Record - Crude Oil Prices Today | OilPrice.com",
-    "timestamp": "2026-11-25T21:06:52+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "EIA原油在庫",
-    "commodity": "原油",
-    "summary": "米国の稼働リグ数が横ばいを維持する中、原油生産が5四半期連続で過去最高を更新している。生産増加にもかかわらずリグ数が増加していない点は、掘削効率の向上を示唆している。短期的には供給面での強気要因だが、市場で既に織り込まれた内容と見られる。"
-  },
-  {
-    "title": "Small increases for Indian rapeseed production, crush estimates says USDA - The Western Producer",
-    "timestamp": "2026-11-25T22:50:50+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "scheduled",
-    "surprise": "low",
-    "source": "Crop Progress/Production",
-    "commodity": "大豆",
-    "summary": "USDAがインドの菜種（ラペシード）生産と搾油量推定を小幅上方修正。インドの菜種生産量は限定的な増加で、グローバルな大豆供給市場への直接的な大きな影響は限定的。既知の範囲内の軽微な調整と見られる。"
   },
   {
     "title": "Oil little changed as supply concerns linger after Iran claims mine strikes on ships - Reuters",
@@ -330,28 +297,6 @@
     "summary": "EIA週間統計により米国原油在庫が前週比で増加したことが報告された。在庫の増加は需要減弱またはサプライ過剰を示唆し、原油価格に下押し圧力となる。ただし具体的な数値が記事から不明であり、予想比での判定が困難である。"
   },
   {
-    "title": "US Crude Stocks Climb to Near 1-Year High as Exports and Imports Fall, EIA Says - EnergyNow.com",
-    "timestamp": "2026-11-25T22:34:48+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "EIA原油在庫",
-    "commodity": "原油",
-    "summary": "EIAによると米国原油在庫が約1年ぶりの高水準に上昇。輸出入が落ち込む中での在庫積み増しは、供給過剰気味の市場環境を示唆。需要弱化と供給圧力の双方が作用している状況。"
-  },
-  {
-    "title": "US Crude Stocks Fall as Refiners Step Up Processing, EIA Says - EnergyNow.com",
-    "timestamp": "2026-11-25T23:17:50+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "inline",
-    "source": "EIA原油在庫",
-    "commodity": "原油",
-    "summary": "EIA週間統計でUS原油在庫が減少した。製油所の稼働率上昇に伴い精製処理が増加し、在庫の取り崩しが進行。在庫減少は原油需要の堅調性を示唆するが、数値は市場予想の範囲内と見られる。"
-  },
-  {
     "title": "Iraq in talks with OPEC for higher oil quota, minister says before OPEC+ meeting - Reuters",
     "timestamp": "2026-11-27T16:37:43+00:00",
     "importance": 3,
@@ -394,17 +339,6 @@
     "source": "OPEC関連",
     "commodity": "原油",
     "summary": "イラクがOPEC内で石油生産量の引き上げを要求し、原油価格が早期の上昇幅を消失した。OPECの減産合意維持と増産圧力の対立構図が顕在化し、市場は供給増加の可能性を織り込む売り圧力に直面している。"
-  },
-  {
-    "title": "STAYING THE COURSE: OPEC+ Keeps Oil Output Policy Unchanged for October - EnergyNow.com",
-    "timestamp": "2026-11-25T22:56:58+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "scheduled",
-    "surprise": "inline",
-    "source": "OPEC関連",
-    "commodity": "原油",
-    "summary": "OPEC+が10月の原油生産政策を据え置くことを決定。減産・増産を行わない方針を継続。市場は事前予想通りの結果で、大きなサプライズなし。既存政策の継続は安定性を示唆。"
   },
   {
     "title": "Iraq Talking to OPEC About Its Production Ceiling, Minister Says - Bloomberg",
