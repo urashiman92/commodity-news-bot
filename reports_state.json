@@ -1,38 +1,5 @@
 [
   {
-    "title": "EIA reports a rise in US crude oil stocks - https://www.engine.online/",
-    "timestamp": "2026-11-26T06:04:20+00:00",
-    "importance": 2,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "EIA原油在庫",
-    "commodity": "原油",
-    "summary": "EIAが米国原油在庫の増加を報告。在庫増加は供給過剰またはガソリン需要の低迷を示唆し、原油価格に下押し圧力となる。ただし、具体的な増加幅や週間データが不明であり、予想比での驚きの程度は判断が難しい。"
-  },
-  {
-    "title": "Oil little changed as supply concerns linger after Iran claims mine strikes on ships - Reuters",
-    "timestamp": "2026-11-26T03:08:00+00:00",
-    "importance": 3,
-    "direction": "中立",
-    "event_type": "breaking",
-    "surprise": "unknown",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "イランが紅海でのタンカーへの機雷敷設を主張し、海上輸送リスクが再燃。これにより原油供給懸念が継続しているが、現時点では価格への明確な上昇圧力には至らず、市場は様子見姿勢。地政学的リスク要因として注視が必要だが、実際の供給途絶までは限定的な反応にとどまっている。"
-  },
-  {
-    "title": "Analyst insight: UK cereal supply forecast at 15-year low - AHDB",
-    "timestamp": "2026-11-26T10:12:28+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "WASDE関連",
-    "commodity": "小麦",
-    "summary": "英国穀物供給見通しが15年ぶりの低水準に引き下げられた。AHDBの分析によれば、2024年の穀物生産量が大幅に減少する見込み。干ばつや不利な天候が主要因と考えられ、小麦を含む穀物全般の逼迫が予想される。"
-  },
-  {
     "title": "Weak cranberry harvest prompted higher costs for Thanksgiving staple - New York Post",
     "timestamp": "2026-11-26T15:59:00+00:00",
     "importance": 3,
@@ -97,17 +64,6 @@
     "source": "OPEC関連",
     "commodity": "原油",
     "summary": "OPEC+の代表団が現在の生産割当を維持する方針を検討していることが報道された。具体的な決定は次回の公式会合に向けた事前協議段階であり、市場はすでに現状維持シナリオを織り込んでいる。大幅な減産・増産発表ではなく、政策の継続性を示唆するもの。"
-  },
-  {
-    "title": "Brent settles higher as mine strikes, refinery attack stoke Middle East supply concerns - Reuters",
-    "timestamp": "2026-11-26T03:08:00+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "中東でのウズベキスタン鉱山ストライキと製油所攻撃により、原油供給懸念が急速に高まった。Brent原油は上昇で引けたが、地政学的リスク顕在化により供給途絶のシナリオが市場を刺激。複数の供給障害が同時発生することで、OPECの減産緩和とも相まって価格上昇圧力が強まっている。"
   },
   {
     "title": "Attack on Saudi Aramco's Jazan refinery kills worker, halts some operations - Reuters",
@@ -482,5 +438,38 @@
     "source": "Bloomberg商品ニュース",
     "commodity": "原油",
     "summary": "ウクライナがロシア南部のノボシャフチンスク製油所への攻撃成功を発表。同製油所はロシア主要な石油精製施設であり、日産能力は約20万バレル。攻撃による供給途絶リスクが顕在化し、原油価格の上昇圧力が強まる。ロシア産原油の市場流出による供給懸念が拡大。"
+  },
+  {
+    "title": "Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days - LiteFinance",
+    "timestamp": "2026-11-27T08:00:00+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "EIA原油在庫",
+    "commodity": "原油",
+    "summary": "LiteFinanceによる原油価格の予測記事。本日から30日間の価格予想を提供するコンテンツだが、具体的な数値や分析内容が提示されていないため、実質的な新規情報を含まない。予測記事自体は市場コンセンサスに基づく解説であり、マーケット・インパクトは限定的。"
+  },
+  {
+    "title": "China’s lithium hydroxide futures tumble in debut as demand looks weak - Mining.com",
+    "timestamp": "2026-11-26T20:54:16+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "breaking",
+    "surprise": "inline",
+    "source": "鉱業・金属レポート",
+    "commodity": "銅",
+    "summary": "中国でリチウム水酸化物先物が取引開始直後に急落し、需要の弱さが懸念されている。EV・電池産業向けのリチウムが過剰供給懸念により圧力を受けており、エネルギー遷移関連コモディティの需要動向に悪影響を示唆している。"
+  },
+  {
+    "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist - Reuters",
+    "timestamp": "2026-11-29T08:28:33+00:00",
+    "importance": 3,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "OPEC関連",
+    "commodity": "原油",
+    "summary": "OPEC+は現在の地政学的リスク（イラン情勢）と加盟国間の生産能力格差の問題が続く中、石油生産を据え置く方針を維持する見通し。イランの地政学的緊張と加盟国間の増産余力の不均衡が、積極的な増産決定を困難にしている状況が続く。"
   }
 ]
