@@ -1,49 +1,5 @@
 [
   {
-    "title": "Attack on Saudi Aramco's Jazan refinery kills worker, halts some operations - Reuters",
-    "timestamp": "2026-11-26T20:56:28+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "サウジアラビアの国営石油会社サウジアラムコのジャザン製油所が攻撃を受け、労働者1名が死亡し、一部操業が停止した。同製油所は日量600,000バレルの処理能力を持つ主要施設であり、供給途絶は中東地政学リスクの顕在化を示唆。原油価格への上昇圧力が発生。"
-  },
-  {
-    "title": "Asian Stocks Rise for Second Day, Treasuries Slip: Markets Wrap - Bloomberg.com",
-    "timestamp": "2026-11-27T01:57:00+00:00",
-    "importance": 2,
-    "direction": "混合",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "コモディティ全般",
-    "summary": "アジア株が2日連続上昇する一方、米国債（トレジャリー）が弱含んでいる。リスク資産への買い戻しが進む中、金利上昇圧力がかかっている。具体的な数値やコモディティへの直接的な影響は記事から不明瞭。"
-  },
-  {
-    "title": "Asian Stocks Rise for Second Day, Treasuries Slip: Markets Wrap - Bloomberg.com",
-    "timestamp": "2026-11-27T01:57:00+00:00",
-    "importance": 2,
-    "direction": "混合",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "金",
-    "summary": "アジア株が2日連続上昇する一方、米国債（トレジャリー）が弱含んでいる。リスク資産への買い戻しが進む中、金利上昇圧力がかかっている。具体的な数値やコモディティへの直接的な影響は記事から不明瞭。"
-  },
-  {
-    "title": "Asian Stocks Rise for Second Day, Treasuries Slip: Markets Wrap - Bloomberg.com",
-    "timestamp": "2026-11-27T01:57:00+00:00",
-    "importance": 2,
-    "direction": "混合",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "原油",
-    "summary": "アジア株が2日連続上昇する一方、米国債（トレジャリー）が弱含んでいる。リスク資産への買い戻しが進む中、金利上昇圧力がかかっている。具体的な数値やコモディティへの直接的な影響は記事から不明瞭。"
-  },
-  {
     "title": "Global Grain Markets Face 2027 Uncertainty as Geopolitics, Demand and Weather Shape Outlook - RuralVoice",
     "timestamp": "2026-11-27T10:25:28+00:00",
     "importance": 3,
@@ -108,17 +64,6 @@
     "source": "OPEC関連",
     "commodity": "原油",
     "summary": "トランプ前大統領がベネズエラとイラクにOPEC脱退を検討するよう米国が圧力をかけたとの報道。OPEC弱体化による供給構造の変化は原油市場の価格形成メカニズムに大きな影響をもたらす可能性がある。地政学的リスクと供給サイドの不確実性が急速に高まっている。"
-  },
-  {
-    "title": "Oil on track to snap three-week losing streak over supply fears - Reuters",
-    "timestamp": "2026-11-27T01:55:00+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "原油は3週間の下落トレンドを脱却する動きを見せており、供給懸念が買い支えとなっている。サプライチェーンリスクや地政学的緊張が価格反発の主要因。ただし具体的な数値情報が不足しているため、市場の織り込み度は不明確。"
   },
   {
     "title": "Gold Steadies as Fed Rate Path and AI Stocks Frame Volatile Week - Bloomberg.com",
@@ -231,17 +176,6 @@
     "summary": "インドネシアのパーム油入札が弱い需要と逼迫した供給により停滞している。需要の低迷と供給の制約が市場のバランスを崩しており、パーム油価格に上昇圧力がかかる可能性がある。これは大豆油などの競合油脂市場にも波及する可能性が考慮される。"
   },
   {
-    "title": "Brent settles higher as mine strikes, refinery attack stoke Middle East supply concerns - Reuters",
-    "timestamp": "2026-11-26T20:56:47+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "中東での鉱山ストライキと製油所への攻撃により、原油供給懸念が急速に高まった。Brent原油は上昇で引けた。地政学的リスクが顕在化し、供給途絶の可能性が市場で即座に織り込まれた。中東産油地帯の不安定性が再び焦点化。"
-  },
-  {
     "title": "Global Cotton Deficit and Tightening Stocks Support Benchmarks Despite Cautious Demand - Oklahoma Farm Report",
     "timestamp": "2026-11-27T18:33:07+00:00",
     "importance": 3,
@@ -328,17 +262,6 @@
     "source": "EIA原油在庫",
     "commodity": "原油",
     "summary": "LiteFinanceによる原油価格の予測記事。本日から30日間の価格予想を提供するコンテンツだが、具体的な数値や分析内容が提示されていないため、実質的な新規情報を含まない。予測記事自体は市場コンセンサスに基づく解説であり、マーケット・インパクトは限定的。"
-  },
-  {
-    "title": "China’s lithium hydroxide futures tumble in debut as demand looks weak - Mining.com",
-    "timestamp": "2026-11-26T20:54:16+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "breaking",
-    "surprise": "inline",
-    "source": "鉱業・金属レポート",
-    "commodity": "銅",
-    "summary": "中国でリチウム水酸化物先物が取引開始直後に急落し、需要の弱さが懸念されている。EV・電池産業向けのリチウムが過剰供給懸念により圧力を受けており、エネルギー遷移関連コモディティの需要動向に悪影響を示唆している。"
   },
   {
     "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist - Reuters",
@@ -451,14 +374,80 @@
     "summary": "衛星データによりサウジアラビアの湾岸地域での石油積み出し活動が休止期間後に再開したことが確認された。この動きは、先のOPEC+減産措置の調整と市場のバランス回復に向けた段階的な供給管理を示唆している。積み出し再開は市場の需給改善シグナルとして解釈される可能性がある。"
   },
   {
-    "title": "Strike on Saudi Jazan Refinery Halts Some Operations, Kills One - Bloomberg.com",
-    "timestamp": "2026-11-26T21:05:21+00:00",
+    "title": "OPEC Meets But Delays Setting 2027 Production Goals. What It Means for Oil Prices. - Barron's",
+    "timestamp": "2026-11-29T20:53:00+00:00",
+    "importance": 3,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "inline",
+    "source": "OPEC関連",
+    "commodity": "原油",
+    "summary": "OPECが定例会合を開催したが、2027年の生産目標設定を延期した。市場は既にこの可能性を織り込んでおり、短期的な急変動は限定的。ただし中期の供給見通しの不確実性が残る点は懸念材料。"
+  },
+  {
+    "title": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port - Reuters",
+    "timestamp": "2026-11-29T09:53:00+00:00",
     "importance": 4,
     "direction": "上昇",
     "event_type": "breaking",
     "surprise": "high",
+    "source": "Reuters商品ニュース",
+    "commodity": "原油",
+    "summary": "イエメンの反政府勢力フーシ派がサウジアラビアのジェッダ港への攻撃を表明。同港は中東有数の石油積み出し拠点であり、紅海経由のエネルギー・穀物輸送に重大なリスク。地政学的緊張の急激な高まりが原油およびエネルギー価格の上昇圧力をもたらす可能性が高い。"
+  },
+  {
+    "title": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port - Reuters",
+    "timestamp": "2026-11-29T09:53:00+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "high",
+    "source": "Reuters商品ニュース",
+    "commodity": "コモディティ全般",
+    "summary": "イエメンの反政府勢力フーシ派がサウジアラビアのジェッダ港への攻撃を表明。同港は中東有数の石油積み出し拠点であり、紅海経由のエネルギー・穀物輸送に重大なリスク。地政学的緊張の急激な高まりが原油およびエネルギー価格の上昇圧力をもたらす可能性が高い。"
+  },
+  {
+    "title": "Oil Set for First Monthly Drop Since June as Global Supply Rises - Bloomberg.com",
+    "timestamp": "2026-11-30T00:14:00+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "inline",
     "source": "Bloomberg商品ニュース",
     "commodity": "原油",
-    "summary": "サウジアラビアのジャザン製油所がストライク攻撃により一部操業停止。犠牲者1名。サウジの主要製油施設への攻撃は供給懸念を急速に高め、原油価格の上昇圧力となる。地政学的リスクが顕在化した状況。"
+    "summary": "グローバル石油供給の増加を背景に、原油価格は6月以来初となる月間ベースでの下落局面を迎えている。供給増加圧力がOPEC+の減産措置や地政学的リスクプレミアムを相殺しつつあり、需要懸念と供給緩和が市場心理を圧迫している状況が続いている。"
+  },
+  {
+    "title": "Oil Set for First Monthly Drop Since June as Global Supply Rises - Bloomberg.com",
+    "timestamp": "2026-11-30T00:14:00+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "inline",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "コモディティ全般",
+    "summary": "グローバル石油供給の増加を背景に、原油価格は6月以来初となる月間ベースでの下落局面を迎えている。供給増加圧力がOPEC+の減産措置や地政学的リスクプレミアムを相殺しつつあり、需要懸念と供給緩和が市場心理を圧迫している状況が続いている。"
+  },
+  {
+    "title": "OPEC+ Delays Decisions on Output, Capacity at Key Meeting - Bloomberg.com",
+    "timestamp": "2026-11-29T19:21:11+00:00",
+    "importance": 3,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "原油",
+    "summary": "OPEC+が主要会合で石油生産量および生産能力に関する決定を延期した。市場は減産幅の縮小や増産決定を織り込んでいたが、決定が遅延することで不確実性が一時的に高まる。次回会合までの間、原油相場は方向感を欠く可能性がある。"
+  },
+  {
+    "title": "OPEC+ Delays Decisions on Output, Capacity at Key Meeting - Bloomberg.com",
+    "timestamp": "2026-11-29T19:21:11+00:00",
+    "importance": 3,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "コモディティ全般",
+    "summary": "OPEC+が主要会合で石油生産量および生産能力に関する決定を延期した。市場は減産幅の縮小や増産決定を織り込んでいたが、決定が遅延することで不確実性が一時的に高まる。次回会合までの間、原油相場は方向感を欠く可能性がある。"
   }
 ]
