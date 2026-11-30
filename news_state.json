@@ -1,27 +1,5 @@
 [
   {
-    "title": "WGC、「金価格」調整継続警戒 1月の高値より3割下落 - ニッキンONLINE",
-    "timestamp": "2026-11-26T20:15:00+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "WGC（世界金協会）が金価格の調整継続を警戒。1月高値から約30%下落した現在の水準について、さらなる調整圧力の可能性を指摘。金価格は高値圏からの反落局面にある。"
-  },
-  {
-    "title": "フーシ派、サウジ最大の製油所を攻撃したと主張 ブレント原油は1バレル96.57ドルで引け - BigGo ファイナンス",
-    "timestamp": "2026-11-26T20:25:00+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "イエメンのフーシ派がサウジアラビア最大の製油所への攻撃を主張。サウジの主要インフラ施設への脅威は原油供給リスク要因となる。ブレント原油は96.57ドルで引け、供給懸念が価格を支えた。"
-  },
-  {
     "title": "ドル高が買い意欲を抑制、金現物は取引中に下落 11月は3カ月連続で6％超の下落か - BigGo ファイナンス",
     "timestamp": "2026-11-27T02:25:00+00:00",
     "importance": 3,
@@ -55,17 +33,6 @@
     "summary": "11月27日の金価格が若干上昇したとの報道。日次の価格変動を伝えるルーチンニュースであり、具体的な材料や数値は不明。"
   },
   {
-    "title": "金価格が1オンス3500ドル割れ、14カ月ぶり安値 中国銀行もリスク注意喚起に加わる - BigGo ファイナンス",
-    "timestamp": "2026-11-26T20:55:00+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "金価格が1オンス3500ドルを割り、14カ月ぶりの安値を記録した。中国銀行もリスク注意喚起に参加し、金の下押し圧力が継続している。ドル強気・実質金利上昇等の既知ファクターが反映された結果。"
-  },
-  {
     "title": "機関：金価格は3,500ドルの大台を堅調に維持し底支え、市場は景気後退予想を組み込み始めている - Moomoo",
     "timestamp": "2026-11-27T02:38:28+00:00",
     "importance": 3,
@@ -77,39 +44,6 @@
     "summary": "金価格が3,500ドルの心理的節目を堅調に維持している。市場が景気後退シナリオを織り込み始めており、金の需要支援要因となっている。機関投資家の見方から金の底堅さが確認されている。"
   },
   {
-    "title": "本日（11月27日）の金価格：FRBによる利上げへの期待の高まりを受け、下落。 - Vietnam.vn",
-    "timestamp": "2026-11-26T22:54:26+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "FRBの利上げ期待の高まりを受け、金価格が下落した。金は利上げ環境下では実質利回りが上昇するため、利子を生まない金の相対的な魅力が低下する。"
-  },
-  {
-    "title": "WTI原油価格見通し(市況ニュース)：中東の供給懸念で原油価格は0.71ドル上昇（2026年11月27日） - OANDA証券",
-    "timestamp": "2026-11-26T22:54:43+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "中東の供給懸念を背景にWTI原油が0.71ドル上昇。地政学的リスクが価格を支援している。解説記事による相場観測。"
-  },
-  {
-    "title": "【石油資源開発 FY2026 Q2 決算説明会】JAPEX、通期営業益を60億円上方修正し520億円へ—原油価格前提を77ドルから94ドルに引き上げ - BigGo ファイナンス",
-    "timestamp": "2026-11-26T20:54:00+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "石油資源開発（JAPEX）がFY2026通期営業益を520億円に上方修正。原油価格前提を77ドルから94ドルに引き上げたことが主因。企業業績改善は原油価格上昇環境の継続を示唆。"
-  },
-  {
     "title": "中東における供給途絶への懸念から、原油価格が上昇した。 - Vietnam.vn",
     "timestamp": "2026-11-27T01:35:33+00:00",
     "importance": 3,
@@ -119,17 +53,6 @@
     "source": "Google News",
     "commodity": "原油",
     "summary": "中東における供給途絶への懸念が浮上し、原油価格が上昇した。地政学的リスク要因が市場心理に影響している。具体的な供給途絶の事象や規模が不明確な段階での報道。"
-  },
-  {
-    "title": "ホルムズ海峡での船舶攻撃、開戦後最多…原油価格下落で再び締め付けを強めるイラン（中央日報日本語版） - Yahoo!ニュース",
-    "timestamp": "2026-11-26T23:22:56+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "ホルムズ海峡でのイラン による船舶攻撃が開戦後最多となった。原油価格下落に対抗する形でイランが海峡での締め付けを強化。地政学的リスク要因の再顕在化。"
   },
   {
     "title": "LME銅価格、11カ月ぶり安値から急反発1.91% 主要6金属そろって上昇 - BigGo ファイナンス",
@@ -174,28 +97,6 @@
     "source": "Google News",
     "commodity": "銅",
     "summary": "銅が1.9%上昇し11カ月ぶり安値から反発。ハイテク株の上昇に連動して工業金属に買いが入った。景気敏感性の高い銅は株式市場の動きを追随する形での回復。"
-  },
-  {
-    "title": "２６日の主要国際商品市況は感謝祭の祝日で休場 - 株探",
-    "timestamp": "2026-11-26T23:10:00+00:00",
-    "importance": 1,
-    "direction": "中立",
-    "event_type": "scheduled",
-    "surprise": "inline",
-    "source": "Google News",
-    "commodity": "コモディティ全般",
-    "summary": "11月26日は米国の感謝祭で市場が休場となったため、主要国際商品市況の取引が行われなかった。これはカレンダーに基づく予定された休場である。"
-  },
-  {
-    "title": "２６日の主要国際商品市況は感謝祭の祝日で休場 (2026年11月27日掲載) - ライブドアニュース",
-    "timestamp": "2026-11-26T23:10:00+00:00",
-    "importance": 1,
-    "direction": "中立",
-    "event_type": "scheduled",
-    "surprise": "inline",
-    "source": "Google News",
-    "commodity": "コモディティ全般",
-    "summary": "11月26日は米国の感謝祭祝日により主要国際商品市場が休場。定例の祝日休場であり市場への直接的な影響なし。"
   },
   {
     "title": "思わぬバーゲン金価格 - 三菱マテリアル GOLDPARK",
@@ -319,17 +220,6 @@
     "summary": "11月27日のアジア原油価格が小幅上昇した。具体的な値幅や上昇要因の記載がない定期的な相場報告。市場への有意な影響は認められない。"
   },
   {
-    "title": "ホルムズ海峡での船舶攻撃、開戦後最多…原油価格下落で再び締め付けを強めるイラン - ｄメニューニュース",
-    "timestamp": "2026-11-26T23:22:00+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "イランがホルムズ海峡での船舶攻撃を開戦後最多レベルで強化。原油価格下落への対抗手段として供給リスク増大。地政学的緊張が再度高まる。"
-  },
-  {
     "title": "WTI原油2.5%急騰、原油相場は11月初の週間上昇へ - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
     "timestamp": "2026-11-27T02:10:00+00:00",
     "importance": 2,
@@ -350,17 +240,6 @@
     "source": "Google News",
     "commodity": "原油",
     "summary": "WTI原油先物が85ドル台後半で推移している。現在の相場水準を報じたもので、具体的な新規材料や供給・需要ショックは含まれていない。"
-  },
-  {
-    "title": "【異常事態】品薄なのに銅の価格が下がっている - Howl.Link",
-    "timestamp": "2026-11-26T20:30:01+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "銅",
-    "summary": "銅の需給逼迫にもかかわらず価格が下落している異常事態が報じられている。需給ファンダメンタルズと価格の乖離を指摘する解説記事と推定される。"
   },
   {
     "title": "NY金先物はしっかり ２．７％高での推移 - みんかぶ FX/為替",
@@ -999,5 +878,148 @@
     "source": "Google News",
     "commodity": "原油",
     "summary": "ベトナムの2026年11月29日時点のガソリン・ディーゼル価格についての報道。国際原油価格の変動が続いている状況を述べている。地域限定的なニュースで、グローバル市場への直接的な影響は限定的。"
+  },
+  {
+    "title": "金価格が1オンス=3500ドル割れ、2025年9月以来－ドル上昇が相場圧迫 フォトギャラリー | TBS CROSS DIG with Bloomberg - TBS NEWS DIG",
+    "timestamp": "2026-11-29T19:33:20+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "金価格が1オンス3500ドルを割り込み、2025年9月以来の安値水準を更新した。ドル高が金相場を圧迫する主要因となっている。"
+  },
+  {
+    "title": "金価格は本日11月30日、週明けを前に1オンスあたり3,660ドル近くまで急騰した。 - Vietnam.vn",
+    "timestamp": "2026-11-29T19:01:02+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "金価格が1オンス3,660ドル近くまで上昇した。週明けを控えた相場の動き。具体的な上昇要因は明記されていない。"
+  },
+  {
+    "title": "本日（11月30日）の金価格：安定 - Vietnam.vn",
+    "timestamp": "2026-11-30T00:26:00+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "11月30日の金価格は安定した推移を示している。ベトナムの報道による日次相場レポートである。具体的な価格水準や変動幅は記載されていない。"
+  },
+  {
+    "title": "本日（2026年11月30日）の金価格：SJC金地金、BTMC 9999プレーンリング、および世界の金価格。 - Vietnam.vn",
+    "timestamp": "2026-11-29T22:53:44+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "ベトナムの金地金価格（SJC、BTMC）と世界金価格の日次情報を報道したニュース。市場の価格情報提供のみで、新たなファンダメンタルズ変化や供給・需要ショックは含まれていない。"
+  },
+  {
+    "title": "金価格が最高値の1億9100万ベトナムドンだった時に金を購入した投資家は、1オンスあたり6000万ベトナムドン以上を失った。 - Vietnam.vn",
+    "timestamp": "2026-11-30T00:22:04+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "ベトナムの金投資家が過去最高値での買値から現在の水準で6000万VND/オンス以上の含み損を抱えている。市場心理を反映した過去のピークからの調整局面を示唆。"
+  },
+  {
+    "title": "WTI原油価格見通し(市況ニュース)：原油は1.63ドル安、OPECプラスは生産目標を据え置き（2026年11月30日） - OANDA証券",
+    "timestamp": "2026-11-29T23:45:29+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "WTI原油は1.63ドル安で推移。OPECプラスが生産目標を据え置く決定により、追加減産がない見通しが確認された。供給増加懸念が価格を押し下げ。"
+  },
+  {
+    "title": "中東の停戦が続いても2027年の原油価格が〈平均1バレル=80ドル台〉に高止まりしそうな理由…せめぎ合う2つの要素とは - 東洋経済オンライン",
+    "timestamp": "2026-11-29T20:50:00+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "2027年の原油価格が平均80ドル台に高止まりする見通しが示されている。中東停戦継続下でも、需給バランスの二つの対抗要素が価格を支えると分析。構造的な供給制約と需要動向がせめぎ合う状況。"
+  },
+  {
+    "title": "経済ニュース：米国の関税が市場に暗い影を落とす一方、金と原油は同時に反発。 - Vietnam.vn",
+    "timestamp": "2026-11-29T12:39:48+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "米国の関税政策が市場に下押し圧力をもたらす一方で、金と原油は同時に反発している。ドル弱含みと実質金利低下への連動が要因と考えられる。リスク資産全般への警戒感が高まっている。"
+  },
+  {
+    "title": "OPECプラス閣僚会合 来年の原油生産目標の決定見送り | NHKニュース | 原油価格、中東、サウジアラビア - NHKニュース",
+    "timestamp": "2026-11-29T20:28:34+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "high",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "OPECプラスが来年の原油生産目標決定を見送った。供給政策の不確実性が高まり、価格上昇圧力が生じる可能性。意思決定の延期は市場で需給均衡への懸念を招く。"
+  },
+  {
+    "title": "フリーポート・マクモラン株に対する投資家の反応　銅価格の反発 - Simply Wall St",
+    "timestamp": "2026-11-29T22:09:48+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "銅",
+    "summary": "フリーポート・マクモラン株への投資家反応とそれに伴う銅価格の反発が報じられている。同社は大手銅鉱山企業であり、株価動向は市場心理を反映している。"
+  },
+  {
+    "title": "銅、27年は1万ドル割れの可能性も データセンターの逆風強く - 日本経済新聞",
+    "timestamp": "2026-11-29T20:00:00+00:00",
+    "importance": 4,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "銅",
+    "summary": "2027年の銅価格が1万ドル割れの可能性があると日本経済新聞が報じた。データセンター需要の逆風が主因で、従来の強気相場シナリオが修正されている。"
+  },
+  {
+    "title": "２７日の主要国際商品市況 - 株探",
+    "timestamp": "2026-11-29T23:10:00+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "コモディティ全般",
+    "summary": "27日の主要国際商品市況についての定期報道。具体的な価格動向や銘柄別の変動が示されていないため、市場への影響度は判断不可。"
+  },
+  {
+    "title": "２７日の主要国際商品市況 - ライブドアニュース",
+    "timestamp": "2026-11-29T23:10:00+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "コモディティ全般",
+    "summary": "27日の主要国際商品市況についての定期的な市場レポート。具体的な商品価格や変動内容の詳細が不明。"
   }
 ]
