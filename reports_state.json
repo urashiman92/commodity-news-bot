@@ -1,16 +1,5 @@
 [
   {
-    "title": "Ukraine Says It Hit Novoshakhtinsk Refinery in Southern Russia - Bloomberg.com",
-    "timestamp": "2026-11-28T16:18:32+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "原油",
-    "summary": "ウクライナがロシア南部のノボシャフチンスク製油所への攻撃成功を発表。同製油所はロシア主要な石油精製施設であり、日産能力は約20万バレル。攻撃による供給途絶リスクが顕在化し、原油価格の上昇圧力が強まる。ロシア産原油の市場流出による供給懸念が拡大。"
-  },
-  {
     "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist - Reuters",
     "timestamp": "2026-11-29T08:28:33+00:00",
     "importance": 3,
@@ -482,5 +471,269 @@
     "source": "Bloomberg商品ニュース",
     "commodity": "原油",
     "summary": "原油価格は6月以来初となる月間下落後に落ち着きを取り戻した。供給増加の懸念から売られたが、現在は調整局面と見られる。短期的には供給動向と世界需要見通しのバランスが注視される。"
+  },
+  {
+    "title": "Arable Market Report – 30 November 2026 - AHDB",
+    "timestamp": "2026-11-30T16:58:06+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "WASDE関連",
+    "commodity": "小麦",
+    "summary": "2026年11月30日のAHDB穀物市場レポートは、英国および欧州の作物市況に関する定期更新と考えられます。具体的な生産量・在庫・価格データへのアクセスが制限されているため、詳細な影響度の判定が困難です。"
+  },
+  {
+    "title": "Arable Market Report – 30 November 2026 - AHDB",
+    "timestamp": "2026-11-30T16:58:06+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "WASDE関連",
+    "commodity": "トウモロコシ",
+    "summary": "2026年11月30日のAHDB穀物市場レポートは、英国および欧州の作物市況に関する定期更新と考えられます。具体的な生産量・在庫・価格データへのアクセスが制限されているため、詳細な影響度の判定が困難です。"
+  },
+  {
+    "title": "Arable Market Report – 30 November 2026 - AHDB",
+    "timestamp": "2026-11-30T16:58:06+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "WASDE関連",
+    "commodity": "大豆",
+    "summary": "2026年11月30日のAHDB穀物市場レポートは、英国および欧州の作物市況に関する定期更新と考えられます。具体的な生産量・在庫・価格データへのアクセスが制限されているため、詳細な影響度の判定が困難です。"
+  },
+  {
+    "title": "ADP jobs report and oil inventories headline Wednesday’s economic slate By Investing.com - Investing.com Australia",
+    "timestamp": "2026-12-01T19:04:28+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "EIA原油在庫",
+    "commodity": "原油",
+    "summary": "水曜日の経済指標発表スケジュールでADP雇用統計とEIA原油在庫が注目される。ADP雇用数は労働市場の強弱を示し、金融引き締め政策の継続見通しに影響。EIA原油在庫は需給バランスを反映し、ドル円や金利動向と連動して原油価格を左右する可能性がある。"
+  },
+  {
+    "title": "ADP jobs report and oil inventories headline Wednesday’s economic slate By Investing.com - Investing.com Australia",
+    "timestamp": "2026-12-01T19:04:28+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "EIA原油在庫",
+    "commodity": "コモディティ全般",
+    "summary": "水曜日の経済指標発表スケジュールでADP雇用統計とEIA原油在庫が注目される。ADP雇用数は労働市場の強弱を示し、金融引き締め政策の継続見通しに影響。EIA原油在庫は需給バランスを反映し、ドル円や金利動向と連動して原油価格を左右する可能性がある。"
+  },
+  {
+    "title": "Energy News Beat Weekly Rig Report: Comparing Baker Hughes, Enverus and WellDatabase as Counts Hold Steady Over Thanksgiving Week - Energy News Beat",
+    "timestamp": "2026-11-29T17:26:07+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "EIA原油在庫",
+    "commodity": "原油",
+    "summary": "感謝祭週間中の米国石油掘削リグ稼働数が横ばいで推移したことを報告。Baker Hughes、Enverus、WellDatabaseの3つのデータソースを比較分析したもの。稼働数の大きな変動がなく、市場構造に新たな材料をもたらさない定例レポート。"
+  },
+  {
+    "title": "Crop Progress: Last call for 2026 - Farm Progress",
+    "timestamp": "2026-12-01T15:01:20+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Crop Progress/Production",
+    "commodity": "小麦",
+    "summary": "2026年度の米国穀物作付に関する最終的な進捗報告。Crop Progressは毎週USDA統計局が公表する定期的な穀物成長段階調査であり、小麦・トウモロコシ・大豆の開花期・成熟度・収穫進捗などを追跡する。本タイトルは「Last call for 2026」と銘打つことから、2026年度シーズンの重要な締めくくり情報とされている。"
+  },
+  {
+    "title": "Crop Progress: Last call for 2026 - Farm Progress",
+    "timestamp": "2026-12-01T15:01:20+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Crop Progress/Production",
+    "commodity": "トウモロコシ",
+    "summary": "2026年度の米国穀物作付に関する最終的な進捗報告。Crop Progressは毎週USDA統計局が公表する定期的な穀物成長段階調査であり、小麦・トウモロコシ・大豆の開花期・成熟度・収穫進捗などを追跡する。本タイトルは「Last call for 2026」と銘打つことから、2026年度シーズンの重要な締めくくり情報とされている。"
+  },
+  {
+    "title": "Crop Progress: Last call for 2026 - Farm Progress",
+    "timestamp": "2026-12-01T15:01:20+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Crop Progress/Production",
+    "commodity": "大豆",
+    "summary": "2026年度の米国穀物作付に関する最終的な進捗報告。Crop Progressは毎週USDA統計局が公表する定期的な穀物成長段階調査であり、小麦・トウモロコシ・大豆の開花期・成熟度・収穫進捗などを追跡する。本タイトルは「Last call for 2026」と銘打つことから、2026年度シーズンの重要な締めくくり情報とされている。"
+  },
+  {
+    "title": "USDA Releases Estimates Report - Southeast AgNET",
+    "timestamp": "2026-12-01T10:08:37+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Crop Progress/Production",
+    "commodity": "トウモロコシ",
+    "summary": "USDAが作物進捗・生産予測レポートを公表。Southeast AgNETが報道。米国農業コモディティの生育状況と収穫予測に関する定期統計と考えられるが、具体的な数値・前月比較が示されていないため詳細な影響度判定が困難。穀物市場への影響は限定的と予想。"
+  },
+  {
+    "title": "USDA Releases Estimates Report - Southeast AgNET",
+    "timestamp": "2026-12-01T10:08:37+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Crop Progress/Production",
+    "commodity": "小麦",
+    "summary": "USDAが作物進捗・生産予測レポートを公表。Southeast AgNETが報道。米国農業コモディティの生育状況と収穫予測に関する定期統計と考えられるが、具体的な数値・前月比較が示されていないため詳細な影響度判定が困難。穀物市場への影響は限定的と予想。"
+  },
+  {
+    "title": "USDA Releases Estimates Report - Southeast AgNET",
+    "timestamp": "2026-12-01T10:08:37+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Crop Progress/Production",
+    "commodity": "大豆",
+    "summary": "USDAが作物進捗・生産予測レポートを公表。Southeast AgNETが報道。米国農業コモディティの生育状況と収穫予測に関する定期統計と考えられるが、具体的な数値・前月比較が示されていないため詳細な影響度判定が困難。穀物市場への影響は限定的と予想。"
+  },
+  {
+    "title": "USDA Releases Estimates Report - Southeast AgNET",
+    "timestamp": "2026-12-01T10:08:37+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Crop Progress/Production",
+    "commodity": "コモディティ全般",
+    "summary": "USDAが作物進捗・生産予測レポートを公表。Southeast AgNETが報道。米国農業コモディティの生育状況と収穫予測に関する定期統計と考えられるが、具体的な数値・前月比較が示されていないため詳細な影響度判定が困難。穀物市場への影響は限定的と予想。"
+  },
+  {
+    "title": "Copper price jumps on tightening supply, mining stocks rally - Mining.com",
+    "timestamp": "2026-11-29T08:00:00+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "high",
+    "source": "鉱業・金属レポート",
+    "commodity": "銅",
+    "summary": "銅価格が供給逼迫を背景に大幅上昇し、鉱業関連株が連動して上昇した。供給サイドの制約が認識される中、銅需要の堅調さと在庫低下が価格上昇を加速している。鉱業企業の利益性改善により投資家心理も好転している。"
+  },
+  {
+    "title": "Copper price jumps on tightening supply, mining stocks rally - Mining.com",
+    "timestamp": "2026-11-29T08:00:00+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "high",
+    "source": "鉱業・金属レポート",
+    "commodity": "コモディティ全般",
+    "summary": "銅価格が供給逼迫を背景に大幅上昇し、鉱業関連株が連動して上昇した。供給サイドの制約が認識される中、銅需要の堅調さと在庫低下が価格上昇を加速している。鉱業企業の利益性改善により投資家心理も好転している。"
+  },
+  {
+    "title": "Iraq Signals to Oil Majors It Wants Output Boost Amid OPEC Spat - Bloomberg",
+    "timestamp": "2026-12-01T17:12:09+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "breaking",
+    "surprise": "unknown",
+    "source": "OPEC関連",
+    "commodity": "原油",
+    "summary": "イラクが石油メジャーに増産シグナルを送っており、OPEC内の対立が深刻化している。イラクは独立採掘を進めようとしており、OPEC減産合意との矛盾が生じている可能性がある。イラクは石油輸出国機構内での立場が弱く、一国の増産意向が原油市場のバランスを崩す懸念。"
+  },
+  {
+    "title": "Oil rises over 4% as demand rebounds, Middle East supply disrupted - Reuters",
+    "timestamp": "2026-12-01T01:45:00+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "high",
+    "source": "Reuters商品ニュース",
+    "commodity": "原油",
+    "summary": "原油価格が4%以上上昇した。需要の回復と中東の供給途絶が主要因。地政学的リスクによる供給懸念と実需の改善が同時に作用し、市場に大きなサプライズをもたらした。中東情勢の不安定化は継続的な価格上方圧力となる可能性。"
+  },
+  {
+    "title": "RBI eases FX curbs, restores half of oil refiners' dollar demand to market - Reuters",
+    "timestamp": "2026-12-01T07:29:00+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "inline",
+    "source": "Reuters商品ニュース",
+    "commodity": "原油",
+    "summary": "インド準備銀行（RBI）が外国為替規制を緩和し、石油精製業者のドル需要の約50%を市場に復帰させることを決定。インドの石油精製能力が世界的に重要であり、ドル調達の円滑化は精製マージンの改善とアジア原油需要の安定につながる可能性がある。"
+  },
+  {
+    "title": "RBI eases FX curbs, restores half of oil refiners' dollar demand to market - Reuters",
+    "timestamp": "2026-12-01T07:29:00+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "inline",
+    "source": "Reuters商品ニュース",
+    "commodity": "コモディティ全般",
+    "summary": "インド準備銀行（RBI）が外国為替規制を緩和し、石油精製業者のドル需要の約50%を市場に復帰させることを決定。インドの石油精製能力が世界的に重要であり、ドル調達の円滑化は精製マージンの改善とアジア原油需要の安定につながる可能性がある。"
+  },
+  {
+    "title": "US exchange copper stocks top 1 million tons - Reuters",
+    "timestamp": "2026-12-01T07:08:00+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Reuters商品ニュース",
+    "commodity": "銅",
+    "summary": "米国取引所の銅在庫が100万トンを超えた。これは供給圧力の増加を示唆し、銅価格に下押し圧力となる可能性がある。高い在庫水準は需要懸念や供給過剰を反映しており、短期的な価格上昇圧力は限定的。"
+  },
+  {
+    "title": "US exchange copper stocks top 1 million tons - Reuters",
+    "timestamp": "2026-12-01T07:08:00+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Reuters商品ニュース",
+    "commodity": "コモディティ全般",
+    "summary": "米国取引所の銅在庫が100万トンを超えた。これは供給圧力の増加を示唆し、銅価格に下押し圧力となる可能性がある。高い在庫水準は需要懸念や供給過剰を反映しており、短期的な価格上昇圧力は限定的。"
+  },
+  {
+    "title": "Malaysia’s Palm Oil Glut Degrades Supply, Halts Mill Processing - Bloomberg",
+    "timestamp": "2026-12-01T05:00:00+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "breaking",
+    "surprise": "unknown",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "大豆",
+    "summary": "マレーシアのパーム油市場で過剰在庫が発生し、供給品質の低下と製油所の稼働停止が起きている。パーム油は大豆油などの油脂代替商品の価格に影響を与え、より広い食用油市場の需給を圧迫する可能性がある。製油所の稼働制限は近期の供給量低下を示唆するが、在庫過剰という相反する信号も存在。"
+  },
+  {
+    "title": "Malaysia’s Palm Oil Glut Degrades Supply, Halts Mill Processing - Bloomberg",
+    "timestamp": "2026-12-01T05:00:00+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "breaking",
+    "surprise": "unknown",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "コモディティ全般",
+    "summary": "マレーシアのパーム油市場で過剰在庫が発生し、供給品質の低下と製油所の稼働停止が起きている。パーム油は大豆油などの油脂代替商品の価格に影響を与え、より広い食用油市場の需給を圧迫する可能性がある。製油所の稼働制限は近期の供給量低下を示唆するが、在庫過剰という相反する信号も存在。"
+  },
+  {
+    "title": "Russian Oil Giant Rosneft’s Profit Soars on Global Price Rally - Bloomberg",
+    "timestamp": "2026-12-01T09:54:14+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "原油",
+    "summary": "ロシアの石油大手ロスネフチが世界的な原油価格上昇に伴い利益が大幅に増加したことが報じられた。これは既に市場で認識されているグローバルな油価上昇トレンドを反映した企業業績の自然な帰結であり、新規の価格材料ではない。"
   }
 ]
