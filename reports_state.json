@@ -1,93 +1,5 @@
 [
   {
-    "title": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty - WSJ",
-    "timestamp": "2026-11-29T17:58:00+00:00",
-    "importance": 3,
-    "direction": "混合",
-    "event_type": "breaking",
-    "surprise": "unknown",
-    "source": "OPEC関連",
-    "commodity": "原油",
-    "summary": "OPECとロシアなど同盟国が石油減産協定の見直しを2027年まで延長することで合意。ただし加盟国間の意見対立とウクライナ情勢の不確実性が残る。減産枠の維持は価格支援材料だが、紛争リスクと経済鈍化懸念が相殺される見込み。"
-  },
-  {
-    "title": "OPEC+ to set oil production targets for 2027 amid internal divisions - The Washington Post",
-    "timestamp": "2026-11-29T19:10:17+00:00",
-    "importance": 3,
-    "direction": "混合",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "OPEC関連",
-    "commodity": "原油",
-    "summary": "OPEC+が2027年の石油生産目標設定に向けて会合を開く。内部の意見対立が存在し、サウジアラビアとロシアなど主要加盟国間での生産方針に相違がある状況。2027年までの中期生産戦略の決定は原油市場の中期的な供給見通しに直結する重要な決定。"
-  },
-  {
-    "title": "OPEC Meets But Delays Setting 2027 Production Goals. What It Means for Oil Prices. - Barron's",
-    "timestamp": "2026-11-29T20:53:00+00:00",
-    "importance": 3,
-    "direction": "中立",
-    "event_type": "scheduled",
-    "surprise": "inline",
-    "source": "OPEC関連",
-    "commodity": "原油",
-    "summary": "OPECが定例会合を開催したが、2027年の生産目標設定を延期した。市場は既にこの可能性を織り込んでおり、短期的な急変動は限定的。ただし中期の供給見通しの不確実性が残る点は懸念材料。"
-  },
-  {
-    "title": "Oil Set for First Monthly Drop Since June as Global Supply Rises - Bloomberg.com",
-    "timestamp": "2026-11-30T00:14:00+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "inline",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "原油",
-    "summary": "グローバル石油供給の増加を背景に、原油価格は6月以来初となる月間ベースでの下落局面を迎えている。供給増加圧力がOPEC+の減産措置や地政学的リスクプレミアムを相殺しつつあり、需要懸念と供給緩和が市場心理を圧迫している状況が続いている。"
-  },
-  {
-    "title": "Oil Set for First Monthly Drop Since June as Global Supply Rises - Bloomberg.com",
-    "timestamp": "2026-11-30T00:14:00+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "inline",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "コモディティ全般",
-    "summary": "グローバル石油供給の増加を背景に、原油価格は6月以来初となる月間ベースでの下落局面を迎えている。供給増加圧力がOPEC+の減産措置や地政学的リスクプレミアムを相殺しつつあり、需要懸念と供給緩和が市場心理を圧迫している状況が続いている。"
-  },
-  {
-    "title": "OPEC+ Delays Decisions on Output, Capacity at Key Meeting - Bloomberg.com",
-    "timestamp": "2026-11-29T19:21:11+00:00",
-    "importance": 3,
-    "direction": "中立",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "原油",
-    "summary": "OPEC+が主要会合で石油生産量および生産能力に関する決定を延期した。市場は減産幅の縮小や増産決定を織り込んでいたが、決定が遅延することで不確実性が一時的に高まる。次回会合までの間、原油相場は方向感を欠く可能性がある。"
-  },
-  {
-    "title": "OPEC+ Delays Decisions on Output, Capacity at Key Meeting - Bloomberg.com",
-    "timestamp": "2026-11-29T19:21:11+00:00",
-    "importance": 3,
-    "direction": "中立",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "コモディティ全般",
-    "summary": "OPEC+が主要会合で石油生産量および生産能力に関する決定を延期した。市場は減産幅の縮小や増産決定を織り込んでいたが、決定が遅延することで不確実性が一時的に高まる。次回会合までの間、原油相場は方向感を欠く可能性がある。"
-  },
-  {
-    "title": "COMMENTARY: OPEC+ fails to agree on how to handle an oil market that doesn't exist - Reuters",
-    "timestamp": "2026-11-29T23:27:00+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "OPEC+が市場の需給ギャップに対する対応方針で合意に至らなかったことについての解説記事。タイトルが示唆するように、現在の実需を反映しない市場環境の中で、減産・増産政策の効果が限定的であることを指摘。OPEC+の政策決定の有効性に対する疑問提示。"
-  },
-  {
     "title": "Oil Stocks in US Strategic Petroleum Reserve Fall to Lowest Level Since 1982 - EnergyNow.com",
     "timestamp": "2026-11-30T22:51:38+00:00",
     "importance": 4,
@@ -119,28 +31,6 @@
     "source": "Crop Progress/Production",
     "commodity": "小麦",
     "summary": "USDAが最終的な作況進捗報告書を発表し、トウモロコシの収穫とウィンターウィート（冬小麦）の生育状況に焦点を当てる。これは四半期末の定例報告で、市場はすでに進捗状況をおおむね把握している段階。収穫完了率や生育ステージに関する通常の更新が予想される。"
-  },
-  {
-    "title": "Final 2026 USDA Crop Progress: Corn 97% Harvested; Winter Wheat Condition Up as of Nov. 29 - DTN Progressive Farmer",
-    "timestamp": "2026-11-30T09:29:00+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "scheduled",
-    "surprise": "low",
-    "source": "Crop Progress/Production",
-    "commodity": "トウモロコシ",
-    "summary": "2026年11月29日時点でのUSDA作物進捗報告。トウモロコシの収穫が97%まで進捗し、ほぼ完了段階にある。同時に冬小麦の作柄指数が改善した。いずれも季節通りの進捗で大きなサプライズはない。"
-  },
-  {
-    "title": "Final 2026 USDA Crop Progress: Corn 97% Harvested; Winter Wheat Condition Up as of Nov. 29 - DTN Progressive Farmer",
-    "timestamp": "2026-11-30T09:29:00+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "scheduled",
-    "surprise": "low",
-    "source": "Crop Progress/Production",
-    "commodity": "小麦",
-    "summary": "2026年11月29日時点でのUSDA作物進捗報告。トウモロコシの収穫が97%まで進捗し、ほぼ完了段階にある。同時に冬小麦の作柄指数が改善した。いずれも季節通りの進捗で大きなサプライズはない。"
   },
   {
     "title": "USDA Announces Harvest Fuel Relief Payment Rates for 20 Eligible Commodities - RFD-TV",
@@ -185,39 +75,6 @@
     "source": "Crop Progress/Production",
     "commodity": "コモディティ全般",
     "summary": "USDAが20の適格コモディティを対象に収穫時燃料費救済支払い率を発表。農産物生産に直結する燃料費コスト軽減により、生産農家の収益性が向上する見通し。穀物主要品目（小麦・トウモロコシ・大豆）の生産奨励につながる可能性がある。"
-  },
-  {
-    "title": "USDA sets harvest fuel relief rates with rice topping $52 per acre - AGDAILY",
-    "timestamp": "2026-11-30T16:02:29+00:00",
-    "importance": 2,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "low",
-    "source": "Crop Progress/Production",
-    "commodity": "小麦",
-    "summary": "USDAが2024年の収穫燃料割引レートを発表し、米が最高水準の1エーカー当たり52ドルに設定された。これは農家の収穫コスト圧力を緩和する政策支援。穀物全体の生産コスト環境が反映された定期発表。"
-  },
-  {
-    "title": "USDA sets harvest fuel relief rates with rice topping $52 per acre - AGDAILY",
-    "timestamp": "2026-11-30T16:02:29+00:00",
-    "importance": 2,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "low",
-    "source": "Crop Progress/Production",
-    "commodity": "米",
-    "summary": "USDAが2024年の収穫燃料割引レートを発表し、米が最高水準の1エーカー当たり52ドルに設定された。これは農家の収穫コスト圧力を緩和する政策支援。穀物全体の生産コスト環境が反映された定期発表。"
-  },
-  {
-    "title": "USDA sets harvest fuel relief rates with rice topping $52 per acre - AGDAILY",
-    "timestamp": "2026-11-30T16:02:29+00:00",
-    "importance": 2,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "low",
-    "source": "Crop Progress/Production",
-    "commodity": "コモディティ全般",
-    "summary": "USDAが2024年の収穫燃料割引レートを発表し、米が最高水準の1エーカー当たり52ドルに設定された。これは農家の収穫コスト圧力を緩和する政策支援。穀物全体の生産コスト環境が反映された定期発表。"
   },
   {
     "title": "USDA releases payment amounts for Harvest Relief Fuel Program - Agweek",
@@ -275,39 +132,6 @@
     "summary": "OPEC+が2027年の石油生産量決定を先送りした。生産能力をめぐる加盟国間の対立が理由。サウジアラビアなど主要産油国の増産計画と他国の異議が対立。短期的には供給不確実性から上値抵抗となるが、決定遅延自体は市場予想の範囲内。"
   },
   {
-    "title": "Oil Prices Climb Overnight: OPEC Delays 2027 Output Goals Amid Iran War Uncertainty - Yahoo Finance",
-    "timestamp": "2026-11-30T04:53:00+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "OPEC関連",
-    "commodity": "原油",
-    "summary": "OPECが2027年の増産目標を延期し、イラン情勢の不確実性を理由に据え置いた。この発表により原油価格は一夜にして上昇。地政学的リスクの顕在化と供給制約の継続が市場に強気シグナルを与えた。"
-  },
-  {
-    "title": "Iraq considers suspending OPEC membership amid capacity clash: Reuters - CNBC",
-    "timestamp": "2026-11-30T12:17:42+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "OPEC関連",
-    "commodity": "原油",
-    "summary": "イラクがOPEC加盟資格に関する立場の再検討を示唆。石油増産能力の制約とOPECの減産義務のギャップが対立の背景。イラク脱退・一時停止となれば、世界供給構図が変わり、特に減産調整メカニズムが機能不全化する可能性が高い。イラクは世界第2位の石油埋蔵量を保有し、加盟国離脱は前例が少ない重大事案。"
-  },
-  {
-    "title": "Iraq leans toward OPEC suspension after capacity review dispute - Al-Monitor",
-    "timestamp": "2026-11-30T17:52:09+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "unknown",
-    "source": "OPEC関連",
-    "commodity": "原油",
-    "summary": "イラクがOPEC内での産油量査定をめぐる紛争を受けて、OPEC脱退もしくは活動停止を検討している。イラクは過去の査定方法に異議を唱えており、この対立が解決しない場合、OPECの統一的な減産政策に影響を与える可能性がある。"
-  },
-  {
     "title": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia - Reuters",
     "timestamp": "2026-11-30T23:06:40+00:00",
     "importance": 2,
@@ -317,50 +141,6 @@
     "source": "Reuters商品ニュース",
     "commodity": "原油",
     "summary": "イラクがOPEC脱退の意思がないことを否定声明し、サウジアラビアとの紛争を否定した。これは同国がOPEC内での立場維持を確認するもので、OPEC統一性への不安が一時的に後退。ただし実質的な減産方針変更は伴わない。"
-  },
-  {
-    "title": "Oil stocks in US strategic petroleum reserve fall to lowest level since 1982 - Reuters",
-    "timestamp": "2026-11-30T15:49:32+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "米国の戦略石油備蓄（SPR）が1982年以来の最低水準に低下した。バイデン政権によるインフレ対策としてのSPR放出に続き、現在の備蓄量は過去40年で最も逼迫した状況。供給サイドの脆弱性が露呈し、地政学的リスク時の政策対応選択肢が限定されている。"
-  },
-  {
-    "title": "Oil stocks in US strategic petroleum reserve fall to lowest level since 1982 - Reuters",
-    "timestamp": "2026-11-30T15:49:32+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "Reuters商品ニュース",
-    "commodity": "コモディティ全般",
-    "summary": "米国の戦略石油備蓄（SPR）が1982年以来の最低水準に低下した。バイデン政権によるインフレ対策としてのSPR放出に続き、現在の備蓄量は過去40年で最も逼迫した状況。供給サイドの脆弱性が露呈し、地政学的リスク時の政策対応選択肢が限定されている。"
-  },
-  {
-    "title": "Iraq in talks with OPEC to raise oil quota to 5.9 million bpd, deputy PM for energy says - Reuters",
-    "timestamp": "2026-11-30T08:28:11+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "イラクがOPECとの交渉で石油生産枠を現在から5.9百万バレル/日への引き上げを目指していることをエネルギー担当副首相が表明。イラクは現在割り当てられた枠を下回る生産が続いており、今後の増産意欲を示した。交渉の進展次第では原油供給増加圧力となる可能性。"
-  },
-  {
-    "title": "Russian Oil in India Trades at Widest Discount Since July - Bloomberg.com",
-    "timestamp": "2026-11-30T11:37:04+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "原油",
-    "summary": "ロシア産石油がインド市場で7月以来の最大割引率で取引されている。ウクライナ情勢の継続と西側制裁によるロシア油の流通制限により、アジア市場での買い手有利な価格交渉が進行。割引幅の拡大はロシア産油の需要減少と供給過剰圧力を示唆している。"
   },
   {
     "title": "Oil Steadies After First Monthly Drop Since June as Supply Rises - Bloomberg.com",
@@ -374,39 +154,6 @@
     "summary": "原油価格は6月以来初となる月間下落後に落ち着きを取り戻した。供給増加の懸念から売られたが、現在は調整局面と見られる。短期的には供給動向と世界需要見通しのバランスが注視される。"
   },
   {
-    "title": "Arable Market Report – 30 November 2026 - AHDB",
-    "timestamp": "2026-11-30T16:58:06+00:00",
-    "importance": 1,
-    "direction": "中立",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "WASDE関連",
-    "commodity": "小麦",
-    "summary": "2026年11月30日のAHDB穀物市場レポートは、英国および欧州の作物市況に関する定期更新と考えられます。具体的な生産量・在庫・価格データへのアクセスが制限されているため、詳細な影響度の判定が困難です。"
-  },
-  {
-    "title": "Arable Market Report – 30 November 2026 - AHDB",
-    "timestamp": "2026-11-30T16:58:06+00:00",
-    "importance": 1,
-    "direction": "中立",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "WASDE関連",
-    "commodity": "トウモロコシ",
-    "summary": "2026年11月30日のAHDB穀物市場レポートは、英国および欧州の作物市況に関する定期更新と考えられます。具体的な生産量・在庫・価格データへのアクセスが制限されているため、詳細な影響度の判定が困難です。"
-  },
-  {
-    "title": "Arable Market Report – 30 November 2026 - AHDB",
-    "timestamp": "2026-11-30T16:58:06+00:00",
-    "importance": 1,
-    "direction": "中立",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "WASDE関連",
-    "commodity": "大豆",
-    "summary": "2026年11月30日のAHDB穀物市場レポートは、英国および欧州の作物市況に関する定期更新と考えられます。具体的な生産量・在庫・価格データへのアクセスが制限されているため、詳細な影響度の判定が困難です。"
-  },
-  {
     "title": "ADP jobs report and oil inventories headline Wednesday’s economic slate By Investing.com - Investing.com Australia",
     "timestamp": "2026-12-01T19:04:28+00:00",
     "importance": 2,
@@ -427,17 +174,6 @@
     "source": "EIA原油在庫",
     "commodity": "コモディティ全般",
     "summary": "水曜日の経済指標発表スケジュールでADP雇用統計とEIA原油在庫が注目される。ADP雇用数は労働市場の強弱を示し、金融引き締め政策の継続見通しに影響。EIA原油在庫は需給バランスを反映し、ドル円や金利動向と連動して原油価格を左右する可能性がある。"
-  },
-  {
-    "title": "Energy News Beat Weekly Rig Report: Comparing Baker Hughes, Enverus and WellDatabase as Counts Hold Steady Over Thanksgiving Week - Energy News Beat",
-    "timestamp": "2026-11-29T17:26:07+00:00",
-    "importance": 1,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "EIA原油在庫",
-    "commodity": "原油",
-    "summary": "感謝祭週間中の米国石油掘削リグ稼働数が横ばいで推移したことを報告。Baker Hughes、Enverus、WellDatabaseの3つのデータソースを比較分析したもの。稼働数の大きな変動がなく、市場構造に新たな材料をもたらさない定例レポート。"
   },
   {
     "title": "Crop Progress: Last call for 2026 - Farm Progress",
@@ -790,5 +526,247 @@
     "source": "Bloomberg商品ニュース",
     "commodity": "原油",
     "summary": "トルコのSOCAR製油所がロシア産原油からイラク産原油への切り替えを決定。ロシア産原油の需要減少とイラク産原油の需要増加を示唆。地政学的リスクと制裁の影響を反映した供給チェーン再編の継続。"
+  },
+  {
+    "title": "Oil Prices Climb Despite Crude Inventory Build - Yahoo Finance",
+    "timestamp": "2026-12-02T15:39:00+00:00",
+    "importance": 2,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "inline",
+    "source": "EIA原油在庫",
+    "commodity": "原油",
+    "summary": "EIAの週間原油在庫統計で在庫積み増しが報告されたにもかかわらず、原油価格が上昇した。通常は在庫増加は供給圧力として価格下押し要因となるが、市場の需要見通しやファンダメンタルズ評価が在庫データを相殺した形。需給バランスの複雑性が反映された結果。"
+  },
+  {
+    "title": "EIA reports a rise in US crude oil stocks - https://www.engine.online/",
+    "timestamp": "2026-12-03T06:35:52+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "EIA原油在庫",
+    "commodity": "原油",
+    "summary": "EIAが米国原油在庫の増加を報告。在庫増加は供給過剰を示唆し、原油価格に下押し圧力となる。ただし具体的な増加量や前週比データが記事に記載されていないため、相場への影響度を正確に評価できない状況。"
+  },
+  {
+    "title": "US EIA Crude Oil Stocks Change (Nov/27) 3.288M vs. Exp. -0.4M (Prev. 1.109M) - Newsquawk",
+    "timestamp": "2026-12-02T15:50:00+00:00",
+    "importance": 4,
+    "direction": "下落",
+    "event_type": "scheduled",
+    "surprise": "high",
+    "source": "EIA原油在庫",
+    "commodity": "原油",
+    "summary": "11月27日のEIA原油在庫統計で、市場予想の-0.4M樽に対し、実績は+3.288M樽の大幅な増加となった。前週の+1.109M樽からさらに増加幅が拡大し、在庫の想定外の積み増しは原油価格に下落圧力をもたらす。需要の弱さまたは供給過剰を示唆する強いシグナル。"
+  },
+  {
+    "title": "U.S. crude oil stockpiles rose for a fourth straight week, beating forecasts - Quartz",
+    "timestamp": "2026-12-02T20:14:23+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "scheduled",
+    "surprise": "high",
+    "source": "EIA原油在庫",
+    "commodity": "原油",
+    "summary": "米国の原油在庫が4週連続で増加し、市場予想を上回った。需要見通しの弱気化を示唆し、原油価格に下押し圧力がかかる可能性がある。供給過剰気味の市場環境が続いていることが確認された。"
+  },
+  {
+    "title": "Crude Oil Price Forecast: Four Straight Inventory Builds Challenge Bulls - FXEmpire",
+    "timestamp": "2026-12-03T13:04:16+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "EIA原油在庫",
+    "commodity": "原油",
+    "summary": "EIA原油在庫が4週連続で積み増しており、原油相場の上昇要因に対する逆風となっている。複数週にわたる在庫積み増しは供給過剰を示唆し、価格上昇トレンドを制限する可能性が高い。需給バランスの悪化が懸念される状況。"
+  },
+  {
+    "title": "Harvest Fuel Relief (HFR) Program - USDA FSA (.gov)",
+    "timestamp": "2026-11-30T19:38:08+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Crop Progress/Production",
+    "commodity": "小麦",
+    "summary": "USDA FSAが実施するHarvest Fuel Relief (HFR)プログラムは、収穫期における農家の燃料コスト負担を軽減する政策支援。穀物生産農家の経営改善により、供給コスト圧力が緩和され、農業生産の継続性が確保される。穀物市場の供給安定化に寄与する政策的介入である。"
+  },
+  {
+    "title": "Harvest Fuel Relief (HFR) Program - USDA FSA (.gov)",
+    "timestamp": "2026-11-30T19:38:08+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Crop Progress/Production",
+    "commodity": "トウモロコシ",
+    "summary": "USDA FSAが実施するHarvest Fuel Relief (HFR)プログラムは、収穫期における農家の燃料コスト負担を軽減する政策支援。穀物生産農家の経営改善により、供給コスト圧力が緩和され、農業生産の継続性が確保される。穀物市場の供給安定化に寄与する政策的介入である。"
+  },
+  {
+    "title": "Harvest Fuel Relief (HFR) Program - USDA FSA (.gov)",
+    "timestamp": "2026-11-30T19:38:08+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Crop Progress/Production",
+    "commodity": "大豆",
+    "summary": "USDA FSAが実施するHarvest Fuel Relief (HFR)プログラムは、収穫期における農家の燃料コスト負担を軽減する政策支援。穀物生産農家の経営改善により、供給コスト圧力が緩和され、農業生産の継続性が確保される。穀物市場の供給安定化に寄与する政策的介入である。"
+  },
+  {
+    "title": "Harvest Fuel Relief (HFR) Program - USDA FSA (.gov)",
+    "timestamp": "2026-11-30T19:38:08+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Crop Progress/Production",
+    "commodity": "コモディティ全般",
+    "summary": "USDA FSAが実施するHarvest Fuel Relief (HFR)プログラムは、収穫期における農家の燃料コスト負担を軽減する政策支援。穀物生産農家の経営改善により、供給コスト圧力が緩和され、農業生産の継続性が確保される。穀物市場の供給安定化に寄与する政策的介入である。"
+  },
+  {
+    "title": "USDA Lowers Net Farm Income, Raises Production Expenses Again - Successful Farming",
+    "timestamp": "2026-12-03T15:21:45+00:00",
+    "importance": 4,
+    "direction": "下落",
+    "event_type": "scheduled",
+    "surprise": "inline",
+    "source": "Crop Progress/Production",
+    "commodity": "トウモロコシ",
+    "summary": "USDAが2024年度の純農業所得を引き下げ、同時に生産費用を再度上方修正した。農家の収益性悪化が加速する中、生産コスト増加は穀物農家への圧力を高める。肥料・燃料・機械費の上昇が主因で、農業部門全体の採算悪化が顕著。"
+  },
+  {
+    "title": "USDA Lowers Net Farm Income, Raises Production Expenses Again - Successful Farming",
+    "timestamp": "2026-12-03T15:21:45+00:00",
+    "importance": 4,
+    "direction": "下落",
+    "event_type": "scheduled",
+    "surprise": "inline",
+    "source": "Crop Progress/Production",
+    "commodity": "小麦",
+    "summary": "USDAが2024年度の純農業所得を引き下げ、同時に生産費用を再度上方修正した。農家の収益性悪化が加速する中、生産コスト増加は穀物農家への圧力を高める。肥料・燃料・機械費の上昇が主因で、農業部門全体の採算悪化が顕著。"
+  },
+  {
+    "title": "USDA Lowers Net Farm Income, Raises Production Expenses Again - Successful Farming",
+    "timestamp": "2026-12-03T15:21:45+00:00",
+    "importance": 4,
+    "direction": "下落",
+    "event_type": "scheduled",
+    "surprise": "inline",
+    "source": "Crop Progress/Production",
+    "commodity": "大豆",
+    "summary": "USDAが2024年度の純農業所得を引き下げ、同時に生産費用を再度上方修正した。農家の収益性悪化が加速する中、生産コスト増加は穀物農家への圧力を高める。肥料・燃料・機械費の上昇が主因で、農業部門全体の採算悪化が顕著。"
+  },
+  {
+    "title": "USDA Lowers Net Farm Income, Raises Production Expenses Again - Successful Farming",
+    "timestamp": "2026-12-03T15:21:45+00:00",
+    "importance": 4,
+    "direction": "下落",
+    "event_type": "scheduled",
+    "surprise": "inline",
+    "source": "Crop Progress/Production",
+    "commodity": "コモディティ全般",
+    "summary": "USDAが2024年度の純農業所得を引き下げ、同時に生産費用を再度上方修正した。農家の収益性悪化が加速する中、生産コスト増加は穀物農家への圧力を高める。肥料・燃料・機械費の上昇が主因で、農業部門全体の採算悪化が顕著。"
+  },
+  {
+    "title": "Is OPEC about to implode? - The Economist",
+    "timestamp": "2026-12-03T10:23:19+00:00",
+    "importance": 4,
+    "direction": "混合",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "OPEC関連",
+    "commodity": "原油",
+    "summary": "エコノミスト誌がOPECの分裂リスクを警告するコンテンタリー。サウジアラビアを中心とした減産同盟とUAE、イラクなどの増産志向の対立構図が深まっており、カルテル内の結束力低下が懸念される。OPEC統一行動の不確実性が高まれば、原油価格のボラティリティ拡大は不可避。"
+  },
+  {
+    "title": "Is OPEC about to implode? - The Economist",
+    "timestamp": "2026-12-03T10:23:19+00:00",
+    "importance": 4,
+    "direction": "混合",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "OPEC関連",
+    "commodity": "コモディティ全般",
+    "summary": "エコノミスト誌がOPECの分裂リスクを警告するコンテンタリー。サウジアラビアを中心とした減産同盟とUAE、イラクなどの増産志向の対立構図が深まっており、カルテル内の結束力低下が懸念される。OPEC統一行動の不確実性が高まれば、原油価格のボラティリティ拡大は不可避。"
+  },
+  {
+    "title": "OPEC+ Likely to Again Raise Oil Output Targets From September, Sources Say - EnergyNow.com",
+    "timestamp": "2026-12-01T12:53:53+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "OPEC関連",
+    "commodity": "原油",
+    "summary": "OPEC+が9月以降も原油生産目標を引き上げる見通しが報じられた。複数の情報筋からの報告で、既存の減産協調の段階的な緩和が継続される可能性が高まっている。市場は既にこの方向性をおおむね織り込んでいるものと考えられる。"
+  },
+  {
+    "title": "Oil falls as investors weigh mounting supply against Gulf shipping attacks - Reuters",
+    "timestamp": "2026-12-03T15:55:43+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Reuters商品ニュース",
+    "commodity": "原油",
+    "summary": "原油は供給増と湾岸地域の船舶攻撃のリスクのバランスで揺れている。供給圧力が上昇する一方、地政学的リスクが価格を支える要因として作用。投資家は両要因の綱引きの中で持ち高を調整している状況。"
+  },
+  {
+    "title": "EXCLUSIVE: Exxon inspects large Venezuela oil project in which Russia has a stake, sources say - Reuters",
+    "timestamp": "2026-12-02T21:09:20+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "breaking",
+    "surprise": "unknown",
+    "source": "Reuters商品ニュース",
+    "commodity": "原油",
+    "summary": "米エクソンモービルがロシアの権益を含むベネズエラの大型石油プロジェクトの検査を実施。地政学的緊張とサンクション環境下での検査であり、今後のプロジェクト進展の可否が注目される。ベネズエラ産油量の変動リスクが市場に影響する可能性がある。"
+  },
+  {
+    "title": "Continental signs production agreement for oil block in Venezuela - Reuters",
+    "timestamp": "2026-12-02T22:37:25+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "unknown",
+    "source": "Reuters商品ニュース",
+    "commodity": "原油",
+    "summary": "コンチネンタル・リソーシズがベネズエラの油田ブロックにおいて新たな生産協定を締結した。ベネズエラは世界最大級の確認埋蔵量を保有するが、政治的制裁と生産インフラの劣化により産出量は大幅に低迷している。同協定は限定的ながらもベネズエラの産油能力回復の可能性を示唆し、中期的な供給サイドの圧力要因となる可能性がある。"
+  },
+  {
+    "title": "Stocks Churn on Bitcoin Rout as Nvidia Whipsaws: Markets Wrap - Bloomberg",
+    "timestamp": "2026-12-02T09:26:14+00:00",
+    "importance": 2,
+    "direction": "混合",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "コモディティ全般",
+    "summary": "ビットコイン急落に伴うリスクオフ相場でNvidiaが乱高下し、市場全体が揺らいでいる。暗号資産売却による流動性逼迫がコモディティ市場にも波及する可能性がある一方、市場混乱時には金（安全資産）への需要が生じ得る。個別コモディティへの直接的な供給・需要ショックではなく、マクロ流動性の問題が主要因。"
+  },
+  {
+    "title": "Stocks Churn on Bitcoin Rout as Nvidia Whipsaws: Markets Wrap - Bloomberg",
+    "timestamp": "2026-12-02T09:26:14+00:00",
+    "importance": 2,
+    "direction": "混合",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "金",
+    "summary": "ビットコイン急落に伴うリスクオフ相場でNvidiaが乱高下し、市場全体が揺らいでいる。暗号資産売却による流動性逼迫がコモディティ市場にも波及する可能性がある一方、市場混乱時には金（安全資産）への需要が生じ得る。個別コモディティへの直接的な供給・需要ショックではなく、マクロ流動性の問題が主要因。"
+  },
+  {
+    "title": "Ukraine’s Refinery Strikes Leave Russia Facing Record Fuel Bill - Bloomberg",
+    "timestamp": "2026-12-03T15:51:50+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "high",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "原油",
+    "summary": "ウクライナによるロシア製油所への継続的な攻撃により、ロシアは記録的な燃料輸入コストに直面している。国内精製能力の喪失が加速し、ロシアは燃料を海外から調達する必要性が増加。これは世界的な石油精製能力の逼迫とエネルギー価格上昇圧力をもたらす。"
   }
 ]
