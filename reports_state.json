@@ -1,159 +1,5 @@
 [
   {
-    "title": "Oil Stocks in US Strategic Petroleum Reserve Fall to Lowest Level Since 1982 - EnergyNow.com",
-    "timestamp": "2026-11-30T22:51:38+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "high",
-    "source": "EIA原油在庫",
-    "commodity": "原油",
-    "summary": "米国戦略石油備蓄（SPR）が1982年以来の最低水準まで低下したことが報告された。これは数十年ぶりの歴史的な低水準であり、米国の石油供給セキュリティが著しく逼迫していることを示唆している。SPRの枯渇は市場の供給不安を高め、原油価格の上昇圧力となる。"
-  },
-  {
-    "title": "USDA's Final Crop Progress Report to Focus on Corn Harvest and Winter Wheat - AgroLatam",
-    "timestamp": "2026-11-30T19:45:55+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "scheduled",
-    "surprise": "low",
-    "source": "Crop Progress/Production",
-    "commodity": "トウモロコシ",
-    "summary": "USDAが最終的な作況進捗報告書を発表し、トウモロコシの収穫とウィンターウィート（冬小麦）の生育状況に焦点を当てる。これは四半期末の定例報告で、市場はすでに進捗状況をおおむね把握している段階。収穫完了率や生育ステージに関する通常の更新が予想される。"
-  },
-  {
-    "title": "USDA's Final Crop Progress Report to Focus on Corn Harvest and Winter Wheat - AgroLatam",
-    "timestamp": "2026-11-30T19:45:55+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "scheduled",
-    "surprise": "low",
-    "source": "Crop Progress/Production",
-    "commodity": "小麦",
-    "summary": "USDAが最終的な作況進捗報告書を発表し、トウモロコシの収穫とウィンターウィート（冬小麦）の生育状況に焦点を当てる。これは四半期末の定例報告で、市場はすでに進捗状況をおおむね把握している段階。収穫完了率や生育ステージに関する通常の更新が予想される。"
-  },
-  {
-    "title": "USDA Announces Harvest Fuel Relief Payment Rates for 20 Eligible Commodities - RFD-TV",
-    "timestamp": "2026-11-30T21:24:16+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "Crop Progress/Production",
-    "commodity": "小麦",
-    "summary": "USDAが20の適格コモディティを対象に収穫時燃料費救済支払い率を発表。農産物生産に直結する燃料費コスト軽減により、生産農家の収益性が向上する見通し。穀物主要品目（小麦・トウモロコシ・大豆）の生産奨励につながる可能性がある。"
-  },
-  {
-    "title": "USDA Announces Harvest Fuel Relief Payment Rates for 20 Eligible Commodities - RFD-TV",
-    "timestamp": "2026-11-30T21:24:16+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "Crop Progress/Production",
-    "commodity": "トウモロコシ",
-    "summary": "USDAが20の適格コモディティを対象に収穫時燃料費救済支払い率を発表。農産物生産に直結する燃料費コスト軽減により、生産農家の収益性が向上する見通し。穀物主要品目（小麦・トウモロコシ・大豆）の生産奨励につながる可能性がある。"
-  },
-  {
-    "title": "USDA Announces Harvest Fuel Relief Payment Rates for 20 Eligible Commodities - RFD-TV",
-    "timestamp": "2026-11-30T21:24:16+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "Crop Progress/Production",
-    "commodity": "大豆",
-    "summary": "USDAが20の適格コモディティを対象に収穫時燃料費救済支払い率を発表。農産物生産に直結する燃料費コスト軽減により、生産農家の収益性が向上する見通し。穀物主要品目（小麦・トウモロコシ・大豆）の生産奨励につながる可能性がある。"
-  },
-  {
-    "title": "USDA Announces Harvest Fuel Relief Payment Rates for 20 Eligible Commodities - RFD-TV",
-    "timestamp": "2026-11-30T21:24:16+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "Crop Progress/Production",
-    "commodity": "コモディティ全般",
-    "summary": "USDAが20の適格コモディティを対象に収穫時燃料費救済支払い率を発表。農産物生産に直結する燃料費コスト軽減により、生産農家の収益性が向上する見通し。穀物主要品目（小麦・トウモロコシ・大豆）の生産奨励につながる可能性がある。"
-  },
-  {
-    "title": "USDA releases payment amounts for Harvest Relief Fuel Program - Agweek",
-    "timestamp": "2026-11-30T21:09:30+00:00",
-    "importance": 2,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "Crop Progress/Production",
-    "commodity": "小麦",
-    "summary": "USDAが農家向けHarvest Relief Fuel Program（収穫支援燃料プログラム）の給付金額を発表。燃料コスト上昇の中での農業経営支援策であり、穀物生産コストの圧力軽減につながる。農家の採算性改善は作付継続インセンティブを高める。"
-  },
-  {
-    "title": "USDA releases payment amounts for Harvest Relief Fuel Program - Agweek",
-    "timestamp": "2026-11-30T21:09:30+00:00",
-    "importance": 2,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "Crop Progress/Production",
-    "commodity": "トウモロコシ",
-    "summary": "USDAが農家向けHarvest Relief Fuel Program（収穫支援燃料プログラム）の給付金額を発表。燃料コスト上昇の中での農業経営支援策であり、穀物生産コストの圧力軽減につながる。農家の採算性改善は作付継続インセンティブを高める。"
-  },
-  {
-    "title": "USDA releases payment amounts for Harvest Relief Fuel Program - Agweek",
-    "timestamp": "2026-11-30T21:09:30+00:00",
-    "importance": 2,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "Crop Progress/Production",
-    "commodity": "大豆",
-    "summary": "USDAが農家向けHarvest Relief Fuel Program（収穫支援燃料プログラム）の給付金額を発表。燃料コスト上昇の中での農業経営支援策であり、穀物生産コストの圧力軽減につながる。農家の採算性改善は作付継続インセンティブを高める。"
-  },
-  {
-    "title": "USDA releases payment amounts for Harvest Relief Fuel Program - Agweek",
-    "timestamp": "2026-11-30T21:09:30+00:00",
-    "importance": 2,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "Crop Progress/Production",
-    "commodity": "コモディティ全般",
-    "summary": "USDAが農家向けHarvest Relief Fuel Program（収穫支援燃料プログラム）の給付金額を発表。燃料コスト上昇の中での農業経営支援策であり、穀物生産コストの圧力軽減につながる。農家の採算性改善は作付継続インセンティブを高める。"
-  },
-  {
-    "title": "OPEC+ defers 2027 output decision amid production capacity disputes - Oil & Gas Journal",
-    "timestamp": "2026-11-30T19:41:30+00:00",
-    "importance": 3,
-    "direction": "混合",
-    "event_type": "breaking",
-    "surprise": "inline",
-    "source": "OPEC関連",
-    "commodity": "原油",
-    "summary": "OPEC+が2027年の石油生産量決定を先送りした。生産能力をめぐる加盟国間の対立が理由。サウジアラビアなど主要産油国の増産計画と他国の異議が対立。短期的には供給不確実性から上値抵抗となるが、決定遅延自体は市場予想の範囲内。"
-  },
-  {
-    "title": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia - Reuters",
-    "timestamp": "2026-11-30T23:06:40+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "イラクがOPEC脱退の意思がないことを否定声明し、サウジアラビアとの紛争を否定した。これは同国がOPEC内での立場維持を確認するもので、OPEC統一性への不安が一時的に後退。ただし実質的な減産方針変更は伴わない。"
-  },
-  {
-    "title": "Oil Steadies After First Monthly Drop Since June as Supply Rises - Bloomberg.com",
-    "timestamp": "2026-12-01T01:14:00+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "原油",
-    "summary": "原油価格は6月以来初となる月間下落後に落ち着きを取り戻した。供給増加の懸念から売られたが、現在は調整局面と見られる。短期的には供給動向と世界需要見通しのバランスが注視される。"
-  },
-  {
     "title": "ADP jobs report and oil inventories headline Wednesday’s economic slate By Investing.com - Investing.com Australia",
     "timestamp": "2026-12-01T19:04:28+00:00",
     "importance": 2,
@@ -262,83 +108,6 @@
     "source": "OPEC関連",
     "commodity": "原油",
     "summary": "イラクが石油メジャーに増産シグナルを送っており、OPEC内の対立が深刻化している。イラクは独立採掘を進めようとしており、OPEC減産合意との矛盾が生じている可能性がある。イラクは石油輸出国機構内での立場が弱く、一国の増産意向が原油市場のバランスを崩す懸念。"
-  },
-  {
-    "title": "Oil rises over 4% as demand rebounds, Middle East supply disrupted - Reuters",
-    "timestamp": "2026-12-01T01:45:00+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "原油価格が4%以上上昇した。需要の回復と中東の供給途絶が主要因。地政学的リスクによる供給懸念と実需の改善が同時に作用し、市場に大きなサプライズをもたらした。中東情勢の不安定化は継続的な価格上方圧力となる可能性。"
-  },
-  {
-    "title": "RBI eases FX curbs, restores half of oil refiners' dollar demand to market - Reuters",
-    "timestamp": "2026-12-01T07:29:00+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "inline",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "インド準備銀行（RBI）が外国為替規制を緩和し、石油精製業者のドル需要の約50%を市場に復帰させることを決定。インドの石油精製能力が世界的に重要であり、ドル調達の円滑化は精製マージンの改善とアジア原油需要の安定につながる可能性がある。"
-  },
-  {
-    "title": "RBI eases FX curbs, restores half of oil refiners' dollar demand to market - Reuters",
-    "timestamp": "2026-12-01T07:29:00+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "inline",
-    "source": "Reuters商品ニュース",
-    "commodity": "コモディティ全般",
-    "summary": "インド準備銀行（RBI）が外国為替規制を緩和し、石油精製業者のドル需要の約50%を市場に復帰させることを決定。インドの石油精製能力が世界的に重要であり、ドル調達の円滑化は精製マージンの改善とアジア原油需要の安定につながる可能性がある。"
-  },
-  {
-    "title": "US exchange copper stocks top 1 million tons - Reuters",
-    "timestamp": "2026-12-01T07:08:00+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "Reuters商品ニュース",
-    "commodity": "銅",
-    "summary": "米国取引所の銅在庫が100万トンを超えた。これは供給圧力の増加を示唆し、銅価格に下押し圧力となる可能性がある。高い在庫水準は需要懸念や供給過剰を反映しており、短期的な価格上昇圧力は限定的。"
-  },
-  {
-    "title": "US exchange copper stocks top 1 million tons - Reuters",
-    "timestamp": "2026-12-01T07:08:00+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "Reuters商品ニュース",
-    "commodity": "コモディティ全般",
-    "summary": "米国取引所の銅在庫が100万トンを超えた。これは供給圧力の増加を示唆し、銅価格に下押し圧力となる可能性がある。高い在庫水準は需要懸念や供給過剰を反映しており、短期的な価格上昇圧力は限定的。"
-  },
-  {
-    "title": "Malaysia’s Palm Oil Glut Degrades Supply, Halts Mill Processing - Bloomberg",
-    "timestamp": "2026-12-01T05:00:00+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "breaking",
-    "surprise": "unknown",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "大豆",
-    "summary": "マレーシアのパーム油市場で過剰在庫が発生し、供給品質の低下と製油所の稼働停止が起きている。パーム油は大豆油などの油脂代替商品の価格に影響を与え、より広い食用油市場の需給を圧迫する可能性がある。製油所の稼働制限は近期の供給量低下を示唆するが、在庫過剰という相反する信号も存在。"
-  },
-  {
-    "title": "Malaysia’s Palm Oil Glut Degrades Supply, Halts Mill Processing - Bloomberg",
-    "timestamp": "2026-12-01T05:00:00+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "breaking",
-    "surprise": "unknown",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "コモディティ全般",
-    "summary": "マレーシアのパーム油市場で過剰在庫が発生し、供給品質の低下と製油所の稼働停止が起きている。パーム油は大豆油などの油脂代替商品の価格に影響を与え、より広い食用油市場の需給を圧迫する可能性がある。製油所の稼働制限は近期の供給量低下を示唆するが、在庫過剰という相反する信号も存在。"
   },
   {
     "title": "Russian Oil Giant Rosneft’s Profit Soars on Global Price Rally - Bloomberg",
@@ -462,17 +231,6 @@
     "summary": "イラクがOPEC内の対立の中で石油産出量の増加を望んでいることを表明。これはOPEC減産合意との緊張関係を示唆しており、市場に供給増加の可能性をもたらす一方で、OPEC内の結束力低下懸念につながる。短期的には原油価格に下落圧力が生じる可能性がある。"
   },
   {
-    "title": "Oil rises nearly 5% as demand rebounds, Middle East supply disrupted - Reuters",
-    "timestamp": "2026-12-01T01:45:00+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "原油価格が約5%上昇した。需要の回復と中東の供給途絶が主要因。地政学的リスクによる供給懸念が市場心理を強気に転じさせ、同時に世界経済の需要改善シグナルが価格を押し上げている。"
-  },
-  {
     "title": "Western allies to weigh more ship boardings to disrupt Russia's shadow fleet - Reuters",
     "timestamp": "2026-12-01T20:32:49+00:00",
     "importance": 4,
@@ -581,50 +339,6 @@
     "source": "EIA原油在庫",
     "commodity": "原油",
     "summary": "EIA原油在庫が4週連続で積み増しており、原油相場の上昇要因に対する逆風となっている。複数週にわたる在庫積み増しは供給過剰を示唆し、価格上昇トレンドを制限する可能性が高い。需給バランスの悪化が懸念される状況。"
-  },
-  {
-    "title": "Harvest Fuel Relief (HFR) Program - USDA FSA (.gov)",
-    "timestamp": "2026-11-30T19:38:08+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "Crop Progress/Production",
-    "commodity": "小麦",
-    "summary": "USDA FSAが実施するHarvest Fuel Relief (HFR)プログラムは、収穫期における農家の燃料コスト負担を軽減する政策支援。穀物生産農家の経営改善により、供給コスト圧力が緩和され、農業生産の継続性が確保される。穀物市場の供給安定化に寄与する政策的介入である。"
-  },
-  {
-    "title": "Harvest Fuel Relief (HFR) Program - USDA FSA (.gov)",
-    "timestamp": "2026-11-30T19:38:08+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "Crop Progress/Production",
-    "commodity": "トウモロコシ",
-    "summary": "USDA FSAが実施するHarvest Fuel Relief (HFR)プログラムは、収穫期における農家の燃料コスト負担を軽減する政策支援。穀物生産農家の経営改善により、供給コスト圧力が緩和され、農業生産の継続性が確保される。穀物市場の供給安定化に寄与する政策的介入である。"
-  },
-  {
-    "title": "Harvest Fuel Relief (HFR) Program - USDA FSA (.gov)",
-    "timestamp": "2026-11-30T19:38:08+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "Crop Progress/Production",
-    "commodity": "大豆",
-    "summary": "USDA FSAが実施するHarvest Fuel Relief (HFR)プログラムは、収穫期における農家の燃料コスト負担を軽減する政策支援。穀物生産農家の経営改善により、供給コスト圧力が緩和され、農業生産の継続性が確保される。穀物市場の供給安定化に寄与する政策的介入である。"
-  },
-  {
-    "title": "Harvest Fuel Relief (HFR) Program - USDA FSA (.gov)",
-    "timestamp": "2026-11-30T19:38:08+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "Crop Progress/Production",
-    "commodity": "コモディティ全般",
-    "summary": "USDA FSAが実施するHarvest Fuel Relief (HFR)プログラムは、収穫期における農家の燃料コスト負担を軽減する政策支援。穀物生産農家の経営改善により、供給コスト圧力が緩和され、農業生産の継続性が確保される。穀物市場の供給安定化に寄与する政策的介入である。"
   },
   {
     "title": "USDA Lowers Net Farm Income, Raises Production Expenses Again - Successful Farming",
@@ -768,5 +482,170 @@
     "source": "Bloomberg商品ニュース",
     "commodity": "原油",
     "summary": "ウクライナによるロシア製油所への継続的な攻撃により、ロシアは記録的な燃料輸入コストに直面している。国内精製能力の喪失が加速し、ロシアは燃料を海外から調達する必要性が増加。これは世界的な石油精製能力の逼迫とエネルギー価格上昇圧力をもたらす。"
+  },
+  {
+    "title": "CBOT Weekly: Fractional changes expected in December WASDE - The Western Producer",
+    "timestamp": "2026-12-03T22:29:49+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "WASDE関連",
+    "commodity": "小麦",
+    "summary": "12月のWASDE（米農務省需給報告書）では、穀物相場への大幅な変動は予想されていない。タイトルが「Fractional changes（わずかな変化）」を示唆しており、前月比での小幅な調整にとどまると見込まれている。作付面積、生産量、在庫の大型サプライズはないと予想される。"
+  },
+  {
+    "title": "CBOT Weekly: Fractional changes expected in December WASDE - The Western Producer",
+    "timestamp": "2026-12-03T22:29:49+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "WASDE関連",
+    "commodity": "トウモロコシ",
+    "summary": "12月のWASDE（米農務省需給報告書）では、穀物相場への大幅な変動は予想されていない。タイトルが「Fractional changes（わずかな変化）」を示唆しており、前月比での小幅な調整にとどまると見込まれている。作付面積、生産量、在庫の大型サプライズはないと予想される。"
+  },
+  {
+    "title": "CBOT Weekly: Fractional changes expected in December WASDE - The Western Producer",
+    "timestamp": "2026-12-03T22:29:49+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "WASDE関連",
+    "commodity": "大豆",
+    "summary": "12月のWASDE（米農務省需給報告書）では、穀物相場への大幅な変動は予想されていない。タイトルが「Fractional changes（わずかな変化）」を示唆しており、前月比での小幅な調整にとどまると見込まれている。作付面積、生産量、在庫の大型サプライズはないと予想される。"
+  },
+  {
+    "title": "ICE cotton holds near 3-month high on export demand, crop concerns - Fibre2Fashion",
+    "timestamp": "2026-12-04T09:32:49+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "WASDE関連",
+    "commodity": "コモディティ全般",
+    "summary": "ICE綿花先物が3ヶ月高値付近で推移している。輸出需要の堅調と作物懸念が価格を支えている。WASDEなどの供給見通し更新を背景に、綿花市場ではサプライサイドの不確実性が認識されている。"
+  },
+  {
+    "title": "Grain Storage in 2026: How Elevators Made Room for Harvest - Grain Journal",
+    "timestamp": "2026-12-02T23:03:00+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "Crop Progress/Production",
+    "commodity": "トウモロコシ",
+    "summary": "2026年の穀物収穫期に向け、エレベーター（穀物貯蔵施設）が保管容量を確保するための対策状況についてのレポート。施設の在庫管理戦略や保管能力の最適化に関する業界動向を記事化したもので、直接的な供給ショックや生産量の重大な変更は報じられていない。"
+  },
+  {
+    "title": "Grain Storage in 2026: How Elevators Made Room for Harvest - Grain Journal",
+    "timestamp": "2026-12-02T23:03:00+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "Crop Progress/Production",
+    "commodity": "小麦",
+    "summary": "2026年の穀物収穫期に向け、エレベーター（穀物貯蔵施設）が保管容量を確保するための対策状況についてのレポート。施設の在庫管理戦略や保管能力の最適化に関する業界動向を記事化したもので、直接的な供給ショックや生産量の重大な変更は報じられていない。"
+  },
+  {
+    "title": "Grain Storage in 2026: How Elevators Made Room for Harvest - Grain Journal",
+    "timestamp": "2026-12-02T23:03:00+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "Crop Progress/Production",
+    "commodity": "大豆",
+    "summary": "2026年の穀物収穫期に向け、エレベーター（穀物貯蔵施設）が保管容量を確保するための対策状況についてのレポート。施設の在庫管理戦略や保管能力の最適化に関する業界動向を記事化したもので、直接的な供給ショックや生産量の重大な変更は報じられていない。"
+  },
+  {
+    "title": "Grain Storage in 2026: How Elevators Made Room for Harvest - Grain Journal",
+    "timestamp": "2026-12-02T23:03:00+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "Crop Progress/Production",
+    "commodity": "コモディティ全般",
+    "summary": "2026年の穀物収穫期に向け、エレベーター（穀物貯蔵施設）が保管容量を確保するための対策状況についてのレポート。施設の在庫管理戦略や保管能力の最適化に関する業界動向を記事化したもので、直接的な供給ショックや生産量の重大な変更は報じられていない。"
+  },
+  {
+    "title": "Copper rises as tech rebound, Asia stock outflows point to tight supply - Investify",
+    "timestamp": "2026-12-03T12:00:19+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "鉱業・金属レポート",
+    "commodity": "銅",
+    "summary": "テクノロジー関連の需要回復とアジア株の資金流出により、銅相場が上昇。供給逼迫が継続していることが価格を支えている。技術産業の景気回復が銅需要を刺激し、同時にアジア市場の資金再配分がコモディティシフトをもたらしている。"
+  },
+  {
+    "title": "Copper rises as tech rebound, Asia stock outflows point to tight supply - Investify",
+    "timestamp": "2026-12-03T12:00:19+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "鉱業・金属レポート",
+    "commodity": "コモディティ全般",
+    "summary": "テクノロジー関連の需要回復とアジア株の資金流出により、銅相場が上昇。供給逼迫が継続していることが価格を支えている。技術産業の景気回復が銅需要を刺激し、同時にアジア市場の資金再配分がコモディティシフトをもたらしている。"
+  },
+  {
+    "title": "Oil extends decline as rising US supply offsets Middle East disruptions - Reuters",
+    "timestamp": "2026-12-04T09:04:35+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "inline",
+    "source": "Reuters商品ニュース",
+    "commodity": "原油",
+    "summary": "米国の原油供給増加がサプライズとなり、中東地域の地政学的リスクによる供給懸念を相殺している。供給側の楽観的見通しが価格上昇圧力を抑制する構図が継続。需給バランスの改善シグナルが現在の原油価格下押し要因として作用。"
+  },
+  {
+    "title": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters",
+    "timestamp": "2026-12-03T20:39:48+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "breaking",
+    "surprise": "inline",
+    "source": "Reuters商品ニュース",
+    "commodity": "原油",
+    "summary": "原油は1バレルあたり2ドル下落して引け越えた。市場は供給増加の懸念とペルシャ湾のタンカー攻撃のリスク要因の双方を評価している。供給サイドのプレッシャーが地政学的リスクプレミアムを相殺した形となっている。"
+  },
+  {
+    "title": "Serbia's Russian-owned NIS oil firm seeks US sanctions waiver extension - Reuters",
+    "timestamp": "2026-12-03T08:50:57+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Reuters商品ニュース",
+    "commodity": "原油",
+    "summary": "セルビアの露系石油企業NISが米国制裁の適用除外延長を申請。ロシア産原油への米国の制裁圧力が続く中での継続的な交渉。制裁適用除外の是否により、セルビア経由の露油流通に影響。"
+  },
+  {
+    "title": "Gold Holds Gain as AI-Driven Crypto Rout Revives Haven demand - Bloomberg.com",
+    "timestamp": "2026-12-04T07:21:00+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "金",
+    "summary": "暗号資産（AI関連）の下落に伴い、安全資産としての金への需要が復活している。リスクオフ環境下でセーフヘイブン需要が金価格を下支えしており、市場心理の変化がコモディティ市場全体に影響を与えている。"
+  },
+  {
+    "title": "Gold Holds Gain as AI-Driven Crypto Rout Revives Haven demand - Bloomberg.com",
+    "timestamp": "2026-12-04T07:21:00+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "コモディティ全般",
+    "summary": "暗号資産（AI関連）の下落に伴い、安全資産としての金への需要が復活している。リスクオフ環境下でセーフヘイブン需要が金価格を下支えしており、市場心理の変化がコモディティ市場全体に影響を与えている。"
   }
 ]
