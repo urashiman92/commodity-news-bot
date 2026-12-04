@@ -1,71 +1,5 @@
 [
   {
-    "title": "金価格「歴史的な下落」の背景｜日経モーニングプラスFT（モープラFT） - テレ東BIZ",
-    "timestamp": "2026-12-01T08:54:30+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "金価格が「歴史的な下落」局面にあるというニュース。背景分析や市場解説の記事と推定。具体的な下落率や原因の詳細は概要から不明。"
-  },
-  {
-    "title": "UBSが金価格予想を引き下げ、「失望の年」を反映 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-    "timestamp": "2026-12-01T10:54:00+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "UBSが金価格の2024年予想を引き下げ、「失望の年」と評価。金は年初からの期待に比べ値動きが限定的だった。アナリスト見解として金相場の軟調な見通しを示唆。"
-  },
-  {
-    "title": "原油価格が20%急落した後、市場は「供給過剰」に賭け始めたか？複数の機関が警告：楽観は禁物 - Moomoo",
-    "timestamp": "2026-12-01T08:18:18+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "原油は既に20%下落後、市場が供給過剰シナリオに賭け始めている。ただし複数機関が過度な楽観を警告し、基調転換の前提には慎重論が存在する状況。"
-  },
-  {
-    "title": "【動画】世界ニュース 1/12：原油価格が急落、5カ月ぶりの大幅下落。AIが眼疾患治療に新たな展望を開く - Vietnam.vn",
-    "timestamp": "2026-12-01T09:50:48+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "原油価格が5カ月ぶりの大幅下落を記録した。需要減速懸念やドル高の影響が考えられる。AIニュースは原油市場と無関連。"
-  },
-  {
-    "title": "日本：銅価格の高騰を受け、寺社仏閣で窃盗が横行。 - Vietnam.vn",
-    "timestamp": "2026-12-01T08:50:02+00:00",
-    "importance": 2,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "銅",
-    "summary": "銅価格高騰に伴い、日本の寺社仏閣から銅製品の窃盗が増加している。需要面では銅価格上昇を反映した社会現象だが、市場構造的な影響は限定的。"
-  },
-  {
-    "title": "世界のコモディティ市場は11月末に再び下落に転じた。 - Vietnam.vn",
-    "timestamp": "2026-12-01T08:42:05+00:00",
-    "importance": 2,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "コモディティ全般",
-    "summary": "11月末のコモディティ市場全般が下落トレンドに転じたという相場の振り返り報道。具体的な下落要因や銘柄別の詳細は不明。既に市場で織り込まれた結果の報告と考えられる。"
-  },
-  {
     "title": "金価格43%急落で韓国の金口座から約1,800億円消失…口座数は過去最高 - BigGo ファイナンス",
     "timestamp": "2026-12-02T06:56:00+00:00",
     "importance": 2,
@@ -242,28 +176,6 @@
     "summary": "WTI原油が日中5%上昇し104.68ドルの高値をつけた。ドル指数が20ポイント超上昇したことが背景にある。ブレント原油も同様に続伸している。"
   },
   {
-    "title": "銅価格の反発は技術的修正に過ぎない可能性、三つの圧力が重なり2027年の過剰は36.8万トンに達する見通し - BigGo ファイナンス",
-    "timestamp": "2026-12-01T10:25:00+00:00",
-    "importance": 4,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "銅",
-    "summary": "銅価格の最近の反発は一時的な技術的修正に過ぎず、需要減少・供給増加・在庫積増の三つの圧力が継続する見通し。2027年に36.8万トンの過剰供給が予想されており、構造的な下押し圧力が存在。"
-  },
-  {
-    "title": "銅価格の反発は、アントファガスタ株（LSE:ANTO）にとって状況を一変させる可能性あり - Simply Wall St",
-    "timestamp": "2026-12-01T14:13:57+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "銅",
-    "summary": "銅価格の反発がアントファガスタ株にプラスに作用する可能性を指摘。銅鉱山企業の収益性向上により株価の上昇シナリオを描く。既存の銅相場トレンドへのポジティブ解釈。"
-  },
-  {
     "title": "「盗まれたのは初めて びっくりした」エアコン室外機の盗難被害が深刻化 背景は銅の価格高騰 専門家は「重量化」や「センサーライト設置」などの予防措置を呼びかけ【2026人気記事】 - au Webポータル",
     "timestamp": "2026-12-02T01:01:28+00:00",
     "importance": 3,
@@ -284,17 +196,6 @@
     "source": "Google News",
     "commodity": "銅",
     "summary": "銅・運輸・優良株ETFの同時低迷がアメリカの景気減速を示唆。銅は景気先行指標として機能し、需要減退を反映している。米経済の軟化傾向が確認された。"
-  },
-  {
-    "title": "銅先物価格はオシレーターのシグナルがまちまちで日中の値動きが横ばいとなる中、5.58ドルのサポートを維持 - Traders Union",
-    "timestamp": "2026-12-01T09:26:05+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "銅",
-    "summary": "銅先物は5.58ドルのサポートレベルを維持しながら日中は横ばい値動き。テクニカルオシレーターのシグナルが混在しており、明確な方向性を欠いている状況。"
   },
   {
     "title": "１日の主要国際商品市況 - 株探",
@@ -911,5 +812,148 @@
     "source": "Google News",
     "commodity": "コモディティ全般",
     "summary": "2026年12月3日の主要国際商品市況の報道。具体的な価格データや方向性が記事概要に記載されていない。定期的な市況報告の可能性が高い。"
+  },
+  {
+    "title": "金価格が2%超下落、1オンス3,700ドル割れ ドル高で - BigGo ファイナンス",
+    "timestamp": "2026-12-04T13:35:00+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "金価格が2%超下落し、1オンス3,700ドルを割った。ドル高が主要な下落要因。金はドル建て商品であり、ドル強化は金需要の抑制材料となる。"
+  },
+  {
+    "title": "金価格、動意づく - 三菱マテリアル GOLDPARK",
+    "timestamp": "2026-12-04T05:20:05+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "金価格に動きが見られるとの観測記事。具体的な材料や数値が明示されていない。三菱マテリアルによる相場解説・振り返り的なコンテンツと考えられる。"
+  },
+  {
+    "title": "自民党畜酪委、補給金単価など決定へ議論開始 - 酪農乳業速報",
+    "timestamp": "2026-12-04T07:49:00+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "自民党畜酪委員会が酪農への補給金単価などについて議論を開始。国内乳製品市場への政策支援に関する定期的な検討プロセス。"
+  },
+  {
+    "title": "本日2026年12月5日の金価格は「急落」している。強気派の投機家は好機を待っているのだろうか？ロシア、中国、ポーランドの中央銀行の行動は一貫性を欠いている。 - Vietnam.vn",
+    "timestamp": "2026-12-04T15:06:36+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "本日の金価格が急落している。ロシア、中国、ポーランドの中央銀行の行動に一貫性がなく、強気派の投機家は押し目買い機会を探索している状況。"
+  },
+  {
+    "title": "WTI原油先物相場、軟調 82ドル台前半で推移 - TradingView",
+    "timestamp": "2026-12-04T11:54:06+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "WTI原油先物が82ドル台前半で軟調に推移している。具体的な下落要因は明記されていないが、相場の振り返り・観測記事と判断される。現在の価格帯は過去数ヶ月のレンジ内で、大きなサプライズはない。"
+  },
+  {
+    "title": "WTI原油先物が本日下落している理由とは - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+    "timestamp": "2026-12-04T12:32:00+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "WTI原油先物が本日下落している。記事はその理由を解説する内容と考えられる。具体的な下落要因は記事全文がないため特定できない。"
+  },
+  {
+    "title": "米国からの供給増加により、原油価格は下落を続けている。 - Vietnam.vn",
+    "timestamp": "2026-12-04T10:59:38+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "米国からの供給増加が継続しており、原油価格の下落圧力となっている。需給バランスの供給過剰傾向を示唆するニュース。既に市場で認識されている米国シェール増産の流れの続報。"
+  },
+  {
+    "title": "原油相場、2日間の上げ維持－ホルムズ海峡で米イラン衝突の激化懸念 - Bloomberg.com",
+    "timestamp": "2026-12-03T16:31:59+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "ホルムズ海峡における米イラン間の衝突激化懸念により、原油相場は2日間の上昇を維持している。地政学的リスクが供給途絶の可能性を高め、買い圧力が継続している。"
+  },
+  {
+    "title": "原油先物ほぼ横ばい、中東の供給混乱注視 前日2％超安（ロイター） - Yahoo!ニュース",
+    "timestamp": "2026-12-04T01:50:25+00:00",
+    "importance": 3,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "原油先物は前日2%超の下落後、ほぼ横ばいで推移。中東の供給混乱が引き続き注視されているが、現時点では価格を大きく動かす要因になっていない。"
+  },
+  {
+    "title": "【鎰勝工業 FY2026 Q3 決算説明会】銅価格高騰が粗利益を圧迫、EPS 2.31台湾ドルで前年比13.8%増 - BigGo ファイナンス",
+    "timestamp": "2026-12-04T09:44:00+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "銅",
+    "summary": "鎰勝工業のFY2026 Q3決算で銅価格高騰が粗利益を圧迫したが、EPS は前年比13.8%増の2.31台湾ドルを達成。銅価格上昇は既知の市場環境であり、企業業績への具体的な影響は既に織り込まれている。"
+  },
+  {
+    "title": "【唐鋒実業 FY2026 Q3 決算説明会】銅価格が2〜3倍に急騰、粗利益率10.1%へ急落 1株当たり損失0.22台湾ドル - BigGo ファイナンス",
+    "timestamp": "2026-12-04T09:14:00+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "銅",
+    "summary": "唐鋒実業のQ3決算で銅価格が2～3倍に急騰したにもかかわらず、粗利益率が10.1%に急落し1株当たり損失0.22台湾ドルを計上。銅価格上昇が仕入原価に転嫁できず収益性が悪化した。"
+  },
+  {
+    "title": "伊藤忠社長、オセアニア銅鉱山開発で初期的交渉－資源事業強化へ一歩 - Bloomberg.com",
+    "timestamp": "2026-12-04T09:24:47+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "銅",
+    "summary": "伊藤忠がオセアニア地域の銅鉱山開発に向けた初期交渉を開始。日本の大手商社による銅資源の権益確保・開発投資の方針を示唆。資源事業強化の一環として進行中。"
+  },
+  {
+    "title": "売り圧力が優勢となり、銅先物は短期的な下落基調 - Traders Union",
+    "timestamp": "2026-12-04T09:24:37+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "銅",
+    "summary": "銅先物が売り圧力に押されて短期的な下落トレンドを形成している。トレーダーズユニオンによる相場解説・振り返り記事。現在の弱気ポジションが市場に織り込まれている状況と考えられる。"
   }
 ]
