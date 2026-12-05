@@ -1,27 +1,5 @@
 [
   {
-    "title": "USGBC: US corn harvest second largest on record - World Grain",
-    "timestamp": "2026-12-02T15:23:24+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "Crop Progress/Production",
-    "commodity": "トウモロコシ",
-    "summary": "米国のトウモロコシ収穫量が過去2番目の大規模となることが確認された。豊作により供給量が大幅に増加し、トウモロコシ価格に下押し圧力がかかる見通し。国内需給緩和とグローバルなトウモロコシ市場への供給増加が懸念される。"
-  },
-  {
-    "title": "Oil Prices Climb Despite Crude Inventory Build - Yahoo Finance",
-    "timestamp": "2026-12-02T15:39:00+00:00",
-    "importance": 2,
-    "direction": "混合",
-    "event_type": "scheduled",
-    "surprise": "inline",
-    "source": "EIA原油在庫",
-    "commodity": "原油",
-    "summary": "EIAの週間原油在庫統計で在庫積み増しが報告されたにもかかわらず、原油価格が上昇した。通常は在庫増加は供給圧力として価格下押し要因となるが、市場の需要見通しやファンダメンタルズ評価が在庫データを相殺した形。需給バランスの複雑性が反映された結果。"
-  },
-  {
     "title": "EIA reports a rise in US crude oil stocks - https://www.engine.online/",
     "timestamp": "2026-12-03T06:35:52+00:00",
     "importance": 2,
@@ -31,17 +9,6 @@
     "source": "EIA原油在庫",
     "commodity": "原油",
     "summary": "EIAが米国原油在庫の増加を報告。在庫増加は供給過剰を示唆し、原油価格に下押し圧力となる。ただし具体的な増加量や前週比データが記事に記載されていないため、相場への影響度を正確に評価できない状況。"
-  },
-  {
-    "title": "US EIA Crude Oil Stocks Change (Nov/27) 3.288M vs. Exp. -0.4M (Prev. 1.109M) - Newsquawk",
-    "timestamp": "2026-12-02T15:50:00+00:00",
-    "importance": 4,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "high",
-    "source": "EIA原油在庫",
-    "commodity": "原油",
-    "summary": "11月27日のEIA原油在庫統計で、市場予想の-0.4M樽に対し、実績は+3.288M樽の大幅な増加となった。前週の+1.109M樽からさらに増加幅が拡大し、在庫の想定外の積み増しは原油価格に下落圧力をもたらす。需要の弱さまたは供給過剰を示唆する強いシグナル。"
   },
   {
     "title": "U.S. crude oil stockpiles rose for a fourth straight week, beating forecasts - Quartz",
