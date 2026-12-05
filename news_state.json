@@ -1,16 +1,5 @@
 [
   {
-    "title": "ユーロネクスト小麦、6週間ぶり高値後に下落 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-    "timestamp": "2026-12-02T16:27:00+00:00",
-    "importance": 2,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "小麦",
-    "summary": "ユーロネクスト小麦先物が6週間ぶりの高値を付けた後に下落。短期的な利益確定売りの圧力が生じている。技術的なリバウンド後の自然な調整局面と考えられる。"
-  },
-  {
     "title": "金価格、11月の下落率は2016年以来最大 アナリストは3,000ドル台前半までの下探りを警告 - BigGo ファイナンス",
     "timestamp": "2026-12-03T02:25:00+00:00",
     "importance": 3,
@@ -42,17 +31,6 @@
     "source": "Google News",
     "commodity": "金",
     "summary": "金価格が一時的に反発した。米雇用統計の発表が今後の価格動向の焦点となる見込み。現時点では相場の短期的な値動きの解説。"
-  },
-  {
-    "title": "ニューヨーク金先物市場概況･2日 3日ぶり反発 - TradingView",
-    "timestamp": "2026-12-02T20:28:05+00:00",
-    "importance": 2,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "ニューヨーク金先物が3日ぶりに反発した。市場概況の報道であり、具体的な価格変動幅や反発の要因が不明確である。"
   },
   {
     "title": "NY金先物は反発、米ADP雇用統計の下振れでドル売り優勢｜FX・為替ニュース - ザイFX！",
@@ -977,5 +955,71 @@
     "source": "Google News",
     "commodity": "コモディティ全般",
     "summary": "金が上昇する一方、原油・農産物・非鉄金属が広範に下落。リスク回避姿勢と需要懸念を反映した典型的な市場調整局面。特定のショックイベントではなく、既定路線の値動き。"
+  },
+  {
+    "title": "金価格急落でインドの金担保ローン借り手に追証、LTV上限超過で - BigGo ファイナンス",
+    "timestamp": "2026-12-05T15:25:00+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "金価格の急落により、インドの金担保ローン借り手がLTV（ローン・ツー・バリュー）上限超過に直面し、追証を迫られている。金価格下落時の担保価値減少に伴う自動的なメカニズム。"
+  },
+  {
+    "title": "金価格の週足が3.85%急騰、底打ち反発かそれとも一時的な回復か。来週のFRB政策が「勝敗を分ける鍵」に - Moomoo",
+    "timestamp": "2026-12-05T02:21:27+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "金価格が週足で3.85%上昇し、底打ちの可能性が指摘されている。ただし現時点では一時的な回復にとどまる可能性も高い。来週のFRB政策決定が今後の方向性を決定する重要な要因となる。"
+  },
+  {
+    "title": "NY原油・金相場（4日）－原油が続落 金は3日続伸(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+    "timestamp": "2026-12-04T23:11:03+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "NY原油は続落、金は3日続伸の相場観を示す相場解説。原油下落と金上昇という異なる方向性を記録。ドルやリスク環境の変化を背景とした通常のボラティリティ内の動き。"
+  },
+  {
+    "title": "米原油在庫が4週連続増加、原油価格は2%超下落 - ニュースと統計 - IndexBox",
+    "timestamp": "2026-12-05T04:40:24+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "米国の原油在庫が4週連続で増加し、市場の需給懸念を強める結果となった。これを受けて原油価格は2%超下落している。在庫増加は供給過剰圧力を示唆する定期統計。"
+  },
+  {
+    "title": "ＮＹ原油、終値１０１ドル台 供給不安、１カ月ぶり高値 - 山陽新聞",
+    "timestamp": "2026-12-05T01:29:16+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "NY原油が1カ月ぶり高値の101ドル台で終値。供給不安が主要な上昇要因となっている。短期的なボラティリティ上昇が見込まれる。"
+  },
+  {
+    "title": "原油価格は、相反する要因が絡み合う中で、変動の激しい取引週を終えた。 - Vietnam.vn",
+    "timestamp": "2026-12-05T04:03:09+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "原油価格が相反する要因により変動幅の大きい取引週を終えた。具体的な要因の詳細が不明確で、相場の振り返りコメント。現在のボラティリティ環境を示唆している。"
   }
 ]
