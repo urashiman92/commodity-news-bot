@@ -1,16 +1,5 @@
 [
   {
-    "title": "API reports a draw in US crude stocks – Trading Economics - https://www.engine.online/",
-    "timestamp": "2026-12-02T06:18:39+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "EIA原油在庫",
-    "commodity": "原油",
-    "summary": "API（米国石油協会）が米国原油在庫の減少（ドロー）を報告した。在庫の取り崩しは供給逼迫を示唆し、原油価格には上昇圧力となる。EIA公式統計との整合性確認が投資判断のポイント。"
-  },
-  {
     "title": "USGBC: US corn harvest second largest on record - World Grain",
     "timestamp": "2026-12-02T15:23:24+00:00",
     "importance": 3,
@@ -20,28 +9,6 @@
     "source": "Crop Progress/Production",
     "commodity": "トウモロコシ",
     "summary": "米国のトウモロコシ収穫量が過去2番目の大規模となることが確認された。豊作により供給量が大幅に増加し、トウモロコシ価格に下押し圧力がかかる見通し。国内需給緩和とグローバルなトウモロコシ市場への供給増加が懸念される。"
-  },
-  {
-    "title": "Copper price bounces after worst monthly loss in 15 years as stocks gain - Mining.com",
-    "timestamp": "2026-12-02T03:13:52+00:00",
-    "importance": 3,
-    "direction": "混合",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "鉱業・金属レポート",
-    "commodity": "銅",
-    "summary": "銅価格が15年ぶりの月間下落率を記録した後、反発局面を迎えている。株式市場の上昇が銅需要の見通し改善につながり、価格が下支えされている。ただし過去15年で最悪の月間パフォーマンスから回復途上にあり、依然として弱気相場環境が続いている可能性がある。"
-  },
-  {
-    "title": "EU Forces Boarded Russian Shadow Fleet Oil Tanker in Arabian Sea - Bloomberg.com",
-    "timestamp": "2026-12-02T09:59:17+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "原油",
-    "summary": "EUがアラビア海でロシアのシャドウフリート（制裁回避用タンカー）を拿捕した。ロシアの迂回的な石油輸出ルートへの直接的な取り締まりは供給リスク懸念を高め、原油価格の上昇圧力となる。制裁強化による供給減少と価格上昇の可能性が高まった。"
   },
   {
     "title": "Oil Prices Climb Despite Crude Inventory Build - Yahoo Finance",
@@ -196,28 +163,6 @@
     "source": "Reuters商品ニュース",
     "commodity": "原油",
     "summary": "コンチネンタル・リソーシズがベネズエラの油田ブロックにおいて新たな生産協定を締結した。ベネズエラは世界最大級の確認埋蔵量を保有するが、政治的制裁と生産インフラの劣化により産出量は大幅に低迷している。同協定は限定的ながらもベネズエラの産油能力回復の可能性を示唆し、中期的な供給サイドの圧力要因となる可能性がある。"
-  },
-  {
-    "title": "Stocks Churn on Bitcoin Rout as Nvidia Whipsaws: Markets Wrap - Bloomberg",
-    "timestamp": "2026-12-02T09:26:14+00:00",
-    "importance": 2,
-    "direction": "混合",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "コモディティ全般",
-    "summary": "ビットコイン急落に伴うリスクオフ相場でNvidiaが乱高下し、市場全体が揺らいでいる。暗号資産売却による流動性逼迫がコモディティ市場にも波及する可能性がある一方、市場混乱時には金（安全資産）への需要が生じ得る。個別コモディティへの直接的な供給・需要ショックではなく、マクロ流動性の問題が主要因。"
-  },
-  {
-    "title": "Stocks Churn on Bitcoin Rout as Nvidia Whipsaws: Markets Wrap - Bloomberg",
-    "timestamp": "2026-12-02T09:26:14+00:00",
-    "importance": 2,
-    "direction": "混合",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "金",
-    "summary": "ビットコイン急落に伴うリスクオフ相場でNvidiaが乱高下し、市場全体が揺らいでいる。暗号資産売却による流動性逼迫がコモディティ市場にも波及する可能性がある一方、市場混乱時には金（安全資産）への需要が生じ得る。個別コモディティへの直接的な供給・需要ショックではなく、マクロ流動性の問題が主要因。"
   },
   {
     "title": "Ukraine’s Refinery Strikes Leave Russia Facing Record Fuel Bill - Bloomberg",
@@ -592,5 +537,60 @@
     "source": "EIA原油在庫",
     "commodity": "コモディティ全般",
     "summary": "グローバルなサプライ供給途絶が原油価格を下支えしている。地政学的リスクや生産地域の問題により、供給懸念が継続。EIA在庫データと連動し、スポット価格には上昇圧力が加わる状況が続いている。"
+  },
+  {
+    "title": "CBOT Weekly: Fractional changes expected in December WASDE - Country Guide",
+    "timestamp": "2026-12-03T22:32:57+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "WASDE関連",
+    "commodity": "小麦",
+    "summary": "12月のWASDEレポートは微小な変更のみが予想されている。作付面積、生産量、在庫予測などで大幅な修正がなく、市場コンセンサスに沿った結果となる見込み。農産物価格への大きなインパクトは限定的と考えられる。"
+  },
+  {
+    "title": "CBOT Weekly: Fractional changes expected in December WASDE - Country Guide",
+    "timestamp": "2026-12-03T22:32:57+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "WASDE関連",
+    "commodity": "トウモロコシ",
+    "summary": "12月のWASDEレポートは微小な変更のみが予想されている。作付面積、生産量、在庫予測などで大幅な修正がなく、市場コンセンサスに沿った結果となる見込み。農産物価格への大きなインパクトは限定的と考えられる。"
+  },
+  {
+    "title": "CBOT Weekly: Fractional changes expected in December WASDE - Country Guide",
+    "timestamp": "2026-12-03T22:32:57+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "WASDE関連",
+    "commodity": "大豆",
+    "summary": "12月のWASDEレポートは微小な変更のみが予想されている。作付面積、生産量、在庫予測などで大幅な修正がなく、市場コンセンサスに沿った結果となる見込み。農産物価格への大きなインパクトは限定的と考えられる。"
+  },
+  {
+    "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027 - Bloomberg",
+    "timestamp": "2026-12-05T08:22:43+00:00",
+    "importance": 4,
+    "direction": "下落",
+    "event_type": "breaking",
+    "surprise": "high",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "原油",
+    "summary": "サウジアラビアが2027年1月のアジア向け全油種の公式販売価格（OSP）を引き下げた。これはOPEC+の減産政策継続下での価格引き下げであり、市場の需要懸念とアジア地域での競争激化を反映している。サウジの強気な減産姿勢にもかかわらず価格を下げる決断は、需給バランスの悪化と供給過剰圧力を示唆している。"
+  },
+  {
+    "title": "Barrick (B) Reports Attack at Pakistan’s Reko Diq Copper Mine - Bloomberg",
+    "timestamp": "2026-12-05T05:06:00+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "high",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "銅",
+    "summary": "パキスタンのレコディク銅鉱山（Reko Diq）がBarrick Goldの運営下で攻撃を受けた。同鉱山は世界有数の未開発銅資源であり、生産開始予定が遅延する可能性が高い。地政学的リスクの高まりにより、銅供給の不確実性が大幅に増加した。"
   }
 ]
