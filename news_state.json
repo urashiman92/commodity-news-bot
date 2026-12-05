@@ -1,38 +1,5 @@
 [
   {
-    "title": "金価格43%急落で韓国の金口座から約1,800億円消失…口座数は過去最高 - BigGo ファイナンス",
-    "timestamp": "2026-12-02T06:56:00+00:00",
-    "importance": 2,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "韓国の金口座から約1,800億円が消失した。金価格が43%急落したにもかかわらず、口座数は過去最高を記録。価格下落時の投資家行動を示す既出の相場展開。"
-  },
-  {
-    "title": "NY金先物相場、下げ渋り 3600ドル台前半で推移 - TradingView",
-    "timestamp": "2026-12-02T07:36:00+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "NY金先物が3600ドル台前半で推移し、下値を切り上げている状況。現在の価格帯での踏みとどまりを示唆するテクニカルな観測記事。具体的な材料や方向性は示されていない。"
-  },
-  {
-    "title": "株価と世界の原油価格は急騰したが、金価格は下落した。 - Vietnam.vn",
-    "timestamp": "2026-12-02T05:55:20+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "株価と原油価格が急騰する中、金価格は下落した。リスク資産選好の強まりにより、安全資産である金から資金流出が発生。市場のリスク・オン姿勢を反映した相場展開。"
-  },
-  {
     "title": "ユーロネクスト小麦、6週間ぶり高値後に下落 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
     "timestamp": "2026-12-02T16:27:00+00:00",
     "importance": 2,
@@ -251,17 +218,6 @@
     "source": "Google News",
     "commodity": "銅",
     "summary": "日本の株式市場で銅関連企業（三井金属など）を含む15社が前場で値動きを見せた。個別株の出来高・株価の短期変動を報じたもので、銅そのものの需給や価格材料ではない。"
-  },
-  {
-    "title": "ゴールドマン・サックス研報が警告する「脱グローバル化の罠」：原油・銅の価格上昇が投資能力を半減させ、商品市場の変動激化の恐れ - BigGo ファイナンス",
-    "timestamp": "2026-12-02T12:25:00+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "銅",
-    "summary": "ゴールドマン・サックスが脱グローバル化による原油・銅価格上昇を警告。商品市場のボラティリティ激化と投資能力の低下を指摘。インフレ圧力と供給リスク増加を懸念。"
   },
   {
     "title": "２日の主要国際商品市況 - 株探",
@@ -889,5 +845,137 @@
     "source": "Google News",
     "commodity": "原油",
     "summary": "NY原油が1カ月ぶりの高値となる101ドル台で終値。供給不安が主な上昇要因。市場心理が上向いているが、特段新しいショックではない。"
+  },
+  {
+    "title": "金価格、1月ピークから3分の1下落 キヨサキ氏と各国中銀が買い増しに動く - BigGo ファイナンス",
+    "timestamp": "2026-12-05T11:25:00+00:00",
+    "importance": 3,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "金価格が1月ピークから約33%下落。ロバート・キヨサキ氏や各国中銀が買い増し姿勢を示している。下落局面での機関投資家による買いシグナルが浮上。"
+  },
+  {
+    "title": "「【読者の声】金相場下落後も貴金属が買取の中心 「金は高く売れる」印象が強い」 - リユース経済新聞",
+    "timestamp": "2026-12-05T02:01:14+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "金相場が下落後も、リユース市場では貴金属買取が中心のままである。消費者心理として「金は高く売れる」という根強い印象が存続している。これは金価格下落後も需要の底堅さを示唆する市場心理の側面。"
+  },
+  {
+    "title": "ゴールド価格予想：2026年末に金価格は上昇する? - EBC Financial Group",
+    "timestamp": "2026-12-05T04:15:00+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "EBC Financial Groupが2026年末の金価格上昇を予想するコメンタリー。具体的な根拠や目標価格については記事から判断不可。アナリスト見解として軽微な注視程度。"
+  },
+  {
+    "title": "世界の金価格は1オンスあたり3,800ドルに迫る勢いで推移しており、SJCの金価格は1テールあたり1億3,800万ベトナムドンまで急騰している。 - Vietnam.vn",
+    "timestamp": "2026-12-05T08:47:58+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "金価格が1オンス3,800ドル手前まで上昇し、ベトナム市場でも連動して急騰している。既知のドル弱含みやインフレ懸念の継続を反映した動き。"
+  },
+  {
+    "title": "金価格が3,800ドル台に復帰！予想外の雇用統計が利上げシナリオを一変、ウォール街の弱気見方が一掃 - Moomoo",
+    "timestamp": "2026-12-05T02:58:29+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "scheduled",
+    "surprise": "high",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "米国雇用統計が予想外の弱い結果となり、FRBの利上げシナリオが後退。金利低下期待で金価格が3,800ドル台に復帰し、ウォール街の弱気見方が一掃された。"
+  },
+  {
+    "title": "原油価格が2日連続で下落、米在庫増と生産量過去最高が中東リスクプレミアムを圧倒 - BigGo ファイナンス",
+    "timestamp": "2026-12-05T05:35:00+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "米国の原油在庫増加と生産量が過去最高を更新したことで、原油価格が2日連続で下落。中東地政学リスクのプレミアムが供給過剰圧力に圧倒される形となった。"
+  },
+  {
+    "title": "サウジアラビア、アジア向け1月原油価格を3カ月連続で引き下げ - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+    "timestamp": "2026-12-05T09:24:00+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "scheduled",
+    "surprise": "inline",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "サウジアラビアがアジア向け1月原油価格を3カ月連続で引き下げ。需要減速と供給過剰懸念を反映した価格設定。OPECの継続的な価格調整局面を示唆。"
+  },
+  {
+    "title": "原油価格は、需要低迷の見通しと供給リスクの間で変動している。 - Vietnam.vn",
+    "timestamp": "2026-12-05T05:13:16+00:00",
+    "importance": 3,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "原油価格は需要低迷の見通しと供給リスク要因の間で揺らいでいる状況。需要側と供給側の相反する圧力が相場を二律背反的に変動させており、明確な方向性を欠いている。"
+  },
+  {
+    "title": "原油の調達時期で差が出る製油会社の損失補填額…結局「朝三暮四」となるのか？ - 매일경제",
+    "timestamp": "2026-12-05T09:11:27+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "韓国製油会社が原油調達時期による損失補填額の差異について論じている。調達タイミングに応じた価格差が企業の採算に影響を与えるが、根本的な市場構造は変わらないという指摘。"
+  },
+  {
+    "title": "ガソリン全国平均価格1L＝169円90銭 アメリカ・イラン直接交渉への期待から原油価格下落 補助金額も明日から1L＝36円70銭に縮小へ - TBS NEWS DIG",
+    "timestamp": "2026-12-05T08:54:36+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "米国とイランの直接交渉期待により原油価格が下落し、ガソリン全国平均は169円90銭まで低下。政府補助金も36円70銭に縮小予定。地政学的リスク軽減が相場を圧迫。"
+  },
+  {
+    "title": "米コモディティー市場－金が上昇 原油、ガソリン、天然ガス、銀、銅、トウモロコシ、小麦、大豆が下落(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+    "timestamp": "2026-12-04T23:25:03+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "コモディティ全般",
+    "summary": "米コモディティ市場で金が上昇した一方、原油・ガソリン・天然ガス・農産物（トウモロコシ、小麦、大豆）・産業金属（銀、銅）が広く下落。エネルギーと農産物の軟調が目立つ相場展開。"
+  },
+  {
+    "title": "米コモディティー市場－金が上昇 原油、ガソリン、天然ガス、銀、銅、トウモロコシ、小麦、大豆が下落 - TradingView",
+    "timestamp": "2026-12-04T23:24:03+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "コモディティ全般",
+    "summary": "金が上昇する一方、原油・農産物・非鉄金属が広範に下落。リスク回避姿勢と需要懸念を反映した典型的な市場調整局面。特定のショックイベントではなく、既定路線の値動き。"
   }
 ]
