@@ -11,39 +11,6 @@
     "summary": "API（米国石油協会）が米国原油在庫の減少（ドロー）を報告した。在庫の取り崩しは供給逼迫を示唆し、原油価格には上昇圧力となる。EIA公式統計との整合性確認が投資判断のポイント。"
   },
   {
-    "title": "USDA Final 2026 Crop Progress Report: Harvest and Winter Wheat Update - News and Statistics - IndexBox",
-    "timestamp": "2026-12-01T19:30:21+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "Crop Progress/Production",
-    "commodity": "小麦",
-    "summary": "USDA 2026年産最終作物進捗レポートが公表され、収穫状況と冬小麦の更新情報が示された。具体的な生産量や作付面積の数値が不明なため、市場への影響度は判断困難。定期的な進捗報告であり、大型サプライズの可能性は低い。"
-  },
-  {
-    "title": "USDA Final 2026 Crop Progress Report: Harvest and Winter Wheat Update - News and Statistics - IndexBox",
-    "timestamp": "2026-12-01T19:30:21+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "Crop Progress/Production",
-    "commodity": "トウモロコシ",
-    "summary": "USDA 2026年産最終作物進捗レポートが公表され、収穫状況と冬小麦の更新情報が示された。具体的な生産量や作付面積の数値が不明なため、市場への影響度は判断困難。定期的な進捗報告であり、大型サプライズの可能性は低い。"
-  },
-  {
-    "title": "USDA Final 2026 Crop Progress Report: Harvest and Winter Wheat Update - News and Statistics - IndexBox",
-    "timestamp": "2026-12-01T19:30:21+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "Crop Progress/Production",
-    "commodity": "大豆",
-    "summary": "USDA 2026年産最終作物進捗レポートが公表され、収穫状況と冬小麦の更新情報が示された。具体的な生産量や作付面積の数値が不明なため、市場への影響度は判断困難。定期的な進捗報告であり、大型サプライズの可能性は低い。"
-  },
-  {
     "title": "USGBC: US corn harvest second largest on record - World Grain",
     "timestamp": "2026-12-02T15:23:24+00:00",
     "importance": 3,
@@ -66,28 +33,6 @@
     "summary": "銅価格が15年ぶりの月間下落率を記録した後、反発局面を迎えている。株式市場の上昇が銅需要の見通し改善につながり、価格が下支えされている。ただし過去15年で最悪の月間パフォーマンスから回復途上にあり、依然として弱気相場環境が続いている可能性がある。"
   },
   {
-    "title": "Western allies to weigh more ship boardings to disrupt Russia's shadow fleet - Reuters",
-    "timestamp": "2026-12-01T20:32:49+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "西側同盟国がロシアのシャドーフリート（制裁回避船舶）を妨害するため、より多くの船舶臨検を検討している。これは石油輸送の制約強化を意味し、ロシア産原油の供給圧縮とグローバルな石油流通への混乱をもたらす可能性が高い。地政学的リスク拡大により、エネルギー価格全般の上昇圧力が顕在化する。"
-  },
-  {
-    "title": "Western allies to weigh more ship boardings to disrupt Russia's shadow fleet - Reuters",
-    "timestamp": "2026-12-01T20:32:49+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "Reuters商品ニュース",
-    "commodity": "コモディティ全般",
-    "summary": "西側同盟国がロシアのシャドーフリート（制裁回避船舶）を妨害するため、より多くの船舶臨検を検討している。これは石油輸送の制約強化を意味し、ロシア産原油の供給圧縮とグローバルな石油流通への混乱をもたらす可能性が高い。地政学的リスク拡大により、エネルギー価格全般の上昇圧力が顕在化する。"
-  },
-  {
     "title": "EU Forces Boarded Russian Shadow Fleet Oil Tanker in Arabian Sea - Bloomberg.com",
     "timestamp": "2026-12-02T09:59:17+00:00",
     "importance": 4,
@@ -97,17 +42,6 @@
     "source": "Bloomberg商品ニュース",
     "commodity": "原油",
     "summary": "EUがアラビア海でロシアのシャドウフリート（制裁回避用タンカー）を拿捕した。ロシアの迂回的な石油輸出ルートへの直接的な取り締まりは供給リスク懸念を高め、原油価格の上昇圧力となる。制裁強化による供給減少と価格上昇の可能性が高まった。"
-  },
-  {
-    "title": "Exxon Is Planning to Push Oil Production Up 10% to 50-Year High - Bloomberg.com",
-    "timestamp": "2026-12-01T23:49:36+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "原油",
-    "summary": "エクソンモービルが原油生産を10%増加させ、50年ぶりの高水準に引き上げる計画を発表。同社の戦略的な増産投資は、グローバル供給増加シグナルとなる。ただし実現には数年要し、短期的な市場影響は限定的。"
   },
   {
     "title": "Oil Prices Climb Despite Crude Inventory Build - Yahoo Finance",
@@ -548,5 +482,115 @@
     "source": "Reuters商品ニュース",
     "commodity": "原油",
     "summary": "ロシア産ウラル原油の割引拡大にもかかわらず、インドがサウジアラビア産原油の購入を継続している。ロシア産の価格競争力強化が、地政学的リスク回避姿勢の強いインドの購買決定には十分な影響を与えていないことを示唆。原油市場全体への大きな価格圧力にはなっていない状況。"
+  },
+  {
+    "title": "What Farmers Need to Know Before the December WASDE Report - Successful Farming",
+    "timestamp": "2026-12-04T19:26:54+00:00",
+    "importance": 3,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "WASDE関連",
+    "commodity": "トウモロコシ",
+    "summary": "12月のWASDE報告書を控え、農家が事前に把握すべき情報をまとめた解説記事。米国の穀物生産見通し、在庫統計、価格見通しなどが毎月発表されるWASDE報告は市場予想を大きく左右する定期統計。農家と投資家にとって極めて重要だが、本記事は報告書前の準備ガイダンスのため、具体的な数値変更情報は含まれていない。"
+  },
+  {
+    "title": "What Farmers Need to Know Before the December WASDE Report - Successful Farming",
+    "timestamp": "2026-12-04T19:26:54+00:00",
+    "importance": 3,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "WASDE関連",
+    "commodity": "小麦",
+    "summary": "12月のWASDE報告書を控え、農家が事前に把握すべき情報をまとめた解説記事。米国の穀物生産見通し、在庫統計、価格見通しなどが毎月発表されるWASDE報告は市場予想を大きく左右する定期統計。農家と投資家にとって極めて重要だが、本記事は報告書前の準備ガイダンスのため、具体的な数値変更情報は含まれていない。"
+  },
+  {
+    "title": "What Farmers Need to Know Before the December WASDE Report - Successful Farming",
+    "timestamp": "2026-12-04T19:26:54+00:00",
+    "importance": 3,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "WASDE関連",
+    "commodity": "大豆",
+    "summary": "12月のWASDE報告書を控え、農家が事前に把握すべき情報をまとめた解説記事。米国の穀物生産見通し、在庫統計、価格見通しなどが毎月発表されるWASDE報告は市場予想を大きく左右する定期統計。農家と投資家にとって極めて重要だが、本記事は報告書前の準備ガイダンスのため、具体的な数値変更情報は含まれていない。"
+  },
+  {
+    "title": "What Farmers Need to Know Before the December WASDE Report - Successful Farming",
+    "timestamp": "2026-12-04T19:26:54+00:00",
+    "importance": 3,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "WASDE関連",
+    "commodity": "コモディティ全般",
+    "summary": "12月のWASDE報告書を控え、農家が事前に把握すべき情報をまとめた解説記事。米国の穀物生産見通し、在庫統計、価格見通しなどが毎月発表されるWASDE報告は市場予想を大きく左右する定期統計。農家と投資家にとって極めて重要だが、本記事は報告書前の準備ガイダンスのため、具体的な数値変更情報は含まれていない。"
+  },
+  {
+    "title": "December WASDE Report: Corn and Wheat Stocks Could Rise as Soybean Demand Strengthens - AgroLatam",
+    "timestamp": "2026-12-04T22:57:19+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "WASDE関連",
+    "commodity": "トウモロコシ",
+    "summary": "12月WASDE報告書により、大豆需要の強化が予想される一方で、トウモロコシと小麦の在庫が増加する可能性が示唆された。大豆の需要増強は国際的な食料需給を改善させる要因だが、他穀物の在庫増加は価格下押し圧力となる見通し。穀物市場内での相対的なポジション調整が必要。"
+  },
+  {
+    "title": "December WASDE Report: Corn and Wheat Stocks Could Rise as Soybean Demand Strengthens - AgroLatam",
+    "timestamp": "2026-12-04T22:57:19+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "WASDE関連",
+    "commodity": "小麦",
+    "summary": "12月WASDE報告書により、大豆需要の強化が予想される一方で、トウモロコシと小麦の在庫が増加する可能性が示唆された。大豆の需要増強は国際的な食料需給を改善させる要因だが、他穀物の在庫増加は価格下押し圧力となる見通し。穀物市場内での相対的なポジション調整が必要。"
+  },
+  {
+    "title": "December WASDE Report: Corn and Wheat Stocks Could Rise as Soybean Demand Strengthens - AgroLatam",
+    "timestamp": "2026-12-04T22:57:19+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "WASDE関連",
+    "commodity": "大豆",
+    "summary": "12月WASDE報告書により、大豆需要の強化が予想される一方で、トウモロコシと小麦の在庫が増加する可能性が示唆された。大豆の需要増強は国際的な食料需給を改善させる要因だが、他穀物の在庫増加は価格下押し圧力となる見通し。穀物市場内での相対的なポジション調整が必要。"
+  },
+  {
+    "title": "USDA Reports Leave Grain Markets Moving Sideways as Oklahoma Growers Weigh Wheat and ARC/PLC Decisions - Oklahoma Farm Report",
+    "timestamp": "2026-12-04T18:50:54+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "WASDE関連",
+    "commodity": "小麦",
+    "summary": "USDAレポート発表後、穀物市場は方向感に乏しく横ばい推移。オクラホマ州の生産者は小麦作付とARC/PLC政策枠組みの意思決定を検討中。市場は既知情報の消化局面にあり、大きな価格変動要因を欠く状況が続いている。"
+  },
+  {
+    "title": "USDA Reports Leave Grain Markets Moving Sideways as Oklahoma Growers Weigh Wheat and ARC/PLC Decisions - Oklahoma Farm Report",
+    "timestamp": "2026-12-04T18:50:54+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "WASDE関連",
+    "commodity": "コモディティ全般",
+    "summary": "USDAレポート発表後、穀物市場は方向感に乏しく横ばい推移。オクラホマ州の生産者は小麦作付とARC/PLC政策枠組みの意思決定を検討中。市場は既知情報の消化局面にあり、大きな価格変動要因を欠く状況が続いている。"
+  },
+  {
+    "title": "Crude Prices Underpinned by Global Supply Disruptions - Nasdaq",
+    "timestamp": "2026-12-02T21:46:00+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "EIA原油在庫",
+    "commodity": "コモディティ全般",
+    "summary": "グローバルなサプライ供給途絶が原油価格を下支えしている。地政学的リスクや生産地域の問題により、供給懸念が継続。EIA在庫データと連動し、スポット価格には上昇圧力が加わる状況が続いている。"
   }
 ]
