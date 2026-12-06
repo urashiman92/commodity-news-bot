@@ -77,17 +77,6 @@
     "summary": "NY金先物が3800ドル台まで上昇。ビットコイン急落などリスク資産売却による資金流入で金の買い需要が増加。リスク回避相場の典型的な展開。"
   },
   {
-    "title": "金価格が一夜で3760ドルに急騰、米雇用統計の弱含みで利上げ懸念が緩和 - BigGo ファイナンス",
-    "timestamp": "2026-12-03T15:06:00+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "high",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "米雇用統計が予想を下回る弱い結果となり、FRBの利上げ継続への懸念が緩和された。金は利上げ環境で下押し圧力を受けるため、利上げ期待の後退は金にとって支援材料となった。一夜で3760ドルへの急騰は、市場参加者の予想外のインパクトを示唆している。"
-  },
-  {
     "title": "シティ、3カ月後の金価格目標を3700ドルに引き下げ - Infoseek",
     "timestamp": "2026-12-04T00:42:20+00:00",
     "importance": 3,
@@ -154,28 +143,6 @@
     "summary": "NY市場でダウ平均が100ドル超下落し、原油先物も2.64ドル安で引けた。リスク回避ムードが広がった。"
   },
   {
-    "title": "ＮＹ株反発、２ １ ３ドル高 原油相場の急落好感、買い - 山陽新聞",
-    "timestamp": "2026-12-03T16:18:09+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "原油相場の急落がNY株式市場に好感され、買い優勢で213ドル高となった。原油下落はインフレ圧力軽減の見方が支援材料となった。コモディティ投資家にとっては原油の下押し圧力継続を示唆する相場展開。"
-  },
-  {
-    "title": "原油反落、北海ブレントは93ドル付近－中東の緊張続くも利益確定売り - Bloomberg.com",
-    "timestamp": "2026-12-03T16:31:59+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "北海ブレント原油が93ドル付近で反落。中東の地政学的緊張は継続しているが、市場参加者による利益確定売りが優位。供給懸念と需要冷却のバランスが調整局面へ。"
-  },
-  {
     "title": "原油先物2ドル超下落、米在庫増と過去最高の生産が重し - Infoseek",
     "timestamp": "2026-12-03T21:02:05+00:00",
     "importance": 3,
@@ -185,17 +152,6 @@
     "source": "Google News",
     "commodity": "原油",
     "summary": "米国の原油在庫増加と過去最高の生産量が供給過剰圧力となり、原油先物が2ドルを超えて下落。需給バランスの悪化が価格を押し下げ。"
-  },
-  {
-    "title": "WTI原油先物相場、軟調 85ドル台前半で推移 - TradingView",
-    "timestamp": "2026-12-03T14:02:06+00:00",
-    "importance": 2,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "WTI原油先物が85ドル台前半での軟調推移を記録。現物市場の弱気ムードが継続している状況。具体的な新規材料や供給ショックなしでの緩やかな下押し圧力。"
   },
   {
     "title": "銅は0.5%高の1トン1万2424ドルで引け、ビットコイン急落とハイテク株の乱高下が市場を揺さぶる - BigGo ファイナンス",
@@ -350,17 +306,6 @@
     "source": "Google News",
     "commodity": "原油",
     "summary": "米国からの供給増加が継続しており、原油価格の下落圧力となっている。需給バランスの供給過剰傾向を示唆するニュース。既に市場で認識されている米国シェール増産の流れの続報。"
-  },
-  {
-    "title": "原油相場、2日間の上げ維持－ホルムズ海峡で米イラン衝突の激化懸念 - Bloomberg.com",
-    "timestamp": "2026-12-03T16:31:59+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "ホルムズ海峡における米イラン間の衝突激化懸念により、原油相場は2日間の上昇を維持している。地政学的リスクが供給途絶の可能性を高め、買い圧力が継続している。"
   },
   {
     "title": "原油先物ほぼ横ばい、中東の供給混乱注視 前日2％超安（ロイター） - Yahoo!ニュース",
@@ -988,5 +933,104 @@
     "source": "Google News",
     "commodity": "原油",
     "summary": "日本政府が補正予算でガソリン補助を継続する方針。原油価格上昇に対する家計支援措置。既定路線の政策対応で市場予想の範囲内。"
+  },
+  {
+    "title": "Gold Price on 16 November 2026 - Gold Price",
+    "timestamp": "2026-12-06T15:45:59+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "2026年11月16日の金価格に関する情報。具体的な価格データや市場動向の詳細が不明。定期的な価格情報提供の一環と思われる。"
+  },
+  {
+    "title": "金価格は本日2026年12月7日、上昇しており、底打ちの兆候が見られる。現在ほど強力な下支え要因は滅多にない。 - Vietnam.vn",
+    "timestamp": "2026-12-06T15:34:35+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "金価格が上昇し底打ちの兆候が見られるとの解説。強力な下支え要因が存在することが指摘されている。現在の相場観についてのアナリスト見解。"
+  },
+  {
+    "title": "金価格の購買力は1980年のピーク時近くまで急落：70％暴落から学ぶ教訓。 - Vietnam.vn",
+    "timestamp": "2026-12-06T14:04:49+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "金の実質購買力が1980年のピーク時に近づくまで低下したという分析記事。過去70年間の金価格調整を振り返り、現在の金相場が歴史的高値名目価格にもかかわらずインフレ調整後は相対的に弱いポジションにあることを指摘している。"
+  },
+  {
+    "title": "本日（12月6日）の最新の金価格は横ばいです。買い手が姿を消し、多くの金販売店では依然として売れ行きが低迷しています。 - Vietnam.vn",
+    "timestamp": "2026-12-06T14:50:20+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "ベトナムの金市場で12月6日、金価格は横ばい推移。買い手が減少し、多くの販売店で売れ行きが低迷している状況が報告されている。需要の弱さが価格を圧迫する材料。"
+  },
+  {
+    "title": "2027年の旧正月期間中のアジアにおける旺盛な需要は、金価格を押し上げるのに十分な力となるだろうか？ - Vietnam.vn",
+    "timestamp": "2026-12-06T15:44:38+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "2027年の旧正月期間中のアジアにおける金需要の増加が価格を支援する可能性を探るコメンタリー。旧正月時期の金装飾品購入需要は毎年恒例。将来の需要見通しについての解説記事。"
+  },
+  {
+    "title": "サウジアラビアはアジア向け原油価格を3ヶ月連続で引き下げ、湾岸地域の供給回復が市場競争を激化させています。 - Moomoo",
+    "timestamp": "2026-12-06T06:43:46+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "サウジアラビアがアジア向け原油価格を3ヶ月連続で引き下げており、湾岸地域の供給回復により市場競争が激化している。供給増加と価格引き下げは原油相場への下押し圧力となっている。"
+  },
+  {
+    "title": "ＮＹ株３日続伸、９０ドル上昇 ハイテク株高、原油安好感 - 山陽新聞",
+    "timestamp": "2026-12-06T10:11:15+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "NY株が3日続伸し90ドル上昇。ハイテク株の堅調が主因。原油安がポジティブ要因として評価されている。"
+  },
+  {
+    "title": "サウジアラビアは2027年1月に、アジア向けに販売するすべての種類の石油の価格を引き下げる予定だ。 - Vietnam.vn",
+    "timestamp": "2026-12-06T01:02:05+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "サウジアラビアがアジア向け石油価格を2027年1月に引き下げる方針を発表。需要が弱いアジア市場での価格競争力維持の姿勢を示唆。供給過剰懸念による下押し圧力が存在。"
+  },
+  {
+    "title": "東証、一時８００円超安 利益確定で、原油高も重荷 - 山陽新聞",
+    "timestamp": "2026-12-06T04:30:00+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "東証が800円超の下落。利益確定売りが主因だが、原油高が重荷として働いている。株式市場の調整局面と原油相場の上昇圧力が対抗している状況。"
   }
 ]
