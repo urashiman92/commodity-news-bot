@@ -1,115 +1,5 @@
 [
   {
-    "title": "世界の金価格が1オンスあたり3,700ドルに迫る中、国内の金買取店も同時に買取価格を引き上げている。 - Vietnam.vn",
-    "timestamp": "2026-12-03T10:18:33+00:00",
-    "importance": 2,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "世界の金価格が1オンス3,700ドル付近まで上昇している。ベトナムの金買取店も国際価格に連動して買取価格を引き上げている。金相場の上昇に伴う国内市場の動きを報じたもの。"
-  },
-  {
-    "title": "金価格が一時反発｜米雇用統計が焦点 - EBC Financial Group",
-    "timestamp": "2026-12-03T07:30:00+00:00",
-    "importance": 3,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "金価格が一時的に反発した。米雇用統計の発表が今後の価格動向の焦点となる見込み。現時点では相場の短期的な値動きの解説。"
-  },
-  {
-    "title": "米ADPデータが利上げ期待を後退させ、金価格は安値から反発したが、レンジ相場の脱却は依然難しく、米雇用統計の発表を待っている。 - Moomoo",
-    "timestamp": "2026-12-03T04:32:48+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "米ADP雇用統計が予想より弱い結果となり、FRBの利上げ観測が後退。金価格は安値から反発したが、明確なトレンド転換には至らずレンジ相場が継続。次の米雇用統計発表が次の値動きの鍵となる。"
-  },
-  {
-    "title": "原油相場、2日間の上げ維持－ホルムズ海峡で米イラン衝突の激化懸念 - Bloomberg.com",
-    "timestamp": "2026-12-03T07:36:00+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "ホルムズ海峡での米イラン衝突懸念により、原油相場が2日間の上昇基調を維持している。地政学リスクの高まりが供給リスク要因として作用。具体的な衝突の有無や規模は未確認のため、今後の展開が価格決定要因となる。"
-  },
-  {
-    "title": "原油価格が下落し、米ドルは21カ月ぶりの高値に上昇した。 - Vietnam.vn",
-    "timestamp": "2026-12-03T09:36:36+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "原油価格が下落し、米ドルが21カ月ぶりの高値を更新した。ドル高は輸入国にとって原油購買力を低下させるため、価格下押し圧力となっている。"
-  },
-  {
-    "title": "ブレント原油、95ドル突破－その引き金は？ - IDNFinancials",
-    "timestamp": "2026-12-03T04:40:00+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "ブレント原油が95ドルを突破した。タイトルは引き金を示唆するが、記事本文が参照できないため詳細な要因は不明。地政学的リスク、供給懸念、需要見通しなどが背景にある可能性。"
-  },
-  {
-    "title": "【禾昌興業 FY2026 Q3 決算説明会】金・銅価格の急騰が粗利益を圧迫、台湾の禾昌興業は今期前三半期で赤字転落 EPS -0.60台湾ドル - BigGo ファイナンス",
-    "timestamp": "2026-12-03T10:14:00+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "銅",
-    "summary": "台湾の禾昌興業がFY2026 Q3決算で赤字転落（EPS -0.60台湾ドル）。金・銅価格の急騰が原材料コストを押し上げ、粗利益が圧迫された。企業業績悪化は銅需要の弱さを示唆。"
-  },
-  {
-    "title": "銅価格の反発、供給増加が上値を抑制する見通し＝ANZ - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-    "timestamp": "2026-12-03T04:29:00+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "銅",
-    "summary": "ANZが銅価格の反発トレンドについて分析し、供給増加が今後の上値を抑制する見通しを発表。市場心理は前向きも、供給面の圧力が価格上昇の制約要因になる可能性。"
-  },
-  {
-    "title": "銅先物が3日続伸、AI関連株への楽観回復が支え－米雇用統計にも注目 - Bloomberg.com",
-    "timestamp": "2026-12-03T05:52:00+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "銅",
-    "summary": "銅先物が3日連続で上昇。AI関連株への楽観ムードの回復が買い材料となっている。米雇用統計など今後の経済指標に注目が集まっている。"
-  },
-  {
-    "title": "動いた株・出来た株（前場）part1：ブイ・テクノロジー、三井金属など15社(フィスコ) - Yahoo!ファイナンス",
-    "timestamp": "2026-12-03T05:11:07+00:00",
-    "importance": 1,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "銅",
-    "summary": "日本の株式市場で銅関連企業（三井金属など）を含む15社が前場で値動きを見せた。個別株の出来高・株価の短期変動を報じたもので、銅そのものの需給や価格材料ではない。"
-  },
-  {
     "title": "シティ、3カ月後の金価格目標を3700ドルに引き下げ - Reuters",
     "timestamp": "2026-12-04T00:42:33+00:00",
     "importance": 3,
@@ -339,17 +229,6 @@
     "source": "Google News",
     "commodity": "銅",
     "summary": "レゾナック、ブイ・テクノロジー、三井金属など複数銘柄が前日に値動きした。個別株価の振り返り・解説ニュース。"
-  },
-  {
-    "title": "買いの支えと中立的なモメンタムのなか、銅先物価格はレンジ内で推移するのでしょうか？ - Traders Union",
-    "timestamp": "2026-12-03T09:24:54+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "銅",
-    "summary": "銅先物が買い支えと中立的なモメンタムの中でレンジ相場を形成しているとの解説。具体的な需給データや価格変動幅の記載がなく、市場の現状分析に留まっている。"
   },
   {
     "title": "前日に動いた銘柄 part1レゾナック、ブイ・テクノロジー、三井金属など - まぐまぐ",
@@ -988,5 +867,126 @@
     "source": "Google News",
     "commodity": "原油",
     "summary": "ベトナムのガソリン価格が世界原油価格下落に連動して下げた。12月6日時点でE5ガソリンは1リットル17,840ベトナムドン。既に報じられた世界的原油安の地域別価格反映。"
+  },
+  {
+    "title": "国際金価格が1オンス3,800ドル目前、ベトナムSJC金地金は1両1億3,800万ドンに上昇 - BigGo ファイナンス",
+    "timestamp": "2026-12-06T04:55:00+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "国際金価格が1オンス3,800ドル手前まで上昇。ベトナムSJC金地金も連動して上昇。既存トレンドの継続を示すニュース。"
+  },
+  {
+    "title": "Gold Price on 20 November 2026 - Gold Price",
+    "timestamp": "2026-12-06T02:26:22+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "2026年11月20日時点の金価格に関する報道。具体的な価格データや市場材料が不明。単なる価格情報の提示と見られる。"
+  },
+  {
+    "title": "本日の金価格（12月6日午後）：変動なし - Vietnam.vn",
+    "timestamp": "2026-12-06T06:55:01+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "12月6日午後の金価格に変動がなかったという報道。市場環境に大きな変化がないことを示唆している。ベトナムの地域ニュースサイトによる日次価格レポート。"
+  },
+  {
+    "title": "金価格は本日12月6日に更新され、週末にかけて急騰した。ビットコインの存続​​に対する懸念から、投資家は上昇傾向に賭けている。 - Vietnam.vn",
+    "timestamp": "2026-12-06T03:32:22+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "金価格が12月6日時点で週末にかけて急騰している。ビットコイン存続への懸念が投資家をリスク回避資産である金への投資に向かわせている。既存の安全資産需要の範囲内での動き。"
+  },
+  {
+    "title": "専門家は、来週も金価格が上昇し続けると予測している。 - Vietnam.vn",
+    "timestamp": "2026-12-06T05:42:54+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "専門家が来週の金価格上昇継続を予測。既に報じられた継続的な上昇トレンドの観測記事。具体的な新規材料や根拠が明記されていない。"
+  },
+  {
+    "title": "台幣黃金 | TAIFEX_TGF 2026/12 先物チャートとリアルタイム相場 - BigGo ファイナンス",
+    "timestamp": "2026-12-05T19:11:47+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "台湾先物取引所のTAIFEX_TGF（台湾ドル建て金先物）2026年12月限のリアルタイム相場チャートを提供するポータルページ。市場情報の提示のみで、新規ニュースイベントではない。"
+  },
+  {
+    "title": "来週の金価格：楽観論が再燃、市場はFRBの金利決定を待つ。 - Vietnam.vn",
+    "timestamp": "2026-12-06T05:30:06+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "来週のFRB金利決定を控え、市場のリスク選好が回復傾向。金価格は楽観論の再燃と中央銀行の政策方向性に注視されている。"
+  },
+  {
+    "title": "金価格は2週連続上昇後の予測値。 - Vietnam.vn",
+    "timestamp": "2026-12-06T03:07:19+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "金価格が2週連続上昇後の見通しに関する解説記事。具体的な上昇要因や今後の予測値が不明確。市場トレンドの振り返りと予測のコメンタリー。"
+  },
+  {
+    "title": "ＮＹ株反発、２１３ドル高 原油相場の急落好感、買い - 山陽新聞",
+    "timestamp": "2026-12-05T23:14:17+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "NY株が213ドル高で反発した。原油相場の急落が好感されて買いが入った。株価上昇と原油下落の連動が確認される相場展開。"
+  },
+  {
+    "title": "OPECの影響力は「薄まりつつある」―トランプ政権下でもなお重要と専門家 - 財経新聞",
+    "timestamp": "2026-12-06T03:32:00+00:00",
+    "importance": 3,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "OPEC の市場支配力が徐々に減少している趋勢が指摘されている。トランプ政権下でも同機構の重要性は継続するとの専門家見解。シェールオイル増産やエネルギー多様化が背景。"
+  },
+  {
+    "title": "【独自】補正予算、ガソリン補助を継続へ 原油高で家計支援 - 山陽新聞",
+    "timestamp": "2026-12-05T23:15:37+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "日本政府が補正予算でガソリン補助を継続する方針。原油価格上昇に対する家計支援措置。既定路線の政策対応で市場予想の範囲内。"
   }
 ]
