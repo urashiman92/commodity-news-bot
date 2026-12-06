@@ -1,16 +1,5 @@
 [
   {
-    "title": "金価格、11月の下落率は2016年以来最大 アナリストは3,000ドル台前半までの下探りを警告 - BigGo ファイナンス",
-    "timestamp": "2026-12-03T02:25:00+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "金価格が11月に2016年以来最大の下落率を記録。アナリストは今後、3,000ドル台前半への下探りの可能性を指摘している。現在の調整局面は既に市場に織り込まれつつある動き。"
-  },
-  {
     "title": "世界の金価格が1オンスあたり3,700ドルに迫る中、国内の金買取店も同時に買取価格を引き上げている。 - Vietnam.vn",
     "timestamp": "2026-12-03T10:18:33+00:00",
     "importance": 2,
@@ -33,28 +22,6 @@
     "summary": "金価格が一時的に反発した。米雇用統計の発表が今後の価格動向の焦点となる見込み。現時点では相場の短期的な値動きの解説。"
   },
   {
-    "title": "NY金先物は反発、米ADP雇用統計の下振れでドル売り優勢｜FX・為替ニュース - ザイFX！",
-    "timestamp": "2026-12-02T23:00:00+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "米ADP雇用統計が予想を下回ったことでドル売りが優勢となり、金先物が反発した。ドル安は金の購買力向上につながるため、金価格を支援する要因となっている。"
-  },
-  {
-    "title": "米雇用統計を前に金価格が上昇分を返上 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-    "timestamp": "2026-12-03T02:20:00+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "米雇用統計発表を控え、金価格が上昇分を返上した。金は米金利上昇見通しに対して軟調。統計結果待ちの様子見ムードが広がっている。"
-  },
-  {
     "title": "米ADPデータが利上げ期待を後退させ、金価格は安値から反発したが、レンジ相場の脱却は依然難しく、米雇用統計の発表を待っている。 - Moomoo",
     "timestamp": "2026-12-03T04:32:48+00:00",
     "importance": 3,
@@ -64,28 +31,6 @@
     "source": "Google News",
     "commodity": "金",
     "summary": "米ADP雇用統計が予想より弱い結果となり、FRBの利上げ観測が後退。金価格は安値から反発したが、明確なトレンド転換には至らずレンジ相場が継続。次の米雇用統計発表が次の値動きの鍵となる。"
-  },
-  {
-    "title": "世界の金価格、FRB利上げ観測にもかかわらず1オンス52ドル急騰 - BigGo ファイナンス",
-    "timestamp": "2026-12-03T00:56:00+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "金価格が1オンス52ドル上昇。FRB利上げ観測があるにもかかわらず金は買われており、地政学的リスクや実質金利低下など複合要因が作用している可能性。"
-  },
-  {
-    "title": "原油先物3日続伸、ホルムズ海峡の船舶攻撃増で供給懸念続く - Reuters",
-    "timestamp": "2026-12-03T02:33:00+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "ホルムズ海峡での船舶攻撃が増加し、原油供給リスクが意識されている。先物は3日続伸で、地政学的リスク・プレミアムが徐々に積み上がっている状況。ただし既に報道されている継続的な懸念の延長線上の動き。"
   },
   {
     "title": "原油相場、2日間の上げ維持－ホルムズ海峡で米イラン衝突の激化懸念 - Bloomberg.com",
@@ -108,39 +53,6 @@
     "source": "Google News",
     "commodity": "原油",
     "summary": "原油価格が下落し、米ドルが21カ月ぶりの高値を更新した。ドル高は輸入国にとって原油購買力を低下させるため、価格下押し圧力となっている。"
-  },
-  {
-    "title": "訂正-原油先物3日続伸、ホルムズ海峡の船舶攻撃増で供給懸念続く - ニューズウィーク日本版",
-    "timestamp": "2026-12-03T02:33:00+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "ホルムズ海峡での船舶攻撃が増加し、原油供給懸念が継続している。先物市場は3日続伸で上昇圧力が続く状況。地政学的リスクが価格を支持。"
-  },
-  {
-    "title": "訂正-原油先物3日続伸、ホルムズ海峡の船舶攻撃増で供給懸念続く - ｄメニューニュース",
-    "timestamp": "2026-12-03T02:33:00+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "ホルムズ海峡での船舶攻撃が増加し、原油供給途絶の懸念が継続している。先物相場は3日続伸で上昇基調。地政学的リスク要因が市場心理を支えている。"
-  },
-  {
-    "title": "ホルムズ海峡での衝突が供給懸念を持続、原油相場は高安まちまち - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-    "timestamp": "2026-12-03T01:10:00+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "ホルムズ海峡での衝突事件が発生し、原油供給に対する懸念が継続。地政学的リスクが意識される中で相場は不安定な推移。供給途絶の可能性が市場心理に影響。"
   },
   {
     "title": "ブレント原油、95ドル突破－その引き金は？ - IDNFinancials",
@@ -196,50 +108,6 @@
     "source": "Google News",
     "commodity": "銅",
     "summary": "日本の株式市場で銅関連企業（三井金属など）を含む15社が前場で値動きを見せた。個別株の出来高・株価の短期変動を報じたもので、銅そのものの需給や価格材料ではない。"
-  },
-  {
-    "title": "２日の主要国際商品市況 - 株探",
-    "timestamp": "2026-12-02T23:20:00+00:00",
-    "importance": 1,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "コモディティ全般",
-    "summary": "2日の主要国際商品市況についての相場振り返り記事。具体的な商品別価格動向や材料の詳細は提示されていない。"
-  },
-  {
-    "title": "米コモディティー市場－原油、ガソリン、天然ガス、金、銀、銅、トウモロコシ、大豆が上昇(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
-    "timestamp": "2026-12-02T23:24:03+00:00",
-    "importance": 2,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "コモディティ全般",
-    "summary": "米コモディティ市場で広範な商品が上昇。原油、エネルギー、貴金属、農産物など複数セクターで同時上昇。相場観測記事であり具体的な材料は明記されていない。"
-  },
-  {
-    "title": "２日の主要国際商品市況 (2026年12月3日掲載) - ライブドアニュース",
-    "timestamp": "2026-12-02T23:20:43+00:00",
-    "importance": 1,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "コモディティ全般",
-    "summary": "12月2日の主要国際商品市況についての定期的なマーケット振り返り記事。具体的な商品価格や変動要因の詳細が不明。"
-  },
-  {
-    "title": "２日の主要国際商品市況 - ライブドアニュース",
-    "timestamp": "2026-12-02T23:20:43+00:00",
-    "importance": 1,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "コモディティ全般",
-    "summary": "2日の主要国際商品市況についての定期報道。具体的な価格データや市場動向の詳細が記事本文に含まれていないため、評価が困難。"
   },
   {
     "title": "シティ、3カ月後の金価格目標を3700ドルに引き下げ - Reuters",
@@ -1021,5 +889,104 @@
     "source": "Google News",
     "commodity": "原油",
     "summary": "原油価格が相反する要因により変動幅の大きい取引週を終えた。具体的な要因の詳細が不明確で、相場の振り返りコメント。現在のボラティリティ環境を示唆している。"
+  },
+  {
+    "title": "Gold Price on 14 November 2026 - Gold Price",
+    "timestamp": "2026-12-05T21:00:11+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "2026年11月14日の金価格に関する報道。具体的な価格データや市場材料が不明。単なる価格情報の配信と見られる。"
+  },
+  {
+    "title": "なぜ銀行各社の2027年の金価格予測は1000ドル以上も異なるのか？ - Vietnam.vn",
+    "timestamp": "2026-12-06T01:02:04+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "銀行各社の2027年金価格予測が1000ドル以上の開きがある。複数のマクロ経済シナリオと金利見通しの相違が予測幅を拡大させている。市場参加者の見方が分散している状況を示唆している。"
+  },
+  {
+    "title": "2026年12月6日の今日の金価格：今週はずっと上昇しているが、買い手は依然として200万ベトナムドンの損失を被っている。 - Vietnam.vn",
+    "timestamp": "2026-12-06T02:16:13+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "ベトナムの金価格が今週上昇傾向にある。しかし個別の買い手が200万ベトナムドン（約10-15USD相当）の損失を被っている状況。ローカル市場の個人投資家の局所的な損失についての記事。"
+  },
+  {
+    "title": "本日（12月6日）の金価格：世界の金価格は週末のため休場となり、国内価格は変動なし。 - Vietnam.vn",
+    "timestamp": "2026-12-06T01:06:04+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "12月6日の金価格について、世界市場が週末休場のため取引がなく、国内価格も変動なしという報告。定期的な価格情報の提供に過ぎない。"
+  },
+  {
+    "title": "インドネシアのプガダイン、金地金価格が一斉に上昇 ガレリ24とUBSは1グラム当たり2.2万ルピア値上がり - BigGo ファイナンス",
+    "timestamp": "2026-12-05T07:05:00+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "インドネシアの金販売業者（プガダイン、ガレリ24、UBS）の金地金小売価格が1グラム当たり2.2万ルピア上昇。地域的な小売価格の変動を報じるもので、グローバル金市場の大きなニュースではない。"
+  },
+  {
+    "title": "本日（12月6日）の金価格：SJC、DOJI、PNJは横ばい、金リングは高水準を維持。 - Vietnam.vn",
+    "timestamp": "2026-12-06T00:50:19+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "ベトナムの金価格を扱った日次レポート。SJC、DOJI、PNJの主要小売業者が横ばいで推移し、金リングは高水準を維持している状況を記載。市場の日常的な価格動向の報告。"
+  },
+  {
+    "title": "本日の燃料価格（12月6日）：世界の原油価格は、上昇と下落が入り混じった1週間となりました。 - Vietnam.vn",
+    "timestamp": "2026-12-05T23:52:03+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "12月6日の燃料価格ニュース。世界原油価格は過去1週間、上昇と下落が混在し、明確な方向性を示さない動きとなっている。"
+  },
+  {
+    "title": "東証、一時８００円超安 利益確定で、原油高も重荷 - 山陽新聞",
+    "timestamp": "2026-12-05T21:48:05+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "東証が一時800円超の下落。利益確定売りと原油高が株式市場の重荷となった。株価下落は原油先物への逆相関を示唆している。"
+  },
+  {
+    "title": "本日（12月6日）の燃料価格：世界の原油価格が下落し、E5ガソリンは現在1リットルあたり17,840ベトナムドンとなっています。 - Vietnam.vn",
+    "timestamp": "2026-12-06T00:50:08+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "ベトナムのガソリン価格が世界原油価格下落に連動して下げた。12月6日時点でE5ガソリンは1リットル17,840ベトナムドン。既に報じられた世界的原油安の地域別価格反映。"
   }
 ]
