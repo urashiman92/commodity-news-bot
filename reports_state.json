@@ -11,17 +11,6 @@
     "summary": "EIAが米国原油在庫の増加を報告。在庫増加は供給過剰を示唆し、原油価格に下押し圧力となる。ただし具体的な増加量や前週比データが記事に記載されていないため、相場への影響度を正確に評価できない状況。"
   },
   {
-    "title": "U.S. crude oil stockpiles rose for a fourth straight week, beating forecasts - Quartz",
-    "timestamp": "2026-12-02T20:14:23+00:00",
-    "importance": 2,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "high",
-    "source": "EIA原油在庫",
-    "commodity": "原油",
-    "summary": "米国の原油在庫が4週連続で増加し、市場予想を上回った。需要見通しの弱気化を示唆し、原油価格に下押し圧力がかかる可能性がある。供給過剰気味の市場環境が続いていることが確認された。"
-  },
-  {
     "title": "Crude Oil Price Forecast: Four Straight Inventory Builds Challenge Bulls - FXEmpire",
     "timestamp": "2026-12-03T13:04:16+00:00",
     "importance": 3,
@@ -110,28 +99,6 @@
     "summary": "原油は供給増と湾岸地域の船舶攻撃のリスクのバランスで揺れている。供給圧力が上昇する一方、地政学的リスクが価格を支える要因として作用。投資家は両要因の綱引きの中で持ち高を調整している状況。"
   },
   {
-    "title": "EXCLUSIVE: Exxon inspects large Venezuela oil project in which Russia has a stake, sources say - Reuters",
-    "timestamp": "2026-12-02T21:09:20+00:00",
-    "importance": 3,
-    "direction": "混合",
-    "event_type": "breaking",
-    "surprise": "unknown",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "米エクソンモービルがロシアの権益を含むベネズエラの大型石油プロジェクトの検査を実施。地政学的緊張とサンクション環境下での検査であり、今後のプロジェクト進展の可否が注目される。ベネズエラ産油量の変動リスクが市場に影響する可能性がある。"
-  },
-  {
-    "title": "Continental signs production agreement for oil block in Venezuela - Reuters",
-    "timestamp": "2026-12-02T22:37:25+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "unknown",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "コンチネンタル・リソーシズがベネズエラの油田ブロックにおいて新たな生産協定を締結した。ベネズエラは世界最大級の確認埋蔵量を保有するが、政治的制裁と生産インフラの劣化により産出量は大幅に低迷している。同協定は限定的ながらもベネズエラの産油能力回復の可能性を示唆し、中期的な供給サイドの圧力要因となる可能性がある。"
-  },
-  {
     "title": "Ukraine’s Refinery Strikes Leave Russia Facing Record Fuel Bill - Bloomberg",
     "timestamp": "2026-12-03T15:51:50+00:00",
     "importance": 4,
@@ -185,50 +152,6 @@
     "source": "WASDE関連",
     "commodity": "コモディティ全般",
     "summary": "ICE綿花先物が3ヶ月高値付近で推移している。輸出需要の堅調と作物懸念が価格を支えている。WASDEなどの供給見通し更新を背景に、綿花市場ではサプライサイドの不確実性が認識されている。"
-  },
-  {
-    "title": "Grain Storage in 2026: How Elevators Made Room for Harvest - Grain Journal",
-    "timestamp": "2026-12-02T23:03:00+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "scheduled",
-    "surprise": "low",
-    "source": "Crop Progress/Production",
-    "commodity": "トウモロコシ",
-    "summary": "2026年の穀物収穫期に向け、エレベーター（穀物貯蔵施設）が保管容量を確保するための対策状況についてのレポート。施設の在庫管理戦略や保管能力の最適化に関する業界動向を記事化したもので、直接的な供給ショックや生産量の重大な変更は報じられていない。"
-  },
-  {
-    "title": "Grain Storage in 2026: How Elevators Made Room for Harvest - Grain Journal",
-    "timestamp": "2026-12-02T23:03:00+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "scheduled",
-    "surprise": "low",
-    "source": "Crop Progress/Production",
-    "commodity": "小麦",
-    "summary": "2026年の穀物収穫期に向け、エレベーター（穀物貯蔵施設）が保管容量を確保するための対策状況についてのレポート。施設の在庫管理戦略や保管能力の最適化に関する業界動向を記事化したもので、直接的な供給ショックや生産量の重大な変更は報じられていない。"
-  },
-  {
-    "title": "Grain Storage in 2026: How Elevators Made Room for Harvest - Grain Journal",
-    "timestamp": "2026-12-02T23:03:00+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "scheduled",
-    "surprise": "low",
-    "source": "Crop Progress/Production",
-    "commodity": "大豆",
-    "summary": "2026年の穀物収穫期に向け、エレベーター（穀物貯蔵施設）が保管容量を確保するための対策状況についてのレポート。施設の在庫管理戦略や保管能力の最適化に関する業界動向を記事化したもので、直接的な供給ショックや生産量の重大な変更は報じられていない。"
-  },
-  {
-    "title": "Grain Storage in 2026: How Elevators Made Room for Harvest - Grain Journal",
-    "timestamp": "2026-12-02T23:03:00+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "scheduled",
-    "surprise": "low",
-    "source": "Crop Progress/Production",
-    "commodity": "コモディティ全般",
-    "summary": "2026年の穀物収穫期に向け、エレベーター（穀物貯蔵施設）が保管容量を確保するための対策状況についてのレポート。施設の在庫管理戦略や保管能力の最適化に関する業界動向を記事化したもので、直接的な供給ショックや生産量の重大な変更は報じられていない。"
   },
   {
     "title": "Copper rises as tech rebound, Asia stock outflows point to tight supply - Investify",
@@ -317,17 +240,6 @@
     "source": "WASDE関連",
     "commodity": "コモディティ全般",
     "summary": "ICE綿花先物が3ヶ月ぶりの高値付近で推移。輸出需要の堅調さと作付懸念が価格を支えている。WASDEなどの供給見通し情報が背景にあり、綿花セクターの需給逼迫感が継続している状況が示唆される。"
-  },
-  {
-    "title": "Crude Prices Underpinned by Global Supply Disruptions - Nasdaq",
-    "timestamp": "2026-12-02T21:46:00+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "EIA原油在庫",
-    "commodity": "原油",
-    "summary": "グローバルな供給途絶が原油価格を支えているとのレポート。地政学的リスクや生産地での操業停止により、需給が逼迫している状況が継続。EIA在庫統計と組み合わせて市場の供給懸念が顕在化している。"
   },
   {
     "title": "Beyond the AI Boom: The World's Growing Need for Copper - Streetwise Reports",
@@ -493,17 +405,6 @@
     "source": "WASDE関連",
     "commodity": "コモディティ全般",
     "summary": "USDAレポート発表後、穀物市場は方向感に乏しく横ばい推移。オクラホマ州の生産者は小麦作付とARC/PLC政策枠組みの意思決定を検討中。市場は既知情報の消化局面にあり、大きな価格変動要因を欠く状況が続いている。"
-  },
-  {
-    "title": "Crude Prices Underpinned by Global Supply Disruptions - Nasdaq",
-    "timestamp": "2026-12-02T21:46:00+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "EIA原油在庫",
-    "commodity": "コモディティ全般",
-    "summary": "グローバルなサプライ供給途絶が原油価格を下支えしている。地政学的リスクや生産地域の問題により、供給懸念が継続。EIA在庫データと連動し、スポット価格には上昇圧力が加わる状況が続いている。"
   },
   {
     "title": "CBOT Weekly: Fractional changes expected in December WASDE - Country Guide",
