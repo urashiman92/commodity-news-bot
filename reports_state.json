@@ -1,82 +1,5 @@
 [
   {
-    "title": "Crude Oil Price Forecast: Four Straight Inventory Builds Challenge Bulls - FXEmpire",
-    "timestamp": "2026-12-03T13:04:16+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "EIA原油在庫",
-    "commodity": "原油",
-    "summary": "EIA原油在庫が4週連続で積み増しており、原油相場の上昇要因に対する逆風となっている。複数週にわたる在庫積み増しは供給過剰を示唆し、価格上昇トレンドを制限する可能性が高い。需給バランスの悪化が懸念される状況。"
-  },
-  {
-    "title": "USDA Lowers Net Farm Income, Raises Production Expenses Again - Successful Farming",
-    "timestamp": "2026-12-03T15:21:45+00:00",
-    "importance": 4,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "inline",
-    "source": "Crop Progress/Production",
-    "commodity": "トウモロコシ",
-    "summary": "USDAが2024年度の純農業所得を引き下げ、同時に生産費用を再度上方修正した。農家の収益性悪化が加速する中、生産コスト増加は穀物農家への圧力を高める。肥料・燃料・機械費の上昇が主因で、農業部門全体の採算悪化が顕著。"
-  },
-  {
-    "title": "USDA Lowers Net Farm Income, Raises Production Expenses Again - Successful Farming",
-    "timestamp": "2026-12-03T15:21:45+00:00",
-    "importance": 4,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "inline",
-    "source": "Crop Progress/Production",
-    "commodity": "小麦",
-    "summary": "USDAが2024年度の純農業所得を引き下げ、同時に生産費用を再度上方修正した。農家の収益性悪化が加速する中、生産コスト増加は穀物農家への圧力を高める。肥料・燃料・機械費の上昇が主因で、農業部門全体の採算悪化が顕著。"
-  },
-  {
-    "title": "USDA Lowers Net Farm Income, Raises Production Expenses Again - Successful Farming",
-    "timestamp": "2026-12-03T15:21:45+00:00",
-    "importance": 4,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "inline",
-    "source": "Crop Progress/Production",
-    "commodity": "大豆",
-    "summary": "USDAが2024年度の純農業所得を引き下げ、同時に生産費用を再度上方修正した。農家の収益性悪化が加速する中、生産コスト増加は穀物農家への圧力を高める。肥料・燃料・機械費の上昇が主因で、農業部門全体の採算悪化が顕著。"
-  },
-  {
-    "title": "USDA Lowers Net Farm Income, Raises Production Expenses Again - Successful Farming",
-    "timestamp": "2026-12-03T15:21:45+00:00",
-    "importance": 4,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "inline",
-    "source": "Crop Progress/Production",
-    "commodity": "コモディティ全般",
-    "summary": "USDAが2024年度の純農業所得を引き下げ、同時に生産費用を再度上方修正した。農家の収益性悪化が加速する中、生産コスト増加は穀物農家への圧力を高める。肥料・燃料・機械費の上昇が主因で、農業部門全体の採算悪化が顕著。"
-  },
-  {
-    "title": "Oil falls as investors weigh mounting supply against Gulf shipping attacks - Reuters",
-    "timestamp": "2026-12-03T15:55:43+00:00",
-    "importance": 3,
-    "direction": "混合",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "原油は供給増と湾岸地域の船舶攻撃のリスクのバランスで揺れている。供給圧力が上昇する一方、地政学的リスクが価格を支える要因として作用。投資家は両要因の綱引きの中で持ち高を調整している状況。"
-  },
-  {
-    "title": "Ukraine’s Refinery Strikes Leave Russia Facing Record Fuel Bill - Bloomberg",
-    "timestamp": "2026-12-03T15:51:50+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "原油",
-    "summary": "ウクライナによるロシア製油所への継続的な攻撃により、ロシアは記録的な燃料輸入コストに直面している。国内精製能力の喪失が加速し、ロシアは燃料を海外から調達する必要性が増加。これは世界的な石油精製能力の逼迫とエネルギー価格上昇圧力をもたらす。"
-  },
-  {
     "title": "CBOT Weekly: Fractional changes expected in December WASDE - The Western Producer",
     "timestamp": "2026-12-03T22:29:49+00:00",
     "importance": 2,
@@ -119,28 +42,6 @@
     "source": "WASDE関連",
     "commodity": "コモディティ全般",
     "summary": "ICE綿花先物が3ヶ月高値付近で推移している。輸出需要の堅調と作物懸念が価格を支えている。WASDEなどの供給見通し更新を背景に、綿花市場ではサプライサイドの不確実性が認識されている。"
-  },
-  {
-    "title": "Copper rises as tech rebound, Asia stock outflows point to tight supply - Investify",
-    "timestamp": "2026-12-03T12:00:19+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "鉱業・金属レポート",
-    "commodity": "銅",
-    "summary": "テクノロジー関連の需要回復とアジア株の資金流出により、銅相場が上昇。供給逼迫が継続していることが価格を支えている。技術産業の景気回復が銅需要を刺激し、同時にアジア市場の資金再配分がコモディティシフトをもたらしている。"
-  },
-  {
-    "title": "Copper rises as tech rebound, Asia stock outflows point to tight supply - Investify",
-    "timestamp": "2026-12-03T12:00:19+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "鉱業・金属レポート",
-    "commodity": "コモディティ全般",
-    "summary": "テクノロジー関連の需要回復とアジア株の資金流出により、銅相場が上昇。供給逼迫が継続していることが価格を支えている。技術産業の景気回復が銅需要を刺激し、同時にアジア市場の資金再配分がコモディティシフトをもたらしている。"
   },
   {
     "title": "Oil extends decline as rising US supply offsets Middle East disruptions - Reuters",
@@ -394,5 +295,49 @@
     "source": "Bloomberg商品ニュース",
     "commodity": "銅",
     "summary": "パキスタンのレコディク銅鉱山（Reko Diq）がBarrick Goldの運営下で攻撃を受けた。同鉱山は世界有数の未開発銅資源であり、生産開始予定が遅延する可能性が高い。地政学的リスクの高まりにより、銅供給の不確実性が大幅に増加した。"
+  },
+  {
+    "title": "Todd Hubbs on Oklahoma Grain Markets as Producers Eye 2027 Crop Risks and Input Costs - Oklahoma Farm Report",
+    "timestamp": "2026-12-04T16:18:25+00:00",
+    "importance": 2,
+    "direction": "混合",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "WASDE関連",
+    "commodity": "トウモロコシ",
+    "summary": "オクラホマ州の穀物市場情報として、Todd Hubbsが2027年産作付に向けた生産者の懸念事項を解説。主に投入コスト上昇と作付リスク評価が焦点。具体的な価格予想や在庫データは記事タイトルからは不明だが、農家の経営判断に影響する要因分析が主体。"
+  },
+  {
+    "title": "Todd Hubbs on Oklahoma Grain Markets as Producers Eye 2027 Crop Risks and Input Costs - Oklahoma Farm Report",
+    "timestamp": "2026-12-04T16:18:25+00:00",
+    "importance": 2,
+    "direction": "混合",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "WASDE関連",
+    "commodity": "小麦",
+    "summary": "オクラホマ州の穀物市場情報として、Todd Hubbsが2027年産作付に向けた生産者の懸念事項を解説。主に投入コスト上昇と作付リスク評価が焦点。具体的な価格予想や在庫データは記事タイトルからは不明だが、農家の経営判断に影響する要因分析が主体。"
+  },
+  {
+    "title": "Todd Hubbs on Oklahoma Grain Markets as Producers Eye 2027 Crop Risks and Input Costs - Oklahoma Farm Report",
+    "timestamp": "2026-12-04T16:18:25+00:00",
+    "importance": 2,
+    "direction": "混合",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "WASDE関連",
+    "commodity": "大豆",
+    "summary": "オクラホマ州の穀物市場情報として、Todd Hubbsが2027年産作付に向けた生産者の懸念事項を解説。主に投入コスト上昇と作付リスク評価が焦点。具体的な価格予想や在庫データは記事タイトルからは不明だが、農家の経営判断に影響する要因分析が主体。"
+  },
+  {
+    "title": "Taiwan tenders for estimated 100,000 tons of wheat of US-origin - Reuters",
+    "timestamp": "2026-12-04T17:26:59+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Reuters商品ニュース",
+    "commodity": "小麦",
+    "summary": "台湾が米国産小麦の入札を実施し、推定10万トンの購入を検討している。これは台湾の定期的な穀物調達活動の一環であり、米国産小麦への需要継続を示すもの。入札規模は市場全体では限定的だが、アジア地域の需要動向を反映する指標となる。"
   }
 ]
