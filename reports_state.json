@@ -1,16 +1,5 @@
 [
   {
-    "title": "EIA reports a rise in US crude oil stocks - https://www.engine.online/",
-    "timestamp": "2026-12-03T06:35:52+00:00",
-    "importance": 2,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "EIA原油在庫",
-    "commodity": "原油",
-    "summary": "EIAが米国原油在庫の増加を報告。在庫増加は供給過剰を示唆し、原油価格に下押し圧力となる。ただし具体的な増加量や前週比データが記事に記載されていないため、相場への影響度を正確に評価できない状況。"
-  },
-  {
     "title": "Crude Oil Price Forecast: Four Straight Inventory Builds Challenge Bulls - FXEmpire",
     "timestamp": "2026-12-03T13:04:16+00:00",
     "importance": 3,
@@ -64,28 +53,6 @@
     "source": "Crop Progress/Production",
     "commodity": "コモディティ全般",
     "summary": "USDAが2024年度の純農業所得を引き下げ、同時に生産費用を再度上方修正した。農家の収益性悪化が加速する中、生産コスト増加は穀物農家への圧力を高める。肥料・燃料・機械費の上昇が主因で、農業部門全体の採算悪化が顕著。"
-  },
-  {
-    "title": "Is OPEC about to implode? - The Economist",
-    "timestamp": "2026-12-03T10:23:19+00:00",
-    "importance": 4,
-    "direction": "混合",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "OPEC関連",
-    "commodity": "原油",
-    "summary": "エコノミスト誌がOPECの分裂リスクを警告するコンテンタリー。サウジアラビアを中心とした減産同盟とUAE、イラクなどの増産志向の対立構図が深まっており、カルテル内の結束力低下が懸念される。OPEC統一行動の不確実性が高まれば、原油価格のボラティリティ拡大は不可避。"
-  },
-  {
-    "title": "Is OPEC about to implode? - The Economist",
-    "timestamp": "2026-12-03T10:23:19+00:00",
-    "importance": 4,
-    "direction": "混合",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "OPEC関連",
-    "commodity": "コモディティ全般",
-    "summary": "エコノミスト誌がOPECの分裂リスクを警告するコンテンタリー。サウジアラビアを中心とした減産同盟とUAE、イラクなどの増産志向の対立構図が深まっており、カルテル内の結束力低下が懸念される。OPEC統一行動の不確実性が高まれば、原油価格のボラティリティ拡大は不可避。"
   },
   {
     "title": "Oil falls as investors weigh mounting supply against Gulf shipping attacks - Reuters",
@@ -198,17 +165,6 @@
     "summary": "原油は1バレルあたり2ドル下落して引け越えた。市場は供給増加の懸念とペルシャ湾のタンカー攻撃のリスク要因の双方を評価している。供給サイドのプレッシャーが地政学的リスクプレミアムを相殺した形となっている。"
   },
   {
-    "title": "Serbia's Russian-owned NIS oil firm seeks US sanctions waiver extension - Reuters",
-    "timestamp": "2026-12-03T08:50:57+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "セルビアの露系石油企業NISが米国制裁の適用除外延長を申請。ロシア産原油への米国の制裁圧力が続く中での継続的な交渉。制裁適用除外の是否により、セルビア経由の露油流通に影響。"
-  },
-  {
     "title": "Gold Holds Gain as AI-Driven Crypto Rout Revives Haven demand - Bloomberg.com",
     "timestamp": "2026-12-04T07:21:00+00:00",
     "importance": 3,
@@ -240,28 +196,6 @@
     "source": "WASDE関連",
     "commodity": "コモディティ全般",
     "summary": "ICE綿花先物が3ヶ月ぶりの高値付近で推移。輸出需要の堅調さと作付懸念が価格を支えている。WASDEなどの供給見通し情報が背景にあり、綿花セクターの需給逼迫感が継続している状況が示唆される。"
-  },
-  {
-    "title": "Beyond the AI Boom: The World's Growing Need for Copper - Streetwise Reports",
-    "timestamp": "2026-12-03T08:00:00+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "鉱業・金属レポート",
-    "commodity": "銅",
-    "summary": "AIブームを超えた銅需要の成長論を扱うレポート。電気自動車、再生可能エネルギー、スマートグリッド等のグリーンテクノロジー普及により、銅の構造的な長期需要増が見込まれる。従来のAI関連需要の一時的な盛り上がりに留まらず、エネルギー転換全体が銅需給を引き締める方向と示唆。"
-  },
-  {
-    "title": "Beyond the AI Boom: The World's Growing Need for Copper - Streetwise Reports",
-    "timestamp": "2026-12-03T08:00:00+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "鉱業・金属レポート",
-    "commodity": "コモディティ全般",
-    "summary": "AIブームを超えた銅需要の成長論を扱うレポート。電気自動車、再生可能エネルギー、スマートグリッド等のグリーンテクノロジー普及により、銅の構造的な長期需要増が見込まれる。従来のAI関連需要の一時的な盛り上がりに留まらず、エネルギー転換全体が銅需給を引き締める方向と示唆。"
   },
   {
     "title": "Rebuffing Iraq exit reports, OPEC chief warns of oil market turmoil if alliance collapses - Al-Monitor",
