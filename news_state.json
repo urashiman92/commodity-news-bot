@@ -1,16 +1,5 @@
 [
   {
-    "title": "シティ、3カ月後の金価格目標を3700ドルに引き下げ - Reuters",
-    "timestamp": "2026-12-04T00:42:33+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "シティが金の3ヶ月先目標価格を3700ドルに引き下げた。従来目標からの下方修正は、足元の金価格上昇に対する慎重姿勢を示唆。ドル強化やFRB金利据置観測が背景か。"
-  },
-  {
     "title": "金価格2.6%上昇、米NFP発表を前に市場は様子見 - IDNFinancials",
     "timestamp": "2026-12-04T02:20:00+00:00",
     "importance": 2,
@@ -22,39 +11,6 @@
     "summary": "金価格が2.6%上昇した。米雇用統計(NFP)発表を控え、市場が様子見姿勢。金の下支え要因は金利動向への不確実性。"
   },
   {
-    "title": "シティ、3カ月後の金価格目標を3700ドルに引き下げ - TradingView",
-    "timestamp": "2026-12-04T00:29:36+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "シティが3カ月先の金価格目標を3700ドルに引き下げたとの報道。現在の金価格水準から見た目標引き下げは、金相場への弱気シグナルとなる。アナリスト予想の修正は市場心理に影響を与える可能性がある。"
-  },
-  {
-    "title": "金価格(ゴールド)見通し(市況ニュース)：金価格は74.2ドル高、ビットコイン急落で安全資産に買い（2026年12月4日） - OANDA証券",
-    "timestamp": "2026-12-03T22:47:06+00:00",
-    "importance": 2,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "金価格が74.2ドル上昇。ビットコイン急落に伴い、安全資産としての金への買いが入った。リスク回避の流れが金に好材料となっている。"
-  },
-  {
-    "title": "シティ、3カ月後の金価格目標を3700ドルに引き下げ - ニューズウィーク日本版",
-    "timestamp": "2026-12-04T00:42:00+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "シティが3カ月後の金価格目標を3700ドルに引き下げたとの報道。同行のアナリスト見解による目標値修正で、現在の相場水準からは下方修正を示唆。ドル高やFRB金利据え置きの継続を背景とした弱気シナリオの反映と考えられる。"
-  },
-  {
     "title": "世界の金価格は2％以上上昇し、2週間ぶりの高値をつけた。 - Vietnam.vn",
     "timestamp": "2026-12-04T02:45:24+00:00",
     "importance": 2,
@@ -64,39 +20,6 @@
     "source": "Google News",
     "commodity": "金",
     "summary": "金価格が2%以上上昇し2週間ぶりの高値を更新した。短期的な技術的リバウンドまたは定期的なボラティリティの範囲内と考えられる。背景となる需給・マクロ要因の詳細は記事から不明。"
-  },
-  {
-    "title": "NY金先物は続伸、ビットコイン急落などリスク回避の動きで3800ドル台に｜FX・為替ニュース - ザイFX！",
-    "timestamp": "2026-12-03T23:05:00+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "NY金先物が3800ドル台まで上昇。ビットコイン急落などリスク資産売却による資金流入で金の買い需要が増加。リスク回避相場の典型的な展開。"
-  },
-  {
-    "title": "シティ、3カ月後の金価格目標を3700ドルに引き下げ - Infoseek",
-    "timestamp": "2026-12-04T00:42:20+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "シティが3ヶ月後の金価格目標を3700ドルに引き下げた。従来目標からの下方修正は、ドル強気やFRB金利据え置き見通しなどの背景がある。アナリスト予想の下振れは金相場にネガティブ。"
-  },
-  {
-    "title": "原油先物2ドル超下落、米在庫増と過去最高の生産が重し - Reuters",
-    "timestamp": "2026-12-03T21:02:16+00:00",
-    "importance": 4,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "inline",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "米国の原油在庫増加と過去最高の生産量が市場の供給過剰懸念を強化。先物は2ドル超下落し、需給バランスの悪化が価格を圧迫。ファンダメンタルズは弱気相場を裏付けている。"
   },
   {
     "title": "原油先物ほぼ横ばい、中東の供給混乱注視 前日2％超安 - ニューズウィーク日本版",
@@ -130,105 +53,6 @@
     "source": "Google News",
     "commodity": "原油",
     "summary": "原油先物は前日2%超の下落後、ほぼ横ばいで推移。中東の供給混乱リスクが注視されており、市場は警戒姿勢を維持している状況。"
-  },
-  {
-    "title": "NY市場動向（取引終了）:ダウ100.45ドル安（速報）、原油先物2.64ドル安 ｜FX・為替ニュース - ザイFX！",
-    "timestamp": "2026-12-03T23:20:00+00:00",
-    "importance": 2,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "NY市場でダウ平均が100ドル超下落し、原油先物も2.64ドル安で引けた。リスク回避ムードが広がった。"
-  },
-  {
-    "title": "原油先物2ドル超下落、米在庫増と過去最高の生産が重し - Infoseek",
-    "timestamp": "2026-12-03T21:02:05+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "inline",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "米国の原油在庫増加と過去最高の生産量が供給過剰圧力となり、原油先物が2ドルを超えて下落。需給バランスの悪化が価格を押し下げ。"
-  },
-  {
-    "title": "銅は0.5%高の1トン1万2424ドルで引け、ビットコイン急落とハイテク株の乱高下が市場を揺さぶる - BigGo ファイナンス",
-    "timestamp": "2026-12-04T00:35:00+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "銅",
-    "summary": "銅は0.5%高で引け、小幅な上昇。ビットコイン急落とハイテク株の乱高下といったマクロ環境の変動が市場を揺さぶっている。銅自体には明確な供給・需要ショックは見当たらない。"
-  },
-  {
-    "title": "ＪＸ金属、銅建値５万円上げ - 日刊鉄鋼新聞 Japan Metal Daily",
-    "timestamp": "2026-12-03T20:00:00+00:00",
-    "importance": 2,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "銅",
-    "summary": "JX金属が銅の建値を5万円引き上げた。国内銅市場における定期的な価格改定の報道。LMEなど国際市場の価格動向を反映した通常の値上げと考えられる。"
-  },
-  {
-    "title": "前日に動いた銘柄 part1レゾナック、ブイ・テクノロジー、三井金属など - ｄメニューニュース",
-    "timestamp": "2026-12-03T22:15:00+00:00",
-    "importance": 1,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "銅",
-    "summary": "レゾナック、ブイ・テクノロジー、三井金属など複数銘柄が前日に値動きした。個別株価の振り返り・解説ニュース。"
-  },
-  {
-    "title": "前日に動いた銘柄 part1レゾナック、ブイ・テクノロジー、三井金属など - まぐまぐ",
-    "timestamp": "2026-12-03T22:26:54+00:00",
-    "importance": 1,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "銅",
-    "summary": "レゾナック、ブイ・テクノロジー、三井金属など複数銘柄の前日の値動きをまとめた記事。銅関連企業を含むが、個別銘柄の値動き理由や銅市場全体への示唆は不明。"
-  },
-  {
-    "title": "３日の主要国際商品市況 - 株探",
-    "timestamp": "2026-12-03T23:21:00+00:00",
-    "importance": 1,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "コモディティ全般",
-    "summary": "3日の主要国際商品市況についての定期的な市況報道。具体的な価格変動や材料内容が不明。コモディティ全般の日次相場記事と判断される。"
-  },
-  {
-    "title": "米コモディティー市場－天然ガス、金、銀、銅、トウモロコシが上昇 原油、ガソリン、小麦、大豆が下落(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
-    "timestamp": "2026-12-03T23:38:03+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "コモディティ全般",
-    "summary": "米コモディティ市場で上下が分かれた。天然ガス、貴金属、銅が上昇する一方、エネルギーと穀物が下落。日次のマーケットレポート的な内容。"
-  },
-  {
-    "title": "３日の主要国際商品市況 (2026年12月4日掲載) - ライブドアニュース",
-    "timestamp": "2026-12-03T23:21:14+00:00",
-    "importance": 1,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "コモディティ全般",
-    "summary": "2026年12月3日の主要国際商品市況の報道。具体的な価格データや方向性が記事概要に記載されていない。定期的な市況報告の可能性が高い。"
   },
   {
     "title": "金価格が2%超下落、1オンス3,700ドル割れ ドル高で - BigGo ファイナンス",
@@ -1032,5 +856,236 @@
     "source": "Google News",
     "commodity": "原油",
     "summary": "東証が800円超の下落。利益確定売りが主因だが、原油高が重荷として働いている。株式市場の調整局面と原油相場の上昇圧力が対抗している状況。"
+  },
+  {
+    "title": "【商品市場】27年の金相場は米利上げ消化を転換点に、5,000ドル回復も(週刊 金融財政事情) - Yahoo!ファイナンス",
+    "timestamp": "2026-12-07T00:30:00+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "2027年の金相場は米利上げ局面の終焉を転換点として上昇見通し。5,000ドル回復の可能性が指摘されている。利下げ環境への転換が金需要を支援する見込み。"
+  },
+  {
+    "title": "金価格が4日続伸、FRB会合を前に利上げ見通しを再評価 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+    "timestamp": "2026-12-07T00:45:00+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "FRB会合を控え、市場が利上げ見通しを再評価する中で金価格が4日連続で上昇。金利低下予想や金利の上昇ペース鈍化観測が金買いを誘っている。"
+  },
+  {
+    "title": "金価格(ゴールド)見通し(市況ニュース)：米雇用者数の予想外の減少で金は急反発、約59ドル高（2026年12月7日） - OANDA証券",
+    "timestamp": "2026-12-06T23:59:27+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "scheduled",
+    "surprise": "high",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "米雇用統計で予想外の減少が発表され、安全資産である金が約59ドル上昇した。経済減速懸念が金需要を押し上げ、利下げ観測も支援材料となった。"
+  },
+  {
+    "title": "2026年11月21 日の金価格 - Gold Price",
+    "timestamp": "2026-12-06T15:37:01+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "2026年11月21日の金価格に関する記事。具体的な価格動向や市場要因は不明。日付が未来であるため、予測記事の可能性。"
+  },
+  {
+    "title": "金取引アラート：米雇用統計の悪化で金価格が2週間ぶりの高水準へ、しかし今週の真の試練はFRB - Moomoo",
+    "timestamp": "2026-12-06T22:56:48+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "scheduled",
+    "surprise": "high",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "米雇用統計が予想より悪化し、金価格は2週間ぶりの高水準に上昇。景気減速懸念からリスク回避買いが加速。今週のFRB会合が金相場の次の重大イベント。"
+  },
+  {
+    "title": "本日（12月7日）の金価格：世界的な価格高騰、SJCの金価格も上昇。 - Vietnam.vn",
+    "timestamp": "2026-12-07T00:38:51+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "12月7日時点でベトナムのSJC金価格が上昇。世界的な金価格高騰に連動した動き。地域市場の値動き報告であり、新規情報に乏しい。"
+  },
+  {
+    "title": "【金価格】年明けから▲14.6％。1月5日に100万円分の金を買っていたら、いま売ると約84万円。買値に戻るには19.1％の上昇が必要（LIMO） - Yahoo!ニュース",
+    "timestamp": "2026-12-06T19:52:00+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "金価格が年初来で14.6%下落し、1月5日の買値に戻るには19.1%の上昇が必要な状況を解説したニュース。既に進行中の下落トレンドを追認する内容。"
+  },
+  {
+    "title": "本日（12月7日）の金価格：安定 - Vietnam.vn",
+    "timestamp": "2026-12-06T23:50:37+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "ベトナムの金価格が本日安定している状況を報じたニュース。特定の価格変動や需給要因に関する具体的情報は含まれていない。市場の日々の値動き解説レベル。"
+  },
+  {
+    "title": "主要国の株価や原油価格の動向が相場材料になりそう - マネースクエア",
+    "timestamp": "2026-12-06T23:59:00+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "マネースクエアが主要国の株価と原油価格の相互関連性を指摘するコメンタリー。具体的な指標値や新しい材料はなく、相場の振り返り・観測レベルの記事。"
+  },
+  {
+    "title": "NEXT NOTES ドバイ原油先物 ダブル・ブル ETN【2038】：株価・株式情報 - Yahoo!ファイナンス",
+    "timestamp": "2026-12-06T21:10:22+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "Yahoo!ファイナンスのETN【2038】ドバイ原油先物ダブル・ブル商品ページ。商品紹介・株価情報の掲載で、新規ニュースイベントではなく既存金融商品の情報提供。"
+  },
+  {
+    "title": "WTI原油価格見通し(市況ニュース)：原油は1.34ドル安と続落、需要懸念が重し（2026年12月7日） - OANDA証券",
+    "timestamp": "2026-12-06T23:59:32+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "WTI原油が1.34ドル安で続落。需要懸念が主要な重し要因として作用している。市場は弱気ムードが継続中。"
+  },
+  {
+    "title": "国際原油価格、中東緊張で2日続落に歯止め…ブレント原油は92ドル台で横ばい - BigGo ファイナンス",
+    "timestamp": "2026-12-07T00:55:00+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "ブレント原油は92ドル台で横ばい推移。中東緊張による2日続落に下げ止まり。現在は膠着状態が続いている。"
+  },
+  {
+    "title": "原油先物は3日続落、供給増と米経済への懸念で - ニューズウィーク日本版",
+    "timestamp": "2026-12-07T01:18:00+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "原油先物が3日続落。供給増加と米国経済減速への懸念が売り圧力となっている。需給バランスの悪化と景気減速シナリオが相場を押し下げている。"
+  },
+  {
+    "title": "湾岸緊張続く中、原油価格は2日間の下落後に横ばい - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+    "timestamp": "2026-12-07T00:35:00+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "湾岸地域の緊張が継続している中、原油価格は2日間の下落後に横ばいで推移している。地政学的リスクが存在するものの、現在の相場は膠着状態にある。"
+  },
+  {
+    "title": "サウジ、アジア向け原油価格引き下げ 2003年以降で最低に - Reuters",
+    "timestamp": "2026-12-07T00:27:43+00:00",
+    "importance": 4,
+    "direction": "下落",
+    "event_type": "breaking",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "サウジアラビアがアジア向け原油価格を引き下げ、2003年以降最低水準に。供給過剰と需要減弱が反映された価格調整。地域別の価格競争激化を示唆。"
+  },
+  {
+    "title": "サウジ、アジア向け原油価格引き下げ 2003年以降で最低に - Infoseek",
+    "timestamp": "2026-12-07T00:26:03+00:00",
+    "importance": 4,
+    "direction": "下落",
+    "event_type": "breaking",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "サウジアラビアがアジア向け原油価格を引き下げ、2003年以降で最低水準となった。需要減少と供給過剰による価格圧力の顕在化を示す。産油国の価格戦略転換がコモディティ市場に下押し圧力。"
+  },
+  {
+    "title": "原油価格は、紛争リスクが供給回復を相殺したため、ほとんど変動が見られなかった。 - Vietnam.vn",
+    "timestamp": "2026-12-07T01:14:46+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "原油価格は紛争リスクと供給回復が相殺され、大きな変動を見せなかった。地政学的な上昇圧力と需給バランスの改善が均衡している状態。市場は膠着状態にある。"
+  },
+  {
+    "title": "サウジ、アジア向け原油価格引き下げ 2003年以降で最低に（ロイター） - Yahoo!ニュース",
+    "timestamp": "2026-12-07T00:26:03+00:00",
+    "importance": 4,
+    "direction": "下落",
+    "event_type": "breaking",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "サウジアラビアがアジア向け原油価格を引き下げ、2003年以降で最低水準に設定。需要減速とコスト競争激化を反映した価格調整。市場の弱気ムード継続を示唆。"
+  },
+  {
+    "title": "27年の世界銅地金需給6万3000トン供給不足。中国など減産想定、銅価格レンジは1万1000～5000ドルーPPC予測 - Yahoo!ニュース",
+    "timestamp": "2026-12-06T21:02:17+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "銅",
+    "summary": "2027年の世界銅地金需給で6万3000トンの供給不足を予測。中国など主要産地の減産を想定。銅価格は1万1000～5000ドルのレンジで推移すると予測されている。"
+  },
+  {
+    "title": "４日の主要国際商品市況 - 株探",
+    "timestamp": "2026-12-06T23:10:00+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "コモディティ全般",
+    "summary": "4日の主要国際商品市況についての定期的な市場レポート。具体的な価格データや変動幅の情報が概要では不足しており、詳細な分析が困難。"
+  },
+  {
+    "title": "４日の主要国際商品市況 (2026年12月7日掲載) - ライブドアニュース",
+    "timestamp": "2026-12-06T23:10:00+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "コモディティ全般",
+    "summary": "12月4日の主要国際商品市況についての報道。具体的な商品価格や市場動向の詳細が記事概要では不明。定期的な市況報告と見られる。"
   }
 ]
