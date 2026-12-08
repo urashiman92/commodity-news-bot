@@ -1,27 +1,5 @@
 [
   {
-    "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027 - Bloomberg",
-    "timestamp": "2026-12-05T08:22:43+00:00",
-    "importance": 4,
-    "direction": "下落",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "原油",
-    "summary": "サウジアラビアが2027年1月のアジア向け全油種の公式販売価格（OSP）を引き下げた。これはOPEC+の減産政策継続下での価格引き下げであり、市場の需要懸念とアジア地域での競争激化を反映している。サウジの強気な減産姿勢にもかかわらず価格を下げる決断は、需給バランスの悪化と供給過剰圧力を示唆している。"
-  },
-  {
-    "title": "Barrick (B) Reports Attack at Pakistan’s Reko Diq Copper Mine - Bloomberg",
-    "timestamp": "2026-12-05T05:06:00+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "銅",
-    "summary": "パキスタンのレコディク銅鉱山（Reko Diq）がBarrick Goldの運営下で攻撃を受けた。同鉱山は世界有数の未開発銅資源であり、生産開始予定が遅延する可能性が高い。地政学的リスクの高まりにより、銅供給の不確実性が大幅に増加した。"
-  },
-  {
     "title": "Top 5 Things to Watch: December Brings WASDE and Fed Reports - DTN Progressive Farmer",
     "timestamp": "2026-12-06T10:50:00+00:00",
     "importance": 4,
@@ -86,17 +64,6 @@
     "source": "WASDE関連",
     "commodity": "コモディティ全般",
     "summary": "12月のWASDEレポート発表とFRB金融政策報告が予定されている。WASDEでは米穀物作況と世界的な供給見通しが更新される一方、FRBの金利決定が金を含む全コモディティの方向性を決める重要な月。穀物相場とドル・金利動向の両面から市場に大きな影響を与える可能性がある。"
-  },
-  {
-    "title": "OPEC+ Oil Producers Set to Keep Output Targets Steady at Sunday Meeting - EnergyNow.com",
-    "timestamp": "2026-12-05T10:15:10+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "scheduled",
-    "surprise": "low",
-    "source": "OPEC関連",
-    "commodity": "原油",
-    "summary": "OPEC+は日曜日の会合で石油生産目標を現状維持することを決定する見込み。出力調整の継続を示唆し、市場の供給バランスへの関心が高まっている。予定通りの定例会合での現状維持判断であり、劇的な価格変動は限定的と見られる。"
   },
   {
     "title": "Oil rises 1% as tanker attacks add to supply concerns - Reuters",
@@ -174,5 +141,60 @@
     "source": "Bloomberg商品ニュース",
     "commodity": "原油",
     "summary": "原油は3日間の下落を継続している。船舶への攻撃というジオポリティカルリスクが存在するものの、充分な供給量が市場に存在することが下押し要因となっており、供給懸念は相殺されている状況。"
+  },
+  {
+    "title": "Soybean Market Faces New Pressure as Global Demand Weakens - AgroLatam",
+    "timestamp": "2026-12-08T11:48:45+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "WASDE関連",
+    "commodity": "大豆",
+    "summary": "グローバルな大豆需要の減弱により、大豆市場に新たな下押し圧力がかかっている。需要の弱まりは主に中国やその他アジア地域での飼料用途の縮小が背景。WASDEなどの供給統計と組み合わせると、相対的な供給過剰懸念が台頭する可能性がある。"
+  },
+  {
+    "title": "Oil Stocks in US Strategic Petroleum Reserve Fall to Lowest Level Since 1982 - EnergyNow.com",
+    "timestamp": "2026-12-08T00:56:23+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "scheduled",
+    "surprise": "high",
+    "source": "EIA原油在庫",
+    "commodity": "原油",
+    "summary": "米国戦略石油備蓄（SPR）が1982年以来の最低水準に低下した。SPRは過去数年の放出政策により大幅に減少し、現在の水準は供給逼迫局面での政府の緊急対応能力を制限する。国内原油供給の脆弱性が露呈し、供給サイドのリスク要因が顕在化している。"
+  },
+  {
+    "title": "OPEC crude output falls 610,000 bpd in November as Saudi production slips - PrimeXBT",
+    "timestamp": "2026-12-07T18:02:18+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "scheduled",
+    "surprise": "inline",
+    "source": "OPEC関連",
+    "commodity": "原油",
+    "summary": "11月のOPEC原油生産が日量61万バレル減少し、サウジアラビアの生産が低下した。これはOPECの減産政策の継続を示唆するもので、供給逼迫による原油価格上昇圧力となる。市場参加者は既にOPEC減産を織り込んでいるが、実際の減産実行が確認された形。"
+  },
+  {
+    "title": "Russia's seaborne oil exports set to rise as drone attacks curb refining - Reuters",
+    "timestamp": "2026-12-08T11:04:01+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "unknown",
+    "source": "Reuters商品ニュース",
+    "commodity": "原油",
+    "summary": "ロシアへのドローン攻撃が製油所の操業を制約しているため、ロシアの海上石油輸出が増加する見通し。製油所の稼働低下により、精製油製品の供給が減少する一方、粗油の海上輸出がシフトする構図。ウクライナ紛争に関連した供給サイドの変動が市場に影響を与える可能性。"
+  },
+  {
+    "title": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels - Bloomberg.com",
+    "timestamp": "2026-12-08T03:24:00+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "inline",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "原油",
+    "summary": "中国が石油備蓄を増強し、輸入量がウクライナ戦争前の水準を上回る状況が報告された。この動きは中国の経済回復期待と戦略的備蓄拡大を示唆する。石油需要の底堅さを反映するが、既にニュースが流通している可能性がある。"
   }
 ]
