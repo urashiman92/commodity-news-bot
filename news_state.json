@@ -1,38 +1,5 @@
 [
   {
-    "title": "金価格、1月ピークから3分の1下落 キヨサキ氏と各国中銀が買い増しに動く - BigGo ファイナンス",
-    "timestamp": "2026-12-05T11:25:00+00:00",
-    "importance": 3,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "金価格が1月ピークから約33%下落。ロバート・キヨサキ氏や各国中銀が買い増し姿勢を示している。下落局面での機関投資家による買いシグナルが浮上。"
-  },
-  {
-    "title": "金価格急落でインドの金担保ローン借り手に追証、LTV上限超過で - BigGo ファイナンス",
-    "timestamp": "2026-12-05T15:25:00+00:00",
-    "importance": 2,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "金価格の急落により、インドの金担保ローン借り手がLTV（ローン・ツー・バリュー）上限超過に直面し、追証を迫られている。金価格下落時の担保価値減少に伴う自動的なメカニズム。"
-  },
-  {
-    "title": "Gold Price on 14 November 2026 - Gold Price",
-    "timestamp": "2026-12-05T21:00:11+00:00",
-    "importance": 1,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "2026年11月14日の金価格に関する報道。具体的な価格データや市場材料が不明。単なる価格情報の配信と見られる。"
-  },
-  {
     "title": "なぜ銀行各社の2027年の金価格予測は1000ドル以上も異なるのか？ - Vietnam.vn",
     "timestamp": "2026-12-06T01:02:04+00:00",
     "importance": 2,
@@ -163,17 +130,6 @@
     "source": "Google News",
     "commodity": "金",
     "summary": "専門家が来週の金価格上昇継続を予測。既に報じられた継続的な上昇トレンドの観測記事。具体的な新規材料や根拠が明記されていない。"
-  },
-  {
-    "title": "台幣黃金 | TAIFEX_TGF 2026/12 先物チャートとリアルタイム相場 - BigGo ファイナンス",
-    "timestamp": "2026-12-05T19:11:47+00:00",
-    "importance": 1,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "台湾先物取引所のTAIFEX_TGF（台湾ドル建て金先物）2026年12月限のリアルタイム相場チャートを提供するポータルページ。市場情報の提示のみで、新規ニュースイベントではない。"
   },
   {
     "title": "来週の金価格：楽観論が再燃、市場はFRBの金利決定を待つ。 - Vietnam.vn",
@@ -1032,5 +988,170 @@
     "source": "Google News",
     "commodity": "銅",
     "summary": "金属買取店が本人確認をせずに銅線を買取し、対策法初適用で90日間営業停止処分を受けた。盗難銅線の流通防止が目的。"
+  },
+  {
+    "title": "【27年の金相場】歴史的高値5594ドルから3000ドル台へと下落基調、米利上げ終了なら4500ドル台へ巻き戻し | 総予測2027 - ダイヤモンド・オンライン",
+    "timestamp": "2026-12-08T19:50:00+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "2027年の金相場予測として、歴史的高値5594ドルから3000ドル台への下落基調を見通す記事。米利上げ終了時は4500ドル台への巻き戻しを予想している。"
+  },
+  {
+    "title": "金価格、2週間ぶり高値から反落 UBS「2027年末に1オンス5,000ドル到達へ」 - BigGo ファイナンス",
+    "timestamp": "2026-12-08T11:56:00+00:00",
+    "importance": 3,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "金価格は2週間ぶりの高値から反落。UBSアナリストは2027年末に1オンス5,000ドルへの到達を予想。短期的な調整局面だが、中期的な強気見通しが示されている。"
+  },
+  {
+    "title": "元建て金先物、27年下期開始へ＝香港取引所 - NNAアジア",
+    "timestamp": "2026-12-08T15:00:00+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "香港取引所が2027年下期に人民元建ての金先物取引を開始予定。中国のコモディティ市場国際化と金現物への需要喚起が期待される。金価格には構造的な上昇圧力となる可能性。"
+  },
+  {
+    "title": "NY金先物相場、もみ合い 3800ドル付近で推移 - TradingView",
+    "timestamp": "2026-12-08T14:12:05+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "NY金先物が3800ドル付近でもみ合い状態。現在の相場レベルでの推移を伝える相場観測記事。方向性を示さない中立的な価格報告。"
+  },
+  {
+    "title": "米連邦準備制度理事会（FRB）の政策決定を前に市場はドットプロット（金利見通し）の発表を待っている。 - Moomoo",
+    "timestamp": "2026-12-08T09:07:32+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "FRBが政策決定会合を開催し、ドットプロット（金利見通し）を発表予定。市場参加者は将来の金利パスを注視しており、金価格に大きな影響を与える可能性がある。"
+  },
+  {
+    "title": "本日（2026年12月9日）の金価格は、FRBの決定を待つ間、安定しています。そのため、借入やレバレッジを利用した金の購入は推奨されません。 - Vietnam.vn",
+    "timestamp": "2026-12-08T16:59:38+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "2026年12月9日の金価格は、FRBの政策決定を待つ中で安定している。レバレッジを用いた金購入は推奨されていない。市場は次のFRB発表まで様子見姿勢。"
+  },
+  {
+    "title": "【金投資家インデックス】金価格急落を受け、個人投資家は金保有量を再び積み増す - ブリオンボールト",
+    "timestamp": "2026-12-08T07:08:00+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "金価格の急落後、個人投資家が金保有量を積み増している動きが確認された。価格下落時の買い場と判断する投資家心理を示す指標。歴史的には金価格下落は買い機会となるパターンが多い。"
+  },
+  {
+    "title": "インドネシアのアンタム金価格が全面安、買い戻し価格も1グラム当たり2.5万ルピア下落 - BigGo ファイナンス",
+    "timestamp": "2026-12-08T10:55:00+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "インドネシアの国営金企業アンタムの金価格が下落し、買い戻し価格も1グラム当たり2.5万ルピア低下した。国内金市場の値下がりを反映した動き。"
+  },
+  {
+    "title": "LNG船被弾でも原油価格は4日続落…サウジ「数十年ぶり安値」が奏功 - BigGo ファイナンス",
+    "timestamp": "2026-12-08T11:05:00+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "LNG船被弾という地政学的リスク要因があるにもかかわらず、原油価格は4日連続で下落。サウジアラビアの「数十年ぶりの安値」戦略が供給過剰懸念を上回り、下押し圧力が継続している。"
+  },
+  {
+    "title": "WTI原油先物相場、強含み 82ドル台前半で推移 - TradingView",
+    "timestamp": "2026-12-08T13:56:07+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "WTI原油先物が82ドル台前半で推移している状況を報じたもの。具体的な材料や方向性が示されていないため、単なる相場観測記事と考えられる。"
+  },
+  {
+    "title": "船舶攻撃の拡大報道を受け、原油価格は小幅安 - Moomoo",
+    "timestamp": "2026-12-08T15:27:40+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "紅海での船舶攻撃拡大報道が伝わるも、原油価格は小幅安で推移。地政学的リスクプレミアムの織り込みは限定的。市場はすでに同地域の情勢をある程度織り込んでいる可能性が高い。"
+  },
+  {
+    "title": "需要が高まるイチゴ 原油価格高騰の影響で1パック750円のイチゴが800円に 生産性の高い新品種の導入など進め経営を守るための模索続ける 鳥取県鳥取市 - 日テレNEWS NNN",
+    "timestamp": "2026-12-08T10:04:00+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "原油価格高騰がイチゴなどの農産物生産コストを押し上げ、小売価格に転嫁されている。鳥取県のイチゴ農家は750円→800円の値上げで対応。燃料費増加に加え新品種導入などで経営維持を図っている。"
+  },
+  {
+    "title": "ＮＹ株反発、２１３ドル高 原油相場の急落好感、買い - 山陽新聞",
+    "timestamp": "2026-12-07T22:15:01+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "原油相場の急落がNY株式市場の反発につながった。株価が213ドル高で取引された。エネルギーコスト低下がポジティブ材料として評価されている。"
+  },
+  {
+    "title": "アムラン農相、輸入業者に電話、 大豆価格を上げないことに合意 - VOI.ID",
+    "timestamp": "2026-12-08T18:26:34+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "breaking",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "大豆",
+    "summary": "インドネシアのアムラン農相が大豆輸入業者と価格抑制で合意した。政府による価格統制の動きで供給増加が示唆される可能性がある。"
+  },
+  {
+    "title": "銅相場、Fed金利決定を前に1トン1万2000ドル超に上昇 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+    "timestamp": "2026-12-08T20:07:00+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "銅",
+    "summary": "銅相場が1トン1万2000ドルを超える水準に上昇した。Fed金利決定を控えた相場展開で、金利低下期待が銅など非利息生成資産の買いを支援している。"
   }
 ]
