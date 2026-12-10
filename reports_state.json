@@ -1,60 +1,5 @@
 [
   {
-    "title": "Oil rises 1% as tanker attacks add to supply concerns - Reuters",
-    "timestamp": "2026-12-07T10:43:05+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "inline",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "タンカーへの攻撃が供給懸念を増加させ、原油価格が1%上昇した。地政学的リスク要因によるスポット的な価格押し上げだが、マーケット参加者の間では既に中東・海峡周辺のジオポリティカルリスクがある程度織り込まれている可能性が高い。供給途絶の懸念は継続的に価格を支持する下支え要因となっている。"
-  },
-  {
-    "title": "OPEC’s Crude Production Slipped on Saudi Setback, Survey Shows - Bloomberg.com",
-    "timestamp": "2026-12-07T17:06:21+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "breaking",
-    "surprise": "inline",
-    "source": "OPEC関連",
-    "commodity": "原油",
-    "summary": "OPECの原油生産量が調査で減少したことが報告された。サウジアラビアの減産が主な要因。OPECは自主的な減産方針を継続しており、市場はこれを市場調整の一環として概ね予想範囲内に受け止めている。ただし供給タイト化への懸念材料として短期的には価格下押し要因。"
-  },
-  {
-    "title": "China set to become third-largest country holder of official gold reserves - Reuters",
-    "timestamp": "2026-12-07T13:03:17+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Reuters商品ニュース",
-    "commodity": "金",
-    "summary": "中国が公式金準備でロシア、イランに次ぐ世界第3位の保有国へ向かっている。中央銀行による継続的な金買い増し政策が進行中。金地政学的な準備資産シフトとして長期的なトレンド。"
-  },
-  {
-    "title": "China set to become third-largest country holder of official gold reserves - Reuters",
-    "timestamp": "2026-12-07T13:03:17+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Reuters商品ニュース",
-    "commodity": "コモディティ全般",
-    "summary": "中国が公式金準備でロシア、イランに次ぐ世界第3位の保有国へ向かっている。中央銀行による継続的な金買い増し政策が進行中。金地政学的な準備資産シフトとして長期的なトレンド。"
-  },
-  {
-    "title": "Russia says OPEC+ to continue with current oil output quotas into 2027 - Reuters",
-    "timestamp": "2026-12-07T10:55:09+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "ロシアがOPEC+による現在の減産枠を2027年まで継続する方針を表明。既に織り込まれた政策方針の確認であり、市場への新規情報は限定的。原油供給の安定性を示唆するが、既存の市場コンセンサスの域を出ない。"
-  },
-  {
     "title": "Oil Holds Three-Day Drop as Ample Supply Outweighs Ship Attacks - Bloomberg.com",
     "timestamp": "2026-12-08T00:00:00+00:00",
     "importance": 2,
@@ -86,17 +31,6 @@
     "source": "EIA原油在庫",
     "commodity": "原油",
     "summary": "米国戦略石油備蓄（SPR）が1982年以来の最低水準に低下した。SPRは過去数年の放出政策により大幅に減少し、現在の水準は供給逼迫局面での政府の緊急対応能力を制限する。国内原油供給の脆弱性が露呈し、供給サイドのリスク要因が顕在化している。"
-  },
-  {
-    "title": "OPEC crude output falls 610,000 bpd in November as Saudi production slips - PrimeXBT",
-    "timestamp": "2026-12-07T18:02:18+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "inline",
-    "source": "OPEC関連",
-    "commodity": "原油",
-    "summary": "11月のOPEC原油生産が日量61万バレル減少し、サウジアラビアの生産が低下した。これはOPECの減産政策の継続を示唆するもので、供給逼迫による原油価格上昇圧力となる。市場参加者は既にOPEC減産を織り込んでいるが、実際の減産実行が確認された形。"
   },
   {
     "title": "Russia's seaborne oil exports set to rise as drone attacks curb refining - Reuters",
@@ -427,17 +361,6 @@
     "source": "OPEC関連",
     "commodity": "コモディティ全般",
     "summary": "OPECが存在しない石油市場のシナリオを検討する解説記事。OPEC廃止時の市場構造変化、価格ボラティリティ拡大、供給調整メカニズムの喪失などを分析。地政学的リスク要因の増加と競争激化による価格下圧力の可能性を指摘。"
-  },
-  {
-    "title": "Why a Weaker OPEC Could Be Bad News for American Oil Producers - Crude Oil Prices Today | OilPrice.com",
-    "timestamp": "2026-12-07T17:00:00+00:00",
-    "importance": 3,
-    "direction": "混合",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "OPEC関連",
-    "commodity": "原油",
-    "summary": "OPECの組織力が弱体化した場合、米国シェール企業にとって悪材料となる可能性があるという解説記事。OPEC減産による価格支持が失われると、低油価環境で採算割れしやすい米国産油の競争力が低下し、供給調整が進むシナリオを警告している。"
   },
   {
     "title": "China's producer price inflation eases in November amid lower oil prices, soft demand - Reuters",
@@ -823,5 +746,379 @@
     "source": "Bloomberg商品ニュース",
     "commodity": "大豆",
     "summary": "トウモロコシが2週間ぶりの安値まで下落した。輸出需要の弱さとエタノール需要の低迷が主な下押し要因。需要サイドの不調が価格圧力となっており、市場心理は弱気方向。"
+  },
+  {
+    "title": "Crop Production",
+    "timestamp": "2026-12-10T17:00:00+00:00",
+    "importance": 1,
+    "direction": "未決定",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "USDA NASS公式",
+    "commodity": "トウモロコシ",
+    "summary": "2026年12月10日にUSDA NASが公表するCrop Production統計。米国の最終収穫面積、単収、総生産量などの確定数値を含む重要な定期発表。ただし実際のデータ内容が提供されていないため、相場への具体的な影響方向は判定不可。"
+  },
+  {
+    "title": "Crop Production",
+    "timestamp": "2026-12-10T17:00:00+00:00",
+    "importance": 1,
+    "direction": "未決定",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "USDA NASS公式",
+    "commodity": "小麦",
+    "summary": "2026年12月10日にUSDA NASが公表するCrop Production統計。米国の最終収穫面積、単収、総生産量などの確定数値を含む重要な定期発表。ただし実際のデータ内容が提供されていないため、相場への具体的な影響方向は判定不可。"
+  },
+  {
+    "title": "Crop Production",
+    "timestamp": "2026-12-10T17:00:00+00:00",
+    "importance": 1,
+    "direction": "未決定",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "USDA NASS公式",
+    "commodity": "大豆",
+    "summary": "2026年12月10日にUSDA NASが公表するCrop Production統計。米国の最終収穫面積、単収、総生産量などの確定数値を含む重要な定期発表。ただし実際のデータ内容が提供されていないため、相場への具体的な影響方向は判定不可。"
+  },
+  {
+    "title": "Crop Production",
+    "timestamp": "2026-12-10T17:00:00+00:00",
+    "importance": 1,
+    "direction": "未決定",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "USDA NASS公式",
+    "commodity": "コモディティ全般",
+    "summary": "2026年12月10日にUSDA NASが公表するCrop Production統計。米国の最終収穫面積、単収、総生産量などの確定数値を含む重要な定期発表。ただし実際のデータ内容が提供されていないため、相場への具体的な影響方向は判定不可。"
+  },
+  {
+    "title": "WASDE: Corn suffers from ‘lackluster’ exports, while soybeans thrive - Michigan Farm News",
+    "timestamp": "2026-12-10T18:17:47+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "WASDE関連",
+    "commodity": "トウモロコシ",
+    "summary": "WASDE月次レポートでトウモロコシとダイズの対照的な動向が報告された。トウモロコシは輸出が「冴えない」（lackluster）状況にあり価格下落圧力が生じている一方、大豆は堅調に推移している。両穀物で市場心理が二分されており、今後の輸出動向が価格を左右する重要な局面。"
+  },
+  {
+    "title": "WASDE: Corn suffers from ‘lackluster’ exports, while soybeans thrive - Michigan Farm News",
+    "timestamp": "2026-12-10T18:17:47+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "WASDE関連",
+    "commodity": "大豆",
+    "summary": "WASDE月次レポートでトウモロコシとダイズの対照的な動向が報告された。トウモロコシは輸出が「冴えない」（lackluster）状況にあり価格下落圧力が生じている一方、大豆は堅調に推移している。両穀物で市場心理が二分されており、今後の輸出動向が価格を左右する重要な局面。"
+  },
+  {
+    "title": "USDA Raises Corn Ending Stocks More Than Expected in Latest WASDE - Successful Farming",
+    "timestamp": "2026-12-10T17:16:18+00:00",
+    "importance": 4,
+    "direction": "下落",
+    "event_type": "scheduled",
+    "surprise": "high",
+    "source": "WASDE関連",
+    "commodity": "トウモロコシ",
+    "summary": "USDA最新WASDEレポートでトウモロコシの期末在庫（Ending Stocks）が市場予想を上回る大幅な上方修正となった。供給増加の見通しは価格下落圧力となり、市場のコンセンサスを上回るサプライズとなった。在庫増加は世界的な供給懸念の緩和を示唆している。"
+  },
+  {
+    "title": "December WASDE Report Highlights: Allendale's Rich Nelson Breaks Down Wheat, Corn, and Soybean Outlooks - Oklahoma Farm Report",
+    "timestamp": "2026-12-10T18:40:46+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "WASDE関連",
+    "commodity": "小麦",
+    "summary": "12月のWASDE報告書についてAllendale社のRich Nelsonが小麦、トウモロコシ、大豆の見通しを分析したコメンタリー。12月WASDEは米農務省の定期作物見通し発表であり、作付面積、生産量、在庫の重要な更新を含む。穀物3品目の需給見通しに基づくポジション再考の機会となる。"
+  },
+  {
+    "title": "December WASDE Report Highlights: Allendale's Rich Nelson Breaks Down Wheat, Corn, and Soybean Outlooks - Oklahoma Farm Report",
+    "timestamp": "2026-12-10T18:40:46+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "WASDE関連",
+    "commodity": "トウモロコシ",
+    "summary": "12月のWASDE報告書についてAllendale社のRich Nelsonが小麦、トウモロコシ、大豆の見通しを分析したコメンタリー。12月WASDEは米農務省の定期作物見通し発表であり、作付面積、生産量、在庫の重要な更新を含む。穀物3品目の需給見通しに基づくポジション再考の機会となる。"
+  },
+  {
+    "title": "December WASDE Report Highlights: Allendale's Rich Nelson Breaks Down Wheat, Corn, and Soybean Outlooks - Oklahoma Farm Report",
+    "timestamp": "2026-12-10T18:40:46+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "WASDE関連",
+    "commodity": "大豆",
+    "summary": "12月のWASDE報告書についてAllendale社のRich Nelsonが小麦、トウモロコシ、大豆の見通しを分析したコメンタリー。12月WASDEは米農務省の定期作物見通し発表であり、作付面積、生産量、在庫の重要な更新を含む。穀物3品目の需給見通しに基づくポジション再考の機会となる。"
+  },
+  {
+    "title": "USDA WASDE, Farm Bill and inflation put agriculture on alert - AgroLatam",
+    "timestamp": "2026-12-10T13:52:16+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "WASDE関連",
+    "commodity": "小麦",
+    "summary": "USDA WASDEの定期発表と米国Farm Bill関連の政策議論、インフレ圧力が農業市場に警戒感をもたらしている。穀物価格はWASDE供給予測と政策不確実性の二重圧力下にあり、インフレ持続は生産コスト上昇を通じて穀物相場に複雑な影響を及ぼす可能性がある。"
+  },
+  {
+    "title": "USDA WASDE, Farm Bill and inflation put agriculture on alert - AgroLatam",
+    "timestamp": "2026-12-10T13:52:16+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "WASDE関連",
+    "commodity": "トウモロコシ",
+    "summary": "USDA WASDEの定期発表と米国Farm Bill関連の政策議論、インフレ圧力が農業市場に警戒感をもたらしている。穀物価格はWASDE供給予測と政策不確実性の二重圧力下にあり、インフレ持続は生産コスト上昇を通じて穀物相場に複雑な影響を及ぼす可能性がある。"
+  },
+  {
+    "title": "USDA WASDE, Farm Bill and inflation put agriculture on alert - AgroLatam",
+    "timestamp": "2026-12-10T13:52:16+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "WASDE関連",
+    "commodity": "大豆",
+    "summary": "USDA WASDEの定期発表と米国Farm Bill関連の政策議論、インフレ圧力が農業市場に警戒感をもたらしている。穀物価格はWASDE供給予測と政策不確実性の二重圧力下にあり、インフレ持続は生産コスト上昇を通じて穀物相場に複雑な影響を及ぼす可能性がある。"
+  },
+  {
+    "title": "USDA WASDE, Farm Bill and inflation put agriculture on alert - AgroLatam",
+    "timestamp": "2026-12-10T13:52:16+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "WASDE関連",
+    "commodity": "コモディティ全般",
+    "summary": "USDA WASDEの定期発表と米国Farm Bill関連の政策議論、インフレ圧力が農業市場に警戒感をもたらしている。穀物価格はWASDE供給予測と政策不確実性の二重圧力下にあり、インフレ持続は生産コスト上昇を通じて穀物相場に複雑な影響を及ぼす可能性がある。"
+  },
+  {
+    "title": "ICE cotton surges to 3-month high on US supply concerns - Fibre2Fashion",
+    "timestamp": "2026-12-10T08:48:25+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "unknown",
+    "source": "WASDE関連",
+    "commodity": "コモディティ全般",
+    "summary": "米国綿花供給懸念を受けICE綿花先物が3ヶ月ぶりの高値まで急騰。米国は世界最大級の綿花輸出国であり、供給リスク顕在化は国際綿花市場全体に上昇圧力をもたらす。WASDE報告やその他サプライズ情報に基づく急速な価格上昇。"
+  },
+  {
+    "title": "EIA reports a rise in US crude oil stocks - https://www.engine.online/",
+    "timestamp": "2026-12-10T06:35:08+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "EIA原油在庫",
+    "commodity": "原油",
+    "summary": "EIAが米国原油在庫の増加を報告。在庫積み増しは原油供給過剰を示唆し、価格に下押し圧力となる。ただし具体的な在庫増加量や前週比の数値が不明なため、市場予想との乖離度は判断できない。"
+  },
+  {
+    "title": "Crude Oil Prices Erase Early Gains on a Bearish EIA Inventory Report - Barchart.com",
+    "timestamp": "2026-12-09T20:22:12+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "EIA原油在庫",
+    "commodity": "原油",
+    "summary": "EIA週間在庫報告が弱気（ベアリッシュ）な内容となり、原油価格は序盤の上昇分を失って反転下落した。在庫増加またはその他の需給悪化シグナルが市場心理を圧迫し、テクニカルサポート割れの可能性が出ている。"
+  },
+  {
+    "title": "USDA cuts cotton crop guess, lowers ending stocks - Brownfield Ag News",
+    "timestamp": "2026-12-10T18:35:05+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Crop Progress/Production",
+    "commodity": "綿花",
+    "summary": "USDAが綿花の作付面積または生産量見通しを下方修正し、期末在庫（エンディングストック）も低下させた。供給減少は価格上昇要因となる。ただし具体的な数値情報が記事タイトルのみでは不足しているため、修正幅の大きさは確認が必要。"
+  },
+  {
+    "title": "December WASDE: Corn Stocks Climb as Exports Trimmed, Cotton Tightens - American Ag Network",
+    "timestamp": "2026-12-10T19:01:52+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Crop Progress/Production",
+    "commodity": "トウモロコシ",
+    "summary": "12月のWASDE報告書が発表され、米国トウモロコシの期末在庫が上昇する見通し。輸出予想の下方修正が要因。一方、綿花市場は逆に需給がタイト化する兆候を示しており、コモディティ間で異なる需給構造が浮き彫りになっている。"
+  },
+  {
+    "title": "December WASDE: Corn Stocks Climb as Exports Trimmed, Cotton Tightens - American Ag Network",
+    "timestamp": "2026-12-10T19:01:52+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Crop Progress/Production",
+    "commodity": "綿花",
+    "summary": "12月のWASDE報告書が発表され、米国トウモロコシの期末在庫が上昇する見通し。輸出予想の下方修正が要因。一方、綿花市場は逆に需給がタイト化する兆候を示しており、コモディティ間で異なる需給構造が浮き彫りになっている。"
+  },
+  {
+    "title": "Copper Explorer Reports 352 m at 0.41% Copper Equivalent from Haib Drilling in Namibia - Streetwise Reports",
+    "timestamp": "2026-12-09T20:41:26+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "unknown",
+    "source": "鉱業・金属レポート",
+    "commodity": "銅",
+    "summary": "ナミビアのHaib鉱区でドリリング結果として352mにわたり銅換算品位0.41%を報告。エクスプローラー段階の探鉱成功事例だが、個別プロジェクトの進捗報告であり市場規模への直接的な影響は限定的。銅鉱物資源の新規発見兆候として長期的な供給ポテンシャルを示唆する。"
+  },
+  {
+    "title": "Russian aluminum’s share of available LME stocks at 97% in November - Mining.com",
+    "timestamp": "2026-12-10T15:23:40+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "high",
+    "source": "鉱業・金属レポート",
+    "commodity": "銅",
+    "summary": "2024年11月時点で、ロシア産アルミニウムがLME（ロンドン金属取引所）の利用可能在庫の97%を占めていることが明らかになった。西側制裁によるロシア産アルミニウムの隔離により、市場流動性が極度に低下し、価格ボラティリティの急上昇が懸念される。供給構造の歪みが深刻化している。"
+  },
+  {
+    "title": "OPEC oil output slips 70,000 bpd in November, Reuters survey finds - TradingView",
+    "timestamp": "2026-12-10T11:58:39+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "OPEC関連",
+    "commodity": "原油",
+    "summary": "11月のOPEC原油生産量が前月比で70,000bpd（日量バレル）減少したことが、ロイターの調査で判明した。減少幅は比較的小幅であり、市場予想の範囲内と考えられる。OPEC減産政策の継続を示唆するシグナルだが、大きなサプライズはない。"
+  },
+  {
+    "title": "COMMENTARY: Iran war risks fracturing Saudi-Russia oil pact - Reuters",
+    "timestamp": "2026-12-10T11:02:28+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "high",
+    "source": "Reuters商品ニュース",
+    "commodity": "原油",
+    "summary": "イラン情勢の緊迫化がサウジアラビア・ロシア間の石油減産協調（OPEC+）の亀裂につながる可能性を指摘。イラン関連の地政学的リスクが高まれば、中東地域の供給途絶懸念から原油価格の上昇圧力が強まる。サウジとロシアの利益相反が顕在化すれば、OPEC+の結束が弱化し市場の不確実性が増大する。"
+  },
+  {
+    "title": "COMMENTARY: Iran war risks fracturing Saudi-Russia oil pact - Reuters",
+    "timestamp": "2026-12-10T11:02:28+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "high",
+    "source": "Reuters商品ニュース",
+    "commodity": "コモディティ全般",
+    "summary": "イラン情勢の緊迫化がサウジアラビア・ロシア間の石油減産協調（OPEC+）の亀裂につながる可能性を指摘。イラン関連の地政学的リスクが高まれば、中東地域の供給途絶懸念から原油価格の上昇圧力が強まる。サウジとロシアの利益相反が顕在化すれば、OPEC+の結束が弱化し市場の不確実性が増大する。"
+  },
+  {
+    "title": "FTSE 100 ends lower as financial, commodity-linked stocks drag - Reuters",
+    "timestamp": "2026-12-10T17:18:04+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Reuters商品ニュース",
+    "commodity": "コモディティ全般",
+    "summary": "FTSE 100がコモディティ関連株の下落に伴い終値を下げた。金融セクターとコモディティ連動株が重荷となった。金融引き締め環境が続く中、利回り資産への選別が進む。"
+  },
+  {
+    "title": "FTSE 100 ends lower as financial, commodity-linked stocks drag - Reuters",
+    "timestamp": "2026-12-10T17:18:04+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Reuters商品ニュース",
+    "commodity": "金",
+    "summary": "FTSE 100がコモディティ関連株の下落に伴い終値を下げた。金融セクターとコモディティ連動株が重荷となった。金融引き締め環境が続く中、利回り資産への選別が進む。"
+  },
+  {
+    "title": "FTSE 100 ends lower as financial, commodity-linked stocks drag - Reuters",
+    "timestamp": "2026-12-10T17:18:04+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Reuters商品ニュース",
+    "commodity": "原油",
+    "summary": "FTSE 100がコモディティ関連株の下落に伴い終値を下げた。金融セクターとコモディティ連動株が重荷となった。金融引き締め環境が続く中、利回り資産への選別が進む。"
+  },
+  {
+    "title": "FTSE 100 ends lower as financial, commodity-linked stocks drag - Reuters",
+    "timestamp": "2026-12-10T17:18:04+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Reuters商品ニュース",
+    "commodity": "銅",
+    "summary": "FTSE 100がコモディティ関連株の下落に伴い終値を下げた。金融セクターとコモディティ連動株が重荷となった。金融引き締め環境が続く中、利回り資産への選別が進む。"
+  },
+  {
+    "title": "Sinopec Sees Record Drop in Chinese Oil Demand After Iran War - Bloomberg",
+    "timestamp": "2026-12-10T04:18:00+00:00",
+    "importance": 4,
+    "direction": "下落",
+    "event_type": "breaking",
+    "surprise": "high",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "原油",
+    "summary": "イラン戦争後、中国の石油需要が記録的な減少を見せている。Sinopecの報告によれば、地政学的緊張と経済的圧力が重なり、中国の原油需要が大幅に落ち込んでいる。これは世界最大級の石油消費国からの需要減が原油価格に下押し圧力をもたらす可能性が高い。"
+  },
+  {
+    "title": "Analysts Raise Rupee Forecasts After Rally Fueled by Oil Drop - Bloomberg",
+    "timestamp": "2026-12-10T08:00:27+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "原油",
+    "summary": "原油価格の下落を受けてインドルピーが上昇し、アナリストがルピーの先行き見通しを引き上げた。石油輸入国であるインドにとって、原油安は経常収支の改善につながり、ルピー高を支援する要因となっている。コモディティ価格と通貨相場の連動性が示唆されている。"
+  },
+  {
+    "title": "Analysts Raise Rupee Forecasts After Rally Fueled by Oil Drop - Bloomberg",
+    "timestamp": "2026-12-10T08:00:27+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "コモディティ全般",
+    "summary": "原油価格の下落を受けてインドルピーが上昇し、アナリストがルピーの先行き見通しを引き上げた。石油輸入国であるインドにとって、原油安は経常収支の改善につながり、ルピー高を支援する要因となっている。コモディティ価格と通貨相場の連動性が示唆されている。"
+  },
+  {
+    "title": "Copper Declines as Fed Tightening Pressures Demand Outlook - Bloomberg.com",
+    "timestamp": "2026-12-10T04:21:00+00:00",
+    "importance": 4,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "inline",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "銅",
+    "summary": "FRBの金融引き締め政策が需要見通しに圧力をかけることで、銅価格が下落している。金利上昇環境では、産業用金属である銅の需要が景気減速懸念から抑制される傾向。コモディティ全般にリスクオフムードが広がっており、特に景気循環型の銅は打撃を受けやすい状況。"
+  },
+  {
+    "title": "Copper Declines as Fed Tightening Pressures Demand Outlook - Bloomberg.com",
+    "timestamp": "2026-12-10T04:21:00+00:00",
+    "importance": 4,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "inline",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "コモディティ全般",
+    "summary": "FRBの金融引き締め政策が需要見通しに圧力をかけることで、銅価格が下落している。金利上昇環境では、産業用金属である銅の需要が景気減速懸念から抑制される傾向。コモディティ全般にリスクオフムードが広がっており、特に景気循環型の銅は打撃を受けやすい状況。"
   }
 ]
