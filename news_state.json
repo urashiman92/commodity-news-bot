@@ -1,148 +1,5 @@
 [
   {
-    "title": "銅価格が急騰、小麦価格は底値に。 - Vietnam.vn",
-    "timestamp": "2026-12-10T08:28:01+00:00",
-    "importance": 2,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "小麦",
-    "summary": "銅価格が急騰する一方で、小麦価格は底値圏にあるという相場観の報道。異なるコモディティ間の価格動向の差を指摘したもの。小麦投資家にとっては弱気シグナル。"
-  },
-  {
-    "title": "金属価格がMXV指数を支え、小麦価格は1年ぶりの安値に。 - Vietnam.vn",
-    "timestamp": "2026-12-10T07:11:27+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "小麦",
-    "summary": "小麦価格が1年ぶりの安値に下落。金属価格がMXV指数を支える一方で、小麦を含む農産物セクターは弱含みを継続している状況を報じている。"
-  },
-  {
-    "title": "WisdomTree 小麦上場投信【1695】：株価・株式情報 - Yahoo!ファイナンス",
-    "timestamp": "2026-12-10T04:36:10+00:00",
-    "importance": 1,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "小麦",
-    "summary": "WisdomTree社の小麦上場投信（1695）の金融情報ページ。ファイナンス情報サイトの企業情報・株価情報の掲載で、ニュースと呼べる新規事象の発表ではない。"
-  },
-  {
-    "title": "ウォーシュ議長のハト派発言がタカ派ドットチャートを圧倒、金価格2.1%急騰で3週間ぶり高値 - BigGo ファイナンス",
-    "timestamp": "2026-12-10T07:35:00+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "パウエルFRB議長のハト派発言を受けて金価格が2.1%上昇し3週間ぶりの高値を更新。金融引き締めペースの緩和期待が実ドル弱材料となり金買いを誘発。ただし事前観測の範囲内の動き。"
-  },
-  {
-    "title": "金相場が下落、前日の上昇分帳消し－FOMCが来年2回以上の利上げ示唆 - Bloomberg.com",
-    "timestamp": "2026-12-10T07:18:00+00:00",
-    "importance": 4,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "inline",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "FOMCが2024年に2回以上の利上げを示唆し、金相場が前日の上昇分を失って下落。高い実質金利の見通しが金にネガティブに作用。"
-  },
-  {
-    "title": "金（ゴールド）週間見通し｜FOMC後の3,850ドル台から早くも失速、再上昇のカギは米CPI 2026年12月10日 - 外為どっとコム",
-    "timestamp": "2026-12-10T03:02:18+00:00",
-    "importance": 3,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "FOMC後に金は3,850ドル台から失速している状況を分析。次の米CPI発表が再上昇のカギとなる見通し。金の短期的な方向性は米金利見通しと連動する可能性が高い。"
-  },
-  {
-    "title": "12月10日の金価格 - Vietnam.vn",
-    "timestamp": "2026-12-10T03:31:54+00:00",
-    "importance": 1,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "12月10日時点の金価格をベトナムメディアが報じたニュース。具体的な価格データや変動理由の記載がなく、単なる日次価格情報の掲載と推測される。"
-  },
-  {
-    "title": "モーサテサタデー【金利＆株価を左右する2027年の原油価格は？】(テレ東、2026/12/12 10:00 OA)の番組情報ページ - www.tv-tokyo.co.jp",
-    "timestamp": "2026-12-10T09:45:16+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "テレビ東京の番組で2027年の原油価格と金利・株価への影響について取り上げる予定。金融市場全体への波及を視野に入れた解説番組であるが、具体的な新情報は提示されていない。"
-  },
-  {
-    "title": "原油先物は続落、米供給の潤沢さとドル高が重し - Reuters",
-    "timestamp": "2026-12-10T02:45:15+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "米国の潤沢な原油供給とドル高による下落圧力が継続。需給バランスの悪化とドル強化が相場の重し。先物市場で売り圧力が優勢。"
-  },
-  {
-    "title": "国際原油価格の変動が調整閾値に届かず、中国国内のガソリン・軽油価格は今回据え置き - BigGo ファイナンス",
-    "timestamp": "2026-12-10T09:35:00+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "scheduled",
-    "surprise": "inline",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "中国の定期ガソリン・軽油価格調整で、国際原油価格の変動幅が調整発動の閾値（通常±4%程度）に達しなかったため据え置きとなった。中国の価格メカニズムが予定通り機能した事象。"
-  },
-  {
-    "title": "原油先物は続落、米供給の潤沢さとドル高が重し - ニューズウィーク日本版",
-    "timestamp": "2026-12-10T02:45:00+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "米国の潤沢な原油供給とドル高が原油先物を押し下げている。既知の要因が継続的に作用し、相場の下押し圧力が続いている状況。"
-  },
-  {
-    "title": "モルガン・スタンレーは、供給過剰の可能性を理由に原油価格予測を引き下げた。 - Vietnam.vn",
-    "timestamp": "2026-12-10T08:49:38+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "モルガン・スタンレーが供給過剰懸念を理由に原油価格予測を引き下げた。アナリスト予想の修正で、市場心理に弱気シグナルを発信。既知の供給増加トレンドの延長線上。"
-  },
-  {
-    "title": "【胡連 FY2026 Q3 決算説明会】売上高29.37億台湾ドルで26%増と急伸も、銅価格40%上昇が粗利益率を圧迫 EPSは2.45台湾ドルで増益ならず減益 - BigGo ファイナンス",
-    "timestamp": "2026-12-10T09:04:00+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "inline",
-    "source": "Google News",
-    "commodity": "銅",
-    "summary": "銅製品大手の胡連がQ3決算で売上高26%増加したが、銅価格40%上昇により粗利益率が圧迫され、EPSは前年比で減益に転じた。高い原材料コストが利益を蝕む構図が明確化した。"
-  },
-  {
     "title": "12月上旬のEU製パン用小麦価格、地域市場でまちまち - IndexBox",
     "timestamp": "2026-12-10T16:30:33+00:00",
     "importance": 2,
@@ -196,17 +53,6 @@
     "source": "Google News",
     "commodity": "金",
     "summary": "ニューヨーク原油先物が小幅続落。金市場についての具体的な言及は記事概要に含まれていない。市場の通常のボラティリティ範囲内の動き。"
-  },
-  {
-    "title": "金相場が下落、前日の上昇分帳消し－FOMCが来年2回以上の利上げ示唆 - TBS NEWS DIG",
-    "timestamp": "2026-12-10T09:57:00+00:00",
-    "importance": 4,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "inline",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "FOMCが2024年における2回以上の利上げを示唆し、金相場が前日の上昇分を失って下落。高金利環境では金利を生まないコモディティとしての金の相対的な魅力が低下。"
   },
   {
     "title": "ニューヨーク原油・金先物市場概況（10日）原油は小幅続落 - Moomoo",
@@ -286,28 +132,6 @@
     "summary": "供給リスク懸念による原油価格の変動について報道されている。タイトルから価格が相反する方向に動いたことが示唆されるが、具体的な価格水準や供給リスクの詳細が不明。"
   },
   {
-    "title": "原油価格が上昇、ブレント90ドル超―ホルムズ海峡周辺でタンカーの待機広がる - 財経新聞",
-    "timestamp": "2026-12-10T15:12:49+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "ホルムズ海峡周辺でタンカーの待機が広がり、供給懸念が高まっている。ブレント原油が90ドルを超える上昇を記録。地政学的リスクが顕在化している可能性。"
-  },
-  {
-    "title": "タウ・テンペの職人たちがストライキを脅かす、DKI州政府に大豆価格介入を要求するDPRD - VOI.ID",
-    "timestamp": "2026-12-10T11:08:33+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "大豆",
-    "summary": "インドネシア・DKI州のテンペ製造業者がストライキを脅かし、州政府とDPRDに大豆価格の介入を要求。地元産業の原材料コスト上昇が背景。"
-  },
-  {
     "title": "【Senshu Electric FY2026 FY 決算説明会】泉州電業、銅価格高騰と半導体・工作機械需要で過去最高益 営業利益52%増の136億円、新中期計画で2000億円目標 - BigGo ファイナンス",
     "timestamp": "2026-12-11T01:54:00+00:00",
     "importance": 3,
@@ -317,28 +141,6 @@
     "source": "Google News",
     "commodity": "銅",
     "summary": "泉州電業が銅価格高騰と半導体・工作機械需要を背景に過去最高益を達成。営業利益52%増で136億円。新中期計画では2000億円の売上目標を設定。"
-  },
-  {
-    "title": "【六暉控股 FY2026 Q3 決算説明会】銅価格35%急騰で粗利益率を圧迫 六暉の今年1〜9月EPSは1.73台湾ドルと前年比17%増を維持 - BigGo ファイナンス",
-    "timestamp": "2026-12-10T08:44:00+00:00",
-    "importance": 3,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "銅",
-    "summary": "台湾銅加工企業の六暉控股がQ3決算を発表。銅価格35%急騰により粗利益率が圧迫されたが、EPS17%増で前年比での成長を維持。コスト上昇圧力と企業業績の相反する動きが見られた。"
-  },
-  {
-    "title": "売り手優勢が続くなか、銅先物価格は5.54ドルのサポート付近でもみ合い、強弱入り混じるシグナル - Traders Union",
-    "timestamp": "2026-12-10T09:23:38+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "銅",
-    "summary": "銅先物が5.54ドル付近でサポートレベル周辺でもみ合い。売り手優勢が続いているが強弱入り混じるシグナルが出ている状態。明確なトレンド方向が確立していない。"
   },
   {
     "title": "商品市場：銅価格が急騰、小麦価格は底値に。 - Vietnam.vn",
@@ -856,5 +658,137 @@
     "source": "Google News",
     "commodity": "原油",
     "summary": "2026年12月13日時点で世界の原油価格は低水準を維持している状況を報じたニュース。週末にかけての相場が弱含みで推移していることを伝えている。具体的な価格データや変動率は記載されていない。"
+  },
+  {
+    "title": "地政学的な変動にもかかわらず、金価格は1オンスあたり3,731.24ドルまで下落し、国際機関は2027年までの推移を予測している。 - Vietnam.vn",
+    "timestamp": "2026-12-13T16:14:16+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "金価格が1オンス3,731.24ドルまで下落。地政学的リスクがあるにもかかわらず価格は弱含み。国際機関が2027年までの見通しを示唆している。"
+  },
+  {
+    "title": "「今年は、信じていた金に裏切られました」…来年は反発する可能性があるのか - 매일경제",
+    "timestamp": "2026-12-13T08:39:13+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "2024年の金価格が期待を下回ったことへの振り返りと、2025年の反発可能性についての相場観。投資家の心理的な失望感を反映したコメンタリー。"
+  },
+  {
+    "title": "韓国の金価格、今年20％台下落…KRX金市場開設以来最大 - 조선일보",
+    "timestamp": "2026-12-13T15:34:00+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "韓国の金価格が2024年に20%台の下落を記録し、KRX金市場開設以来の最大下落となった。この下落は世界的な金価格低下トレンドの一部であり、地域別市場データとしての報告。"
+  },
+  {
+    "title": "【金価格・2026年12月】金1gは10年前の「4671円」から2万1079円になり約4.5倍。ただし1年前より約1割安い。あなたが買った年なら今何倍？（LIMO） - Yahoo!ニュース",
+    "timestamp": "2026-12-13T04:20:00+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "2026年12月時点で金1gは2万1079円で、10年前比4.5倍上昇。ただし1年前比では約1割安い。過去の価格パフォーマンスを振り返る解説記事。"
+  },
+  {
+    "title": "【金価格の推移】2026年12月の金1gは「2万1079円」で10年前の約4.5倍、5年前の約2.9倍。100gならいくら？ - LIMO | くらしとお金の経済メディア",
+    "timestamp": "2026-12-13T04:20:00+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "2026年12月時点の金価格が1g当たり2万1079円に達し、10年前比4.5倍、5年前比2.9倍となった。金価格の長期上昇トレンドを過去データとの比較で解説した記事。"
+  },
+  {
+    "title": "ウォール街は来週の金価格について慎重な姿勢を示している。 - Vietnam.vn",
+    "timestamp": "2026-12-13T05:11:34+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "ウォール街のアナリストが来週の金価格について慎重な見方を示している。具体的な材料や根拠が不明だが、相場観測のコメンタリー。市場参加者の心理状態を反映した解説。"
+  },
+  {
+    "title": "本日の金価格（12月13日午後）：変動なし - Vietnam.vn",
+    "timestamp": "2026-12-13T07:54:02+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "12月13日午後の金価格に変動がないことを報じるニュース。ベトナムの地元メディアによる価格確認記事。市場への材料性は限定的。"
+  },
+  {
+    "title": "割安感を求める買いが見られる中、金価格は来週回復するだろうか？ - Vietnam.vn",
+    "timestamp": "2026-12-13T07:15:55+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "金価格が割安感を受けて買いが入っており、来週の回復を予想するコメンタリー。現在の価格水準が投資家にとって魅力的と見なされている。"
+  },
+  {
+    "title": "原油価格が急落…2027年の見通しは？｜モーサテサタデー - テレ東BIZ",
+    "timestamp": "2026-12-13T13:00:44+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "原油価格が急落している状況についての解説記事。2027年の見通しを含めた相場分析が提示されている。具体的な急落の理由や数値は記事概要では不明。"
+  },
+  {
+    "title": "本日の燃料価格（12月13日）：世界の原油価格は、上昇と下落が入り混じった一週間となりました。 - Vietnam.vn",
+    "timestamp": "2026-12-13T05:17:20+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "12月13日時点で世界原油価格が上昇と下落が混在した一週間を経験。ベトナムの燃料価格情報として報道されているが、具体的な価格変動幅や要因は明記されていない。"
+  },
+  {
+    "title": "欧州株続落、独DAXは289ポイント安 米利上げ長期化懸念と原油急落が重し - BigGo ファイナンス",
+    "timestamp": "2026-12-12T18:15:00+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "欧州株が続落し独DAXが289ポイント安となった。米利上げの長期化懸念と原油の急落が売り圧力となった。リスク資産全般が弱気ムードに包まれている。"
+  },
+  {
+    "title": "米国株トピックス｜半導体反発、原油-6%と航空株急騰（代替：米国株トピックス｜ブロードコム+8.72%、週間S&P500 -3.16%） - Howl.Link",
+    "timestamp": "2026-12-13T00:12:28+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "米国株が週間で-3.16%下落する中、原油は-6%と相対的に大きく売られた。半導体セクターの反発やブロードコムの上昇が報じられているが、全体相場は軟調。"
   }
 ]
