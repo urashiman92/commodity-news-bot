@@ -1,60 +1,5 @@
 [
   {
-    "title": "Crude Oil Settles Lower Following EIA Report - WSJ",
-    "timestamp": "2026-12-09T20:27:00+00:00",
-    "importance": 2,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "EIA原油在庫",
-    "commodity": "原油",
-    "summary": "EIA週間原油在庫統計の発表を受けて、原油先物が下落で引けた。WSJ報道だが具体的な在庫数値やサプライズの大きさが記事内容から特定できない。市場が在庫増加または需要弱さを示唆する結果を受けて反応した可能性が高い。"
-  },
-  {
-    "title": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields - Reuters",
-    "timestamp": "2026-12-09T21:29:47+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Reuters商品ニュース",
-    "commodity": "金",
-    "summary": "FRB議長ウォーシュ氏のハト派的な発言が利回りに圧力をかけ、金相場は3週間ぶりの高値を更新した。金利低下見通しは無利子資産である金の買い需要を喚起し、相場上昇につながった。金融政策の緩和姿勢示唆は市場心理を改善させている。"
-  },
-  {
-    "title": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields - Reuters",
-    "timestamp": "2026-12-09T21:29:47+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Reuters商品ニュース",
-    "commodity": "コモディティ全般",
-    "summary": "FRB議長ウォーシュ氏のハト派的な発言が利回りに圧力をかけ、金相場は3週間ぶりの高値を更新した。金利低下見通しは無利子資産である金の買い需要を喚起し、相場上昇につながった。金融政策の緩和姿勢示唆は市場心理を改善させている。"
-  },
-  {
-    "title": "Oil drifts down on supply outlook, stronger dollar - Reuters",
-    "timestamp": "2026-12-10T02:36:10+00:00",
-    "importance": 2,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "原油相場が供給見通しの弱気化とドル高圧力により軟調に推移している。ドル強化は米ドル建てコモディティの購買意欲を減退させ、同時に供給増加懸念が売り圧力となっている。技術的には下値を探る展開が続く可能性が高い。"
-  },
-  {
-    "title": "Oil Steadies as Robust Supply Outlook Outweighs Tanker Attacks - Bloomberg.com",
-    "timestamp": "2026-12-10T02:20:00+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "原油",
-    "summary": "原油相場は堅調な供給見通しとタンカー攻撃のリスク要因が相殺され、落ち着いた動きとなっている。供給サイドの堅調性が地政学的リスク（タンカー攻撃）による上昇圧力を上回っており、市場は均衡状態を保っている。短期的な方向性は不明確だが、供給確保への安心感が優勢となっている。"
-  },
-  {
     "title": "Crop Production",
     "timestamp": "2026-12-10T17:00:00+00:00",
     "importance": 1,
@@ -220,28 +165,6 @@
     "summary": "米国綿花供給懸念を受けICE綿花先物が3ヶ月ぶりの高値まで急騰。米国は世界最大級の綿花輸出国であり、供給リスク顕在化は国際綿花市場全体に上昇圧力をもたらす。WASDE報告やその他サプライズ情報に基づく急速な価格上昇。"
   },
   {
-    "title": "EIA reports a rise in US crude oil stocks - https://www.engine.online/",
-    "timestamp": "2026-12-10T06:35:08+00:00",
-    "importance": 2,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "EIA原油在庫",
-    "commodity": "原油",
-    "summary": "EIAが米国原油在庫の増加を報告。在庫積み増しは原油供給過剰を示唆し、価格に下押し圧力となる。ただし具体的な在庫増加量や前週比の数値が不明なため、市場予想との乖離度は判断できない。"
-  },
-  {
-    "title": "Crude Oil Prices Erase Early Gains on a Bearish EIA Inventory Report - Barchart.com",
-    "timestamp": "2026-12-09T20:22:12+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "EIA原油在庫",
-    "commodity": "原油",
-    "summary": "EIA週間在庫報告が弱気（ベアリッシュ）な内容となり、原油価格は序盤の上昇分を失って反転下落した。在庫増加またはその他の需給悪化シグナルが市場心理を圧迫し、テクニカルサポート割れの可能性が出ている。"
-  },
-  {
     "title": "USDA cuts cotton crop guess, lowers ending stocks - Brownfield Ag News",
     "timestamp": "2026-12-10T18:35:05+00:00",
     "importance": 3,
@@ -273,17 +196,6 @@
     "source": "Crop Progress/Production",
     "commodity": "綿花",
     "summary": "12月のWASDE報告書が発表され、米国トウモロコシの期末在庫が上昇する見通し。輸出予想の下方修正が要因。一方、綿花市場は逆に需給がタイト化する兆候を示しており、コモディティ間で異なる需給構造が浮き彫りになっている。"
-  },
-  {
-    "title": "Copper Explorer Reports 352 m at 0.41% Copper Equivalent from Haib Drilling in Namibia - Streetwise Reports",
-    "timestamp": "2026-12-09T20:41:26+00:00",
-    "importance": 2,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "unknown",
-    "source": "鉱業・金属レポート",
-    "commodity": "銅",
-    "summary": "ナミビアのHaib鉱区でドリリング結果として352mにわたり銅換算品位0.41%を報告。エクスプローラー段階の探鉱成功事例だが、個別プロジェクトの進捗報告であり市場規模への直接的な影響は限定的。銅鉱物資源の新規発見兆候として長期的な供給ポテンシャルを示唆する。"
   },
   {
     "title": "Russian aluminum’s share of available LME stocks at 97% in November - Mining.com",
@@ -372,61 +284,6 @@
     "source": "Reuters商品ニュース",
     "commodity": "銅",
     "summary": "FTSE 100がコモディティ関連株の下落に伴い終値を下げた。金融セクターとコモディティ連動株が重荷となった。金融引き締め環境が続く中、利回り資産への選別が進む。"
-  },
-  {
-    "title": "Sinopec Sees Record Drop in Chinese Oil Demand After Iran War - Bloomberg",
-    "timestamp": "2026-12-10T04:18:00+00:00",
-    "importance": 4,
-    "direction": "下落",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "原油",
-    "summary": "イラン戦争後、中国の石油需要が記録的な減少を見せている。Sinopecの報告によれば、地政学的緊張と経済的圧力が重なり、中国の原油需要が大幅に落ち込んでいる。これは世界最大級の石油消費国からの需要減が原油価格に下押し圧力をもたらす可能性が高い。"
-  },
-  {
-    "title": "Analysts Raise Rupee Forecasts After Rally Fueled by Oil Drop - Bloomberg",
-    "timestamp": "2026-12-10T08:00:27+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "原油",
-    "summary": "原油価格の下落を受けてインドルピーが上昇し、アナリストがルピーの先行き見通しを引き上げた。石油輸入国であるインドにとって、原油安は経常収支の改善につながり、ルピー高を支援する要因となっている。コモディティ価格と通貨相場の連動性が示唆されている。"
-  },
-  {
-    "title": "Analysts Raise Rupee Forecasts After Rally Fueled by Oil Drop - Bloomberg",
-    "timestamp": "2026-12-10T08:00:27+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "コモディティ全般",
-    "summary": "原油価格の下落を受けてインドルピーが上昇し、アナリストがルピーの先行き見通しを引き上げた。石油輸入国であるインドにとって、原油安は経常収支の改善につながり、ルピー高を支援する要因となっている。コモディティ価格と通貨相場の連動性が示唆されている。"
-  },
-  {
-    "title": "Copper Declines as Fed Tightening Pressures Demand Outlook - Bloomberg.com",
-    "timestamp": "2026-12-10T04:21:00+00:00",
-    "importance": 4,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "inline",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "銅",
-    "summary": "FRBの金融引き締め政策が需要見通しに圧力をかけることで、銅価格が下落している。金利上昇環境では、産業用金属である銅の需要が景気減速懸念から抑制される傾向。コモディティ全般にリスクオフムードが広がっており、特に景気循環型の銅は打撃を受けやすい状況。"
-  },
-  {
-    "title": "Copper Declines as Fed Tightening Pressures Demand Outlook - Bloomberg.com",
-    "timestamp": "2026-12-10T04:21:00+00:00",
-    "importance": 4,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "inline",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "コモディティ全般",
-    "summary": "FRBの金融引き締め政策が需要見通しに圧力をかけることで、銅価格が下落している。金利上昇環境では、産業用金属である銅の需要が景気減速懸念から抑制される傾向。コモディティ全般にリスクオフムードが広がっており、特に景気循環型の銅は打撃を受けやすい状況。"
   },
   {
     "title": "USDA Releases December Crop Production, WASDE Reports - DTN Progressive Farmer",
@@ -561,17 +418,6 @@
     "summary": "ICE綿花先物が3ヶ月ぶりの高値まで上昇。米国の綿花供給懸念が主要因。WASREベースの公式統計発表と連動して、市場が供給リスクを織り込んでいる。ドル建てコモディティとしての綿花価格上昇は、農産物全般の価格構造にも波及効果をもたらす可能性がある。"
   },
   {
-    "title": "US Crude and Gasoline Inventories Fell Last Week on Strong Demand, EIA Says - EnergyNow.com",
-    "timestamp": "2026-12-10T02:54:35+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "EIA原油在庫",
-    "commodity": "原油",
-    "summary": "EIAの週間統計レポートで、米国の原油在庫とガソリン在庫が前週比で減少したことが報告された。強い需要が在庫低下の主要因とされており、供給面での圧力を示唆している。在庫減少は需給がタイトになっていることを示し、原油価格の上昇要因となりやすい。"
-  },
-  {
     "title": "USDA cuts cotton crop guess, lowers ending stocks - Brownfield Ag News",
     "timestamp": "2026-12-10T18:35:47+00:00",
     "importance": 3,
@@ -647,17 +493,6 @@
     "source": "OPEC関連",
     "commodity": "原油",
     "summary": "11月のOPEC石油産出量が前月から減少したが、戦前水準の約90%にとどまっている。ロシアのウクライナ侵攻後の減産体制が継続している状況を示す定例レポート。供給制約は続いているものの、既知の減産枠の範囲内での小幅な変動。"
-  },
-  {
-    "title": "Oil settles higher as tanker attacks outweigh oversupply concerns - Reuters",
-    "timestamp": "2026-12-10T02:35:00+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "タンカーへの攻撃が原油相場を押し上げ、供給過剰懸念を上回った。地政学的リスク（タンカー攻撃）が市場の短期的な値動きを主導し、ファンダメンタルズの供給過剰シグナルを相殺。セキュリティプレミアムが価格に織り込まれている。"
   },
   {
     "title": "Russian Vostok Oil cargoes switch from Arctic route to Suez voyage to Asia - Reuters",
@@ -1043,5 +878,71 @@
     "source": "Reuters商品ニュース",
     "commodity": "原油",
     "summary": "コロンビアのエコペトロールがベネズエラの10油田での探鉱・生産に合意。ベネズエラ産油量は数十年の低迷状態にあり、この提携は同国の生産回復に向けた重要な転機。地政学的な米国制裁下での実現は意外性が高く、供給増加シナリオへの転換点となる可能性がある。"
+  },
+  {
+    "title": "US Crude and Gasoline Inventories Fell Last Week on Strong Demand, EIA Says - EnergyNow.com",
+    "timestamp": "2026-12-11T21:13:34+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "EIA原油在庫",
+    "commodity": "原油",
+    "summary": "EIA週間在庫統計により、米国の原油とガソリン在庫が前週比で減少したと報告された。需要の強さが在庫減少の主要因。在庫の低下は供給の逼迫シグナルとして機能し、原油価格の上昇圧力となる可能性がある。"
+  },
+  {
+    "title": "USDA makes changes to sorghum demand outlook - Brownfield Ag News",
+    "timestamp": "2026-12-11T16:43:46+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Crop Progress/Production",
+    "commodity": "トウモロコシ",
+    "summary": "USDAがソルガム（高粱）の需要見通しを引き下げた。ソルガムは飼料用穀物として主にトウモロコシの代替品であり、需要減少は穀物市場全体の需給緩和を示唆。飼料需要の減少はトウモロコシの下落圧力となる可能性が高い。"
+  },
+  {
+    "title": "USDA makes changes to sorghum demand outlook - Brownfield Ag News",
+    "timestamp": "2026-12-11T16:43:46+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Crop Progress/Production",
+    "commodity": "コモディティ全般",
+    "summary": "USDAがソルガム（高粱）の需要見通しを引き下げた。ソルガムは飼料用穀物として主にトウモロコシの代替品であり、需要減少は穀物市場全体の需給緩和を示唆。飼料需要の減少はトウモロコシの下落圧力となる可能性が高い。"
+  },
+  {
+    "title": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters",
+    "timestamp": "2026-12-12T20:54:19+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "high",
+    "source": "Reuters商品ニュース",
+    "commodity": "原油",
+    "summary": "イエメンの反政府勢力フーシ派がサウジアラビアのジェッダ港およびサウジ石油パイプラインへの攻撃を表明。中東の主要石油インフラへの地政学的脅威が顕在化し、供給懸念が急速に高まっている。サウジは世界最大級の原油生産国・輸出国であり、同国インフラへの実質的な攻撃リスク出現は市場に大きなインパクトをもたらす。"
+  },
+  {
+    "title": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters",
+    "timestamp": "2026-12-12T20:54:19+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "high",
+    "source": "Reuters商品ニュース",
+    "commodity": "コモディティ全般",
+    "summary": "イエメンの反政府勢力フーシ派がサウジアラビアのジェッダ港およびサウジ石油パイプラインへの攻撃を表明。中東の主要石油インフラへの地政学的脅威が顕在化し、供給懸念が急速に高まっている。サウジは世界最大級の原油生産国・輸出国であり、同国インフラへの実質的な攻撃リスク出現は市場に大きなインパクトをもたらす。"
+  },
+  {
+    "title": "Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks - Bloomberg.com",
+    "timestamp": "2026-12-11T20:16:03+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "inline",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "原油",
+    "summary": "原油は週間ベースで下落基調。船舶攻撃による地政学的リスクプレミアムがある一方で、供給見通しの改善がそれを上回り、売り圧力が優勢になっている。短期的には供給懸念と需要減退の綱引き状態。"
   }
 ]
