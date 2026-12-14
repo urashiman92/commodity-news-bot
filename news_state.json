@@ -1,159 +1,5 @@
 [
   {
-    "title": "12月上旬のEU製パン用小麦価格、地域市場でまちまち - IndexBox",
-    "timestamp": "2026-12-10T16:30:33+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "小麦",
-    "summary": "EU製パン用小麦の12月上旬価格が地域市場で不均一な動きを見せている。各地域での需給バランスや流通状況の違いが価格形成に影響している状況を報告したもの。"
-  },
-  {
-    "title": "金価格反発でも「最高値回復」に疑問符…大信証券「流動性に限界」 - BigGo ファイナンス",
-    "timestamp": "2026-12-11T00:35:00+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "金価格が反発を見せているものの、大信証券は市場流動性の制約から最高値への回復に疑問を呈している。技術的・流動性面での課題が指摘されている。"
-  },
-  {
-    "title": "NY金先物は7営業日ぶり反落、米追加利上げ観測によるドル高が重し｜FX・為替ニュース - ザイFX！",
-    "timestamp": "2026-12-10T22:40:00+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "NY金先物が7営業日ぶりに反落。米国の追加利上げ観測によるドル高が金価格の重し。金は利上げ環境下で非利息資産としての魅力が低下し、ドル高で輸入コスト増加。"
-  },
-  {
-    "title": "根強いインフレでFRBの利上げ観測強まり、金価格が下落を継続 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-    "timestamp": "2026-12-11T00:56:00+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "根強いインフレを背景にFRBの利上げ継続観測が強まっている。金は利上げ環境で機会費用が増加するため下落圧力を受けている。現在の値動きは既知の要因の延長線上と判断される。"
-  },
-  {
-    "title": "ニューヨーク原油・金先物市場概況（10日）原油は小幅続落 - TradingView",
-    "timestamp": "2026-12-10T22:12:50+00:00",
-    "importance": 2,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "ニューヨーク原油先物が小幅続落。金市場についての具体的な言及は記事概要に含まれていない。市場の通常のボラティリティ範囲内の動き。"
-  },
-  {
-    "title": "ニューヨーク原油・金先物市場概況（10日）原油は小幅続落 - Moomoo",
-    "timestamp": "2026-12-10T23:09:42+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "ニューヨーク原油先物市場で小幅な続落が観測された。金先物市場の動向も含まれているが、具体的な数値や材料が示されていない。市場の日常的な値動き範囲と判断される。"
-  },
-  {
-    "title": "FRBが利上げ、世界の金価格が一夜で1オンス143ドル急落 - BigGo ファイナンス",
-    "timestamp": "2026-12-11T00:55:00+00:00",
-    "importance": 4,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "inline",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "FRBの利上げ決定を受け、金価格が1オンス143ドル急落した。金は利上げによる実質金利上昇に弱く、ドル強化も売却圧力となった。市場の予想範囲内の反応。"
-  },
-  {
-    "title": "原油先物下落、米のイラン戦争制限決議とイスラエル政権交代受け - Reuters",
-    "timestamp": "2026-12-11T02:26:17+00:00",
-    "importance": 4,
-    "direction": "下落",
-    "event_type": "breaking",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "米国がイラン戦争制限決議を採択し、イスラエルでの政権交代が進むなど、中東地政学リスクが軽減。供給途絶リスク低下を背景に原油先物が下落。"
-  },
-  {
-    "title": "原油価格、週間ベースで下落－供給見通しが中東リスクを上回る - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-    "timestamp": "2026-12-11T01:18:00+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "原油価格が週間ベースで下落。供給見通しの改善が中東地政学リスクを相殺し、売り圧力が勝った。需給バランスが価格を押し下げている。"
-  },
-  {
-    "title": "原油先物下落、米のイラン戦争制限決議とイスラエル政権交代受け - ニューズウィーク日本版",
-    "timestamp": "2026-12-11T02:26:00+00:00",
-    "importance": 4,
-    "direction": "下落",
-    "event_type": "breaking",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "米国がイランとの戦争制限決議を採択し、イスラエルで政権交代が進行中。中東地政学リスクの軽減観測から原油先物が下落。供給途絶リスクの低下が価格を圧迫。"
-  },
-  {
-    "title": "原油先物下落、米のイラン戦争制限決議とイスラエル政権交代受け（ロイター） - Yahoo!ニュース",
-    "timestamp": "2026-12-11T02:26:02+00:00",
-    "importance": 4,
-    "direction": "下落",
-    "event_type": "breaking",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "米国がイランとの戦争を制限する決議を採択し、イスラエルで政権交代が進む見通し。中東地政学リスクの緩和により、原油先物が下落。"
-  },
-  {
-    "title": "供給リスクへの懸念から、世界の原油価格は正反対の方向に変動した。 - Vietnam.vn",
-    "timestamp": "2026-12-11T01:37:58+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "供給リスク懸念による原油価格の変動について報道されている。タイトルから価格が相反する方向に動いたことが示唆されるが、具体的な価格水準や供給リスクの詳細が不明。"
-  },
-  {
-    "title": "【Senshu Electric FY2026 FY 決算説明会】泉州電業、銅価格高騰と半導体・工作機械需要で過去最高益 営業利益52%増の136億円、新中期計画で2000億円目標 - BigGo ファイナンス",
-    "timestamp": "2026-12-11T01:54:00+00:00",
-    "importance": 3,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "銅",
-    "summary": "泉州電業が銅価格高騰と半導体・工作機械需要を背景に過去最高益を達成。営業利益52%増で136億円。新中期計画では2000億円の売上目標を設定。"
-  },
-  {
-    "title": "商品市場：銅価格が急騰、小麦価格は底値に。 - Vietnam.vn",
-    "timestamp": "2026-12-10T20:36:42+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "小麦",
-    "summary": "銅価格が急騰している一方で、小麦価格は底値圏での推移が続いている。コモディティ市場全体では金属と穀物の値動きに乖離が見られている。"
-  },
-  {
     "title": "金価格、今年16%下落で2013年以来の最悪に？世界金評議会「さらなる下落余地は限定的」 - BigGo ファイナンス",
     "timestamp": "2026-12-11T16:05:00+00:00",
     "importance": 3,
@@ -187,17 +33,6 @@
     "summary": "FRBが利上げを発表し、金価格が急落した。金は実質金利に逆相関するため、利上げは金需要の圧力となる。国内外の金市場で同時に下落が確認されている。"
   },
   {
-    "title": "13年ぶりの最悪水準！金価格は高値から約35%下落し、市場は「底入れ」模索へ - Moomoo",
-    "timestamp": "2026-12-11T02:04:19+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "金価格が高値から約35%下落し、13年ぶりの最悪水準に到達。市場は底入れ局面を模索している段階。既に進行中の下落トレンドの分析・解説記事。"
-  },
-  {
     "title": "ニュースレター（2026年12月11日）金相場、米追加利上げ観測を巡り乱高下 週間では3週ぶりに下落 - ブリオンボールト",
     "timestamp": "2026-12-11T07:22:00+00:00",
     "importance": 3,
@@ -207,17 +42,6 @@
     "source": "Google News",
     "commodity": "金",
     "summary": "金相場は米追加利上げ観測を巡り週内で乱高下した。週間ベースでは3週ぶりに下落。金利上昇期待がドル強化と金の実質利回り上昇圧力となっている。"
-  },
-  {
-    "title": "ニューヨーク金先物市場概況･10日 7日ぶり反落 - TradingView",
-    "timestamp": "2026-12-10T20:28:07+00:00",
-    "importance": 2,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "ニューヨーク金先物が7日ぶりに反落。市場の振り返り報道であり、特段の新規材料は含まれていない。通常のボラティリティ範囲内の値動きの報告。"
   },
   {
     "title": "国際原油価格が1日で7%超の急落、米国株の航空セクターは寄り前から全面高 - BigGo ファイナンス",
@@ -306,17 +130,6 @@
     "source": "Google News",
     "commodity": "トウモロコシ",
     "summary": "米農務省がトウモロコシの米国産輸出見通しを下方修正し、相場が2%下落。供給増加への懸念が緩和される一方、需要や国際競争力の弱さが示唆される。ポジション調整の対象となる重要な指標の修正。"
-  },
-  {
-    "title": "世界の高純度無酸素銅市場規模、2026年11423百万米ドルから2032年14621百万米ドルへ拡大 - ニコニコニュース",
-    "timestamp": "2026-12-11T03:36:32+00:00",
-    "importance": 2,
-    "direction": "上昇",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "銅",
-    "summary": "高純度無酸素銅市場が2026年の114.23億ドルから2032年の146.21億ドルへ拡大すると予測されている。年平均成長率は約4%程度と緩やかな成長見通し。電気自動車や再生可能エネルギー需要が主要ドライバーと考えられる。"
   },
   {
     "title": "Uphold、XRPを担保にRLUSD融資を開始…返済期限なしの「無期限」商品 - BigGo ファイナンス",
@@ -790,5 +603,214 @@
     "source": "Google News",
     "commodity": "原油",
     "summary": "米国株が週間で-3.16%下落する中、原油は-6%と相対的に大きく売られた。半導体セクターの反発やブロードコムの上昇が報じられているが、全体相場は軟調。"
+  },
+  {
+    "title": "ゴールドマン・サックスが中国金鉱株に「買い」推奨：金価格は2028年に5,600ドルへ回帰、紫金黄金国際の目標株価は170香港ドル - BigGo ファイナンス",
+    "timestamp": "2026-12-14T06:26:00+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "ゴールドマン・サックスが中国金鉱株に買い推奨を発表。2028年の金価格目標を5,600ドルと設定し、紫金黄金国際の目標株価を170香港ドルに設定した。金価格上昇シナリオへの需要期待が背景。"
+  },
+  {
+    "title": "ドル高とFRBのタカ派姿勢を受け、金価格が下落 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+    "timestamp": "2026-12-14T04:00:00+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "ドル高とFRBのタカ派スタンスにより金価格が下落。金は米ドル建て商品であり、ドル高は金の購買力低下を意味する。高金利環境は金のような非利息資産の相対的な魅力を減少させる。"
+  },
+  {
+    "title": "世界の金価格は上昇している。 - Vietnam.vn",
+    "timestamp": "2026-12-14T02:25:00+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "世界的な金価格の上昇トレンドを報じるニュース。具体的な材料や数値が明記されていないため、市場解説・振り返りと考えられる。"
+  },
+  {
+    "title": "「高値から30%下落したが、今が押し目買いの好機？」…金投資はどうすればいい？ - 매일경제",
+    "timestamp": "2026-12-14T02:06:04+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "金が高値から30%下落した局面で、押し目買いの機会について市場参加者が検討している。技術的リバウンドの可能性を探る解説記事。"
+  },
+  {
+    "title": "アーレスティ Research Memo（5）：地金価格転嫁の遅れと中国減速で2027年3月期中間期は営業損失計上 - ｄメニューニュース",
+    "timestamp": "2026-12-13T23:45:00+00:00",
+    "importance": 4,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "金採掘企業アーレスティが2027年3月期中間期に営業損失を計上する見通し。地金価格の転嫁遅延と中国景気減速が主因。金需要の弱材料として作用する可能性がある。"
+  },
+  {
+    "title": "金価格は10年で4.57倍、ドル建ては3.10倍。円安がなければ100万円分の金は312万円にとどまる計算（LIMO） - Yahoo!ニュース",
+    "timestamp": "2026-12-13T20:30:12+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "過去10年の金価格上昇を円建てとドル建てで比較した解説記事。円安の影響を除くと、実際のドル建て上昇率（3.10倍）は円建て上昇率（4.57倍）より低いことを指摘している。"
+  },
+  {
+    "title": "インドネシアのアンタム金地金価格、2026年12月12日は前日比変わらず 買い戻し価格は1グラム222万ルピア（約2万円） - BigGo ファイナンス",
+    "timestamp": "2026-12-13T18:55:00+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "インドネシアのアンタム社の金地金買い戻し価格が1グラム222万ルピア（約2万円）で前日比変わらず。ローカルな価格情報であり、グローバル金価格への直接的な影響は限定的。"
+  },
+  {
+    "title": "本日12月14日の金価格は、激動の取引週を経て推移しています。投資家は慎重に行動し、資金を段階的に分配すべきです。 - Vietnam.vn",
+    "timestamp": "2026-12-14T04:33:20+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "12月14日の金価格は激動の取引週を経て推移している。投資家に対し、慎重な行動と資金の段階的分配が呼びかけられている。具体的な価格変動や新規情報は含まれていない。"
+  },
+  {
+    "title": "世界の金価格は若干下落したが、国内価格はどうだろうか？ - Vietnam.vn",
+    "timestamp": "2026-12-14T03:31:12+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "世界的な金価格が若干下落している。ベトナム国内の金価格動向について言及している解説記事。市場の通常のボラティリティ範囲内の動き。"
+  },
+  {
+    "title": "なぜ原油価格が急落？ 中東紛争が終わっていないのに…この下落の理由と今後の見通し【2026年12月14日】 - 外為どっとコム",
+    "timestamp": "2026-12-14T05:27:51+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "中東紛争が継続中にもかかわらず原油価格が急落している状況について、その下落理由と今後の見通しを解説するコモディティ分析記事。需給バランスやドル高などの複合要因が考えられる。"
+  },
+  {
+    "title": "日本航空など空運株が高い 原油価格下落で - 日本経済新聞",
+    "timestamp": "2026-12-14T04:12:29+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "原油価格下落を受けて日本航空など航空株が買われている。航空業界は燃料費が主要コスト要因であり、原油安は利益改善に直結する。コモディティ市場では供給サイドの実需を示すシグナルとなる。"
+  },
+  {
+    "title": "株価値上がり 半導体関連に買い注文 原油先物価格下落も好感 - NHKニュース",
+    "timestamp": "2026-12-14T03:08:44+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "日本の株価が上昇し、半導体関連銘柄に買い注文が入った。同時に原油先物価格が下落しており、これがリスク資産買いの追い風となっている。株価上昇環境は景気楽観を反映している一方、原油下落は需要懸念または供給増加を示唆。"
+  },
+  {
+    "title": "ホットストック：ＩＮＰＥＸが軟調、原油価格の大幅下落を嫌気 - Reuters",
+    "timestamp": "2026-12-14T02:25:43+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "原油価格の大幅下落を受けてINPEXが軟調に推移している。石油開発・生産企業の収益性悪化が懸念される状況。コモディティ価格と連動する石油関連銘柄の典型的な反応。"
+  },
+  {
+    "title": "原油価格の動向やカナダCPIが相場材料に!? - マネースクエア",
+    "timestamp": "2026-12-14T00:15:00+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "原油価格動向とカナダCPIが相場材料として挙げられている解説記事。具体的な指標発表内容や価格変動を示す情報が不足。マネースクエアによる相場観察・観測の提示。"
+  },
+  {
+    "title": "ＪＡＬ、ＡＮＡＨＤといった空運株が高い、原油価格の下落が追い風に - 株探",
+    "timestamp": "2026-12-14T02:14:00+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "原油価格の下落が航空運送業界のコスト圧縮につながり、JAL・ANAHDなど空運株が買われている。コモディティ投資家にとっては原油需要面での弱含み材料。"
+  },
+  {
+    "title": "中東緊張緩和で原油価格が6%急落…Korean Airは52週高値、LCCは2桁急騰 - BigGo ファイナンス",
+    "timestamp": "2026-12-14T01:35:00+00:00",
+    "importance": 4,
+    "direction": "下落",
+    "event_type": "breaking",
+    "surprise": "high",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "中東の地政学的緊張が緩和され、原油価格が6%の急落を記録。供給途絶リスクの低下により、エネルギー価格の圧力が大きく軽減。航空会社など燃料コスト関連産業に好材料。"
+  },
+  {
+    "title": "日経平均株価 一時1400円以上値上がり AI・半導体関連銘柄に割安感広がる 原油先物価格下落も下支え - TBS NEWS DIG",
+    "timestamp": "2026-12-14T00:28:21+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "日経平均株価が上昇する中で、原油先物価格の下落が相場を下支えしたとの報道。AI・半導体関連銘柄の割安感が買いの主因。原油下落は付随的な好材料として言及されている。"
+  },
+  {
+    "title": "ＩＮＰＥＸが軟調、原油価格の大幅下落を嫌気 - ニューズウィーク日本版",
+    "timestamp": "2026-12-14T02:23:00+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "INPEXが原油価格の大幅下落を受けて株価が軟調となっている。原油価格の下落は既に市場で認識されている事象の反映。"
+  },
+  {
+    "title": "タウテンペの職人たちは生産をストライキせず、DKI州政府は12月15 日から大豆補助金を用意する - VOI.ID",
+    "timestamp": "2026-12-14T03:05:16+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "大豆",
+    "summary": "インドネシアDKI州政府が12月15日から大豆補助金を導入。テンペ職人のストライキ回避により生産継続が確保される。大豆供給安定化により価格圧力が軽減。"
   }
 ]
