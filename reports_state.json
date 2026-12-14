@@ -1,16 +1,5 @@
 [
   {
-    "title": "Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks - Bloomberg.com",
-    "timestamp": "2026-12-11T08:34:55+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "inline",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "原油",
-    "summary": "原油は週間ベースで下落の見通し。船舶攻撃などの地政学リスクが注目される一方で、供給見通しの改善がこれを上回る売り圧力となっている。需給バランスの改善が価格抑制要因として作用している。"
-  },
-  {
     "title": "December WASDE: USDA Raises 2026/27 Corn Ending Stocks 100 Million Bushels to 1.86 Billion - iowafarmbureau.com",
     "timestamp": "2026-12-11T16:45:47+00:00",
     "importance": 3,
@@ -20,39 +9,6 @@
     "source": "WASDE関連",
     "commodity": "トウモロコシ",
     "summary": "USDAの12月WASDE発表でトウモロコシの2026/27年度期末在庫が100百万ブッシェル上方修正され、1.86億ブッシェルとなった。供給増加の見通しは価格下落圧力となるが、修正幅は市場予想の範囲内と判断される。今後の需要動向と作付計画が注視される。"
-  },
-  {
-    "title": "Why Global Corn Stocks Surprised the Trade in the WASDE Report - www.stonex.com",
-    "timestamp": "2026-12-11T13:38:30+00:00",
-    "importance": 3,
-    "direction": "混合",
-    "event_type": "scheduled",
-    "surprise": "high",
-    "source": "WASDE関連",
-    "commodity": "トウモロコシ",
-    "summary": "WASDE報告書において世界的なトウモロコシ在庫が市場予想を上回る数字を示し、市場参加者に驚きを与えた。グローバル供給懸念の緩和が示唆される一方、地域別の在庫分布が不均等であることが価格への複合的な影響をもたらす可能性がある。"
-  },
-  {
-    "title": "Why Global Corn Stocks Surprised the Trade in the WASDE Report - www.stonex.com",
-    "timestamp": "2026-12-11T13:38:30+00:00",
-    "importance": 3,
-    "direction": "混合",
-    "event_type": "scheduled",
-    "surprise": "high",
-    "source": "WASDE関連",
-    "commodity": "コモディティ全般",
-    "summary": "WASDE報告書において世界的なトウモロコシ在庫が市場予想を上回る数字を示し、市場参加者に驚きを与えた。グローバル供給懸念の緩和が示唆される一方、地域別の在庫分布が不均等であることが価格への複合的な影響をもたらす可能性がある。"
-  },
-  {
-    "title": "USA Crude Oil Stocks Rise Over 2MM Barrels Week on Week - Rigzone",
-    "timestamp": "2026-12-11T15:00:00+00:00",
-    "importance": 2,
-    "direction": "下落",
-    "event_type": "scheduled",
-    "surprise": "low",
-    "source": "EIA原油在庫",
-    "commodity": "原油",
-    "summary": "米国の原油在庫が週間ベースで200万バレル以上増加した。EIAの定期発表による在庫増加の報告。在庫積み増しは供給過剰を示唆し、原油価格に下押し圧力となる可能性がある。"
   },
   {
     "title": "OSU Crop Marketing Specialist Todd Hubbs talks December WASDE, Global Grain Supplies, and 2027 Outlook - Oklahoma Farm Report",
@@ -110,50 +66,6 @@
     "summary": "金価格の下落がインド市場の需要を刺激しているという業界レポート。金価格が低下したことでインドの購買力が向上し、同国の金需要が増加傾向を示している。一方、他の主要取引地では活動が沈静化したままで、市場全体では地域的なばらつきが見られている。"
   },
   {
-    "title": "UAE Crude Output Nears Record Following OPEC Exit, Sources Say - EnergyNow",
-    "timestamp": "2026-12-11T08:30:26+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "OPEC関連",
-    "commodity": "原油",
-    "summary": "UAEが2023年1月のOPEC離脱後、原油生産量が過去最高水準に接近している。これはOPEC+ の減産協調体制の弱体化を示唆し、市場が懸念する供給増加圧力が現実化。地政学的リスクと供給構造の大きな転換点となる可能性がある。"
-  },
-  {
-    "title": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes - Reuters",
-    "timestamp": "2026-12-11T14:36:52+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "ウクライナへの攻撃によるロシアの製油所への打撃により、ロシアの石油生産量がソビエト後の最低水準に急落。製油能力の大幅な低下がグローバルな供給逼迫を招き、原油価格の上昇圧力が強まる。ロシアは世界有数の石油生産国であり、この供給減は国際市場に直結する影響を与える。"
-  },
-  {
-    "title": "Sharp decline in China's oil consumption cements last year as demand peak, think tank says - Reuters",
-    "timestamp": "2026-12-11T08:25:56+00:00",
-    "importance": 4,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "high",
-    "source": "Reuters商品ニュース",
-    "commodity": "原油",
-    "summary": "中国の石油消費量が昨年で需要ピークを迎えたとシンクタンクが発表。急激な消費減少は構造的な需要シフトを示唆している。これは過去数十年間の成長トレンドからの転換点を意味し、石油市場の長期需給構造に重大な影響を与える。"
-  },
-  {
-    "title": "Sharp decline in China's oil consumption cements last year as demand peak, think tank says - Reuters",
-    "timestamp": "2026-12-11T08:25:56+00:00",
-    "importance": 4,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "high",
-    "source": "Reuters商品ニュース",
-    "commodity": "コモディティ全般",
-    "summary": "中国の石油消費量が昨年で需要ピークを迎えたとシンクタンクが発表。急激な消費減少は構造的な需要シフトを示唆している。これは過去数十年間の成長トレンドからの転換点を意味し、石油市場の長期需給構造に重大な影響を与える。"
-  },
-  {
     "title": "US stocks end mostly higher and bonds gain as oil drops - Reuters",
     "timestamp": "2026-12-11T23:32:38+00:00",
     "importance": 2,
@@ -187,17 +99,6 @@
     "summary": "米国株式市場が上昇し、債券も買われる中で原油価格が下落。リスク資産と安全資産の同時買いが発生し、原油は供給懸念の緩和を反映。エネルギー価格の軟化はインフレ圧力を緩和し、金利据え置きの可能性を高める。"
   },
   {
-    "title": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude - Bloomberg",
-    "timestamp": "2026-12-11T13:43:00+00:00",
-    "importance": 2,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "low",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "原油",
-    "summary": "サウジアラビア産原油の主要積み出し港である地中海沿岸港湾での荷役作業が再開された。供給途絶に伴う懸念が緩和され、市場への安心感につながる。積み出し再開により原油供給安定化が期待される。"
-  },
-  {
     "title": "Energy Stocks Slide, Airlines Rally as Growth Concerns Hit Oil - Bloomberg",
     "timestamp": "2026-12-11T21:21:17+00:00",
     "importance": 3,
@@ -218,61 +119,6 @@
     "source": "Bloomberg商品ニュース",
     "commodity": "コモディティ全般",
     "summary": "経済成長懸念によって原油価格が下落し、エネルギー株が売却される一方、航空株が上昇している。低油価は航空業界の燃料コスト低下をもたらすため、セクター間での影響が対極的である。成長懸念はドル強化と実質金利の上方圧力をもたらし、金などの非利子生成資産の下落要因となる可能性がある。"
-  },
-  {
-    "title": "IEA Cuts Estimates for Global Oil Supply on Mideast, Russia Wars - Bloomberg",
-    "timestamp": "2026-12-11T09:00:00+00:00",
-    "importance": 4,
-    "direction": "上昇",
-    "event_type": "breaking",
-    "surprise": "high",
-    "source": "Bloomberg商品ニュース",
-    "commodity": "原油",
-    "summary": "IEAが中東・ロシア情勢の緊迫化に伴う地政学リスクを理由に、2024年の世界石油供給見通しを下方修正した。中東紛争激化とロシアへの制裁強化が供給途絶リスクを高め、タイトな需給環境を反映。原油価格は上昇圧力が強まる可能性が高い。"
-  },
-  {
-    "title": "Why Global Corn Stocks Surprised the Trade in the WASDE Report - www.stonex.com",
-    "timestamp": "2026-12-11T15:29:12+00:00",
-    "importance": 3,
-    "direction": "混合",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "WASDE関連",
-    "commodity": "トウモロコシ",
-    "summary": "WASDE報告書において世界的なトウモロコシ在庫が市場予想を上回るサプライズを見せた。グローバル在庫が増加基調となっていることが確認され、供給サイドの懸念が和らぎ相場圧力となっている。ただしタイト地域との地域差が存在し、価格への影響は複合的である。"
-  },
-  {
-    "title": "Why Global Corn Stocks Surprised the Trade in the WASDE Report - www.stonex.com",
-    "timestamp": "2026-12-11T15:29:12+00:00",
-    "importance": 3,
-    "direction": "混合",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "WASDE関連",
-    "commodity": "コモディティ全般",
-    "summary": "WASDE報告書において世界的なトウモロコシ在庫が市場予想を上回るサプライズを見せた。グローバル在庫が増加基調となっていることが確認され、供給サイドの懸念が和らぎ相場圧力となっている。ただしタイト地域との地域差が存在し、価格への影響は複合的である。"
-  },
-  {
-    "title": "US Crude Stocks Rise, Gasoline and Distillate Inventories Fall – EIA - EnergyNow.com",
-    "timestamp": "2026-12-11T08:28:41+00:00",
-    "importance": 2,
-    "direction": "混合",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "EIA原油在庫",
-    "commodity": "原油",
-    "summary": "EIA週間在庫統計において、米国原油在庫が上昇した一方で、ガソリンと留分油（ディスティレート）在庫は低下した。原油在庫の増加は供給圧力を示唆し、精製製品の在庫低下は需要堅調を反映している。両指標の相反する動きは市場心理の混在を表している。"
-  },
-  {
-    "title": "US Crude Stocks Rise, Gasoline and Distillate Inventories Fall – EIA - EnergyNow.com",
-    "timestamp": "2026-12-11T08:28:41+00:00",
-    "importance": 2,
-    "direction": "混合",
-    "event_type": "scheduled",
-    "surprise": "unknown",
-    "source": "EIA原油在庫",
-    "commodity": "コモディティ全般",
-    "summary": "EIA週間在庫統計において、米国原油在庫が上昇した一方で、ガソリンと留分油（ディスティレート）在庫は低下した。原油在庫の増加は供給圧力を示唆し、精製製品の在庫低下は需要堅調を反映している。両指標の相反する動きは市場心理の混在を表している。"
   },
   {
     "title": "Rich Nelson Breaks Down Neutral Wheat Balances, Corn Demand Risks, and Cattle Trade Dynamics - Oklahoma Farm Report",
@@ -438,5 +284,148 @@
     "source": "Bloomberg商品ニュース",
     "commodity": "原油",
     "summary": "アジア株式市場がAI関連の懸念により狭いレンジでの推移が予想されている。AIセクターの不安がリスク資産全般を圧迫し、投資家のセンチメント悪化が続いている。リスク回避姿勢が強まることで、金などの安全資産への需要支援材料となる可能性がある一方、景気減速懸念から原油などリスク資産的コモディティには下押し圧力が作用する可能性がある。"
+  },
+  {
+    "title": "USDA December report shows higher corn stocks, lower wheat prices and tighter cotton supplies - High Plains Journal",
+    "timestamp": "2026-12-14T14:41:18+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Crop Progress/Production",
+    "commodity": "トウモロコシ",
+    "summary": "USDA12月レポートでは、トウモロコシ在庫が予想より増加し価格下押し要因となった一方、小麦価格は低下基調が続いている。コットンについては供給が逼迫しており、相対的に強気相場を維持。穀物全体では供給緩和とエネルギー価格動向が相場を左右する状況。"
+  },
+  {
+    "title": "USDA December report shows higher corn stocks, lower wheat prices and tighter cotton supplies - High Plains Journal",
+    "timestamp": "2026-12-14T14:41:18+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Crop Progress/Production",
+    "commodity": "小麦",
+    "summary": "USDA12月レポートでは、トウモロコシ在庫が予想より増加し価格下押し要因となった一方、小麦価格は低下基調が続いている。コットンについては供給が逼迫しており、相対的に強気相場を維持。穀物全体では供給緩和とエネルギー価格動向が相場を左右する状況。"
+  },
+  {
+    "title": "USDA December report shows higher corn stocks, lower wheat prices and tighter cotton supplies - High Plains Journal",
+    "timestamp": "2026-12-14T14:41:18+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Crop Progress/Production",
+    "commodity": "コットン",
+    "summary": "USDA12月レポートでは、トウモロコシ在庫が予想より増加し価格下押し要因となった一方、小麦価格は低下基調が続いている。コットンについては供給が逼迫しており、相対的に強気相場を維持。穀物全体では供給緩和とエネルギー価格動向が相場を左右する状況。"
+  },
+  {
+    "title": "Saudis Tell OPEC That Crude Production Retreated 12% Last Month - Bloomberg",
+    "timestamp": "2026-12-14T14:09:29+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "high",
+    "source": "OPEC関連",
+    "commodity": "原油",
+    "summary": "サウジアラビアがOPECに対し、先月の原油生産が前月比12%減少したことを報告。12%という大幅な減産は市場予想を超えるサプライズであり、OPECの減産方針が予想以上に厳格に実行されていることを示唆。供給タイト化による上昇圧力が強まる可能性が高い。"
+  },
+  {
+    "title": "Iraq stays in OPEC and seeks higher output despite the regional war | energynews.pro - Howl.Link",
+    "timestamp": "2026-12-14T05:31:47+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "OPEC関連",
+    "commodity": "原油",
+    "summary": "イラクがOPEC加盟を継続し、地域紛争にもかかわらず石油生産量の増加を目指すと表明。同国はOPECの減産合意への参加姿勢を保つ一方で、生産能力の拡大に向けた投資継続の方針を示唆。地政学リスク下での増産志向が、OPECの統一行動との緊張を反映している。"
+  },
+  {
+    "title": "OPEC crude production rises by 447,000 bpd in November - Anadolu Ajansı",
+    "timestamp": "2026-12-14T14:01:42+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "OPEC関連",
+    "commodity": "原油",
+    "summary": "11月のOPEC原油生産量が前月比447,000バレル/日（bpd）増加した。この増加幅は比較的小さく、市場のコンセンサス予想との乖離度が不透明。OPEC加盟国の減産協調の維持状況を示唆する定期レポート。"
+  },
+  {
+    "title": "Iraq rules out OPEC exit as it seeks higher oil production quota - Arab News",
+    "timestamp": "2026-12-14T11:37:38+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "OPEC関連",
+    "commodity": "原油",
+    "summary": "イラクがOPEC脱退を否定し、むしろ石油生産割当の増加を求めている。同国は産油国としての地位強化を目指し、OPECの枠組み内での交渉姿勢を示唆。地政学的リスクや減産合意の不確実性が継続する可能性を示唆。"
+  },
+  {
+    "title": "Russian Crude Oil Output Resumed Decline in November, OPEC Says - Bloomberg",
+    "timestamp": "2026-12-14T13:00:00+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "scheduled",
+    "surprise": "inline",
+    "source": "OPEC関連",
+    "commodity": "原油",
+    "summary": "OPECの月次レポートによると、ロシアの原油生産が11月に再び減少したことが明らかになった。これはロシアの制裁対象となった老朽タンカーの運用制限やメンテナンスの影響を反映している。OPECの減産合意との相互作用で、供給サイドの逼迫感が継続している。"
+  },
+  {
+    "title": "OPEC+ Agrees to Keep November Oil Output Targets Steady - EnergyNow.com",
+    "timestamp": "2026-12-11T23:03:55+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "OPEC関連",
+    "commodity": "原油",
+    "summary": "OPEC+が11月の原油生産目標を据え置くことで合意した。減産も増産も行わない現状維持の決定は市場予想の範囲内。地政学的緊張が継続する中での安定路線維持だが、供給調整の新たな材料には乏しい。"
+  },
+  {
+    "title": "China Copper Smelters Plan Output Cuts as Processing Costs Bite - Bloomberg",
+    "timestamp": "2026-12-14T10:38:22+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "銅",
+    "summary": "中国の銅製錬所が精鉱処理費（TC/RC）の上昇圧力を受けて生産削減を計画している。処理コスト増加により採算性が悪化し、複数の製錬所が減産姿勢を示唆。これは供給側からの銅価格上昇要因となる可能性を示唆。"
+  },
+  {
+    "title": "China Copper Smelters Plan Output Cuts as Processing Costs Bite - Bloomberg",
+    "timestamp": "2026-12-14T10:38:22+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "コモディティ全般",
+    "summary": "中国の銅製錬所が精鉱処理費（TC/RC）の上昇圧力を受けて生産削減を計画している。処理コスト増加により採算性が悪化し、複数の製錬所が減産姿勢を示唆。これは供給側からの銅価格上昇要因となる可能性を示唆。"
+  },
+  {
+    "title": "Palm Oil Swings as Traders Weigh Supply Glut, Demand Outlook - Bloomberg",
+    "timestamp": "2026-12-14T06:38:00+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "大豆",
+    "summary": "パーム油市場はサプライ・グルート（供給過剰）とデマンド見通しのバランスで揺れている。トレーダーは供給過剰圧力と需要見通しの不透明性を天秤にかけており、相場の方向性が定まらない状況。エネルギー・食用油市場全体の需要回復速度が焦点。"
+  },
+  {
+    "title": "Palm Oil Swings as Traders Weigh Supply Glut, Demand Outlook - Bloomberg",
+    "timestamp": "2026-12-14T06:38:00+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "コモディティ全般",
+    "summary": "パーム油市場はサプライ・グルート（供給過剰）とデマンド見通しのバランスで揺れている。トレーダーは供給過剰圧力と需要見通しの不透明性を天秤にかけており、相場の方向性が定まらない状況。エネルギー・食用油市場全体の需要回復速度が焦点。"
   }
 ]
