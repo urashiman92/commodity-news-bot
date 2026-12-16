@@ -922,5 +922,192 @@
     "source": "Reuters商品ニュース",
     "commodity": "原油",
     "summary": "米国の原油在庫が減少したことを受けて原油価格が反発した。同時に海運緊張（おそらく紅海情勢など地政学リスク）も価格支持材料となった。在庫減少は需要堅調または供給制約を示唆し、地政学的リスクプレミアムが上乗せされている状況。"
+  },
+  {
+    "title": "US Oil Inventory Rise Falters - Yahoo Finance",
+    "timestamp": "2026-12-16T15:45:00+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "EIA原油在庫",
+    "commodity": "原油",
+    "summary": "EIAが発表した米国原油在庫統計において、在庫の増加ペースが鈍化したことが報道されている。在庫積み増しの勢いが失速していることは、需要回復または供給調整の可能性を示唆している。ただしタイトルのみで具体的な数値や前週比が不明なため、市場への影響度は限定的と考えられる。"
+  },
+  {
+    "title": "EIA: US crude stocks post first drop in six weeks as exports jump - Quantum Commodity Intelligence",
+    "timestamp": "2026-12-16T16:42:48+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "scheduled",
+    "surprise": "inline",
+    "source": "EIA原油在庫",
+    "commodity": "原油",
+    "summary": "EIAの週間原油在庫統計で6週間ぶりに在庫が減少した。同時に原油輸出が増加しており、米国原油市場の需給バランスが改善傾向を示している。在庫減少は原油価格を支援する要因となるが、市場予想範囲内の変動と見られる。"
+  },
+  {
+    "title": "USDA Considering Changes to Crop Report Release Times - Successful Farming",
+    "timestamp": "2026-12-16T12:17:07+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Crop Progress/Production",
+    "commodity": "小麦",
+    "summary": "USDAが作物レポートの発表時刻の変更を検討している。これは市場参加者のアルゴリズム取引やボラティリティ管理に関する手続き上の調整であり、農産物の需給構造そのものに直接的な影響はない。発表タイミングの変更は取引慣習に影響を与える可能性がある。"
+  },
+  {
+    "title": "USDA Considering Changes to Crop Report Release Times - Successful Farming",
+    "timestamp": "2026-12-16T12:17:07+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Crop Progress/Production",
+    "commodity": "トウモロコシ",
+    "summary": "USDAが作物レポートの発表時刻の変更を検討している。これは市場参加者のアルゴリズム取引やボラティリティ管理に関する手続き上の調整であり、農産物の需給構造そのものに直接的な影響はない。発表タイミングの変更は取引慣習に影響を与える可能性がある。"
+  },
+  {
+    "title": "USDA Considering Changes to Crop Report Release Times - Successful Farming",
+    "timestamp": "2026-12-16T12:17:07+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Crop Progress/Production",
+    "commodity": "大豆",
+    "summary": "USDAが作物レポートの発表時刻の変更を検討している。これは市場参加者のアルゴリズム取引やボラティリティ管理に関する手続き上の調整であり、農産物の需給構造そのものに直接的な影響はない。発表タイミングの変更は取引慣習に影響を与える可能性がある。"
+  },
+  {
+    "title": "USDA Considering Changes to Crop Report Release Times - Successful Farming",
+    "timestamp": "2026-12-16T12:17:07+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Crop Progress/Production",
+    "commodity": "コモディティ全般",
+    "summary": "USDAが作物レポートの発表時刻の変更を検討している。これは市場参加者のアルゴリズム取引やボラティリティ管理に関する手続き上の調整であり、農産物の需給構造そのものに直接的な影響はない。発表タイミングの変更は取引慣習に影響を与える可能性がある。"
+  },
+  {
+    "title": "Improving Sugar Beet Production - USDA (.gov)",
+    "timestamp": "2026-12-16T03:56:00+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Crop Progress/Production",
+    "commodity": "トウモロコシ",
+    "summary": "USDAがテンサイ（砂糖大根）の生産改善に関するレポートを発表。テンサイは米国における重要な糖類供給源であり、生産効率の改善は砂糖市場ならびに関連する飼料用途（搾汁副産物）に影響する。具体的な生産量増加率や作付面積の詳細データは不明。"
+  },
+  {
+    "title": "Improving Sugar Beet Production - USDA (.gov)",
+    "timestamp": "2026-12-16T03:56:00+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Crop Progress/Production",
+    "commodity": "大豆",
+    "summary": "USDAがテンサイ（砂糖大根）の生産改善に関するレポートを発表。テンサイは米国における重要な糖類供給源であり、生産効率の改善は砂糖市場ならびに関連する飼料用途（搾汁副産物）に影響する。具体的な生産量増加率や作付面積の詳細データは不明。"
+  },
+  {
+    "title": "Improving Sugar Beet Production - USDA (.gov)",
+    "timestamp": "2026-12-16T03:56:00+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "scheduled",
+    "surprise": "unknown",
+    "source": "Crop Progress/Production",
+    "commodity": "コモディティ全般",
+    "summary": "USDAがテンサイ（砂糖大根）の生産改善に関するレポートを発表。テンサイは米国における重要な糖類供給源であり、生産効率の改善は砂糖市場ならびに関連する飼料用途（搾汁副産物）に影響する。具体的な生産量増加率や作付面積の詳細データは不明。"
+  },
+  {
+    "title": "Corn Inventories Rise Across Oklahoma, Kansas and Texas While Wheat Stocks Fall - Oklahoma Farm Report",
+    "timestamp": "2026-12-15T14:24:28+00:00",
+    "importance": 2,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "Crop Progress/Production",
+    "commodity": "トウモロコシ",
+    "summary": "オクラホマ、カンザス、テキサス州においてトウモロコシの在庫が増加する一方、小麦の在庫が減少している。この地域別の在庫動向の相違は、両穀物の需給バランスに対する異なるシグナルを発信している。南部平原地域の穀物供給構造に注視が必要。"
+  },
+  {
+    "title": "Corn Inventories Rise Across Oklahoma, Kansas and Texas While Wheat Stocks Fall - Oklahoma Farm Report",
+    "timestamp": "2026-12-15T14:24:28+00:00",
+    "importance": 2,
+    "direction": "混合",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "Crop Progress/Production",
+    "commodity": "小麦",
+    "summary": "オクラホマ、カンザス、テキサス州においてトウモロコシの在庫が増加する一方、小麦の在庫が減少している。この地域別の在庫動向の相違は、両穀物の需給バランスに対する異なるシグナルを発信している。南部平原地域の穀物供給構造に注視が必要。"
+  },
+  {
+    "title": "Justin Benavidez Scott Hutchins | USDA Seeks Public Input on Grain Stocks Dates and Noon Report Times - https://en.edairynews.com/",
+    "timestamp": "2026-12-16T09:44:23+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "Crop Progress/Production",
+    "commodity": "小麦",
+    "summary": "USDAが穀物在庫統計（Grain Stocks）の発表日時と正午レポート（Noon Report）の時間帯について、市場参加者からのパブリックコメントを募集している。これは報告体制の改善や透明性強化に向けた定例的な手続きであり、農産物市場の実需データそのものではなく、統計発表の運営改善に関する行政手続きである。"
+  },
+  {
+    "title": "Justin Benavidez Scott Hutchins | USDA Seeks Public Input on Grain Stocks Dates and Noon Report Times - https://en.edairynews.com/",
+    "timestamp": "2026-12-16T09:44:23+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "Crop Progress/Production",
+    "commodity": "トウモロコシ",
+    "summary": "USDAが穀物在庫統計（Grain Stocks）の発表日時と正午レポート（Noon Report）の時間帯について、市場参加者からのパブリックコメントを募集している。これは報告体制の改善や透明性強化に向けた定例的な手続きであり、農産物市場の実需データそのものではなく、統計発表の運営改善に関する行政手続きである。"
+  },
+  {
+    "title": "Justin Benavidez Scott Hutchins | USDA Seeks Public Input on Grain Stocks Dates and Noon Report Times - https://en.edairynews.com/",
+    "timestamp": "2026-12-16T09:44:23+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "Crop Progress/Production",
+    "commodity": "大豆",
+    "summary": "USDAが穀物在庫統計（Grain Stocks）の発表日時と正午レポート（Noon Report）の時間帯について、市場参加者からのパブリックコメントを募集している。これは報告体制の改善や透明性強化に向けた定例的な手続きであり、農産物市場の実需データそのものではなく、統計発表の運営改善に関する行政手続きである。"
+  },
+  {
+    "title": "Justin Benavidez Scott Hutchins | USDA Seeks Public Input on Grain Stocks Dates and Noon Report Times - https://en.edairynews.com/",
+    "timestamp": "2026-12-16T09:44:23+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "scheduled",
+    "surprise": "low",
+    "source": "Crop Progress/Production",
+    "commodity": "コモディティ全般",
+    "summary": "USDAが穀物在庫統計（Grain Stocks）の発表日時と正午レポート（Noon Report）の時間帯について、市場参加者からのパブリックコメントを募集している。これは報告体制の改善や透明性強化に向けた定例的な手続きであり、農産物市場の実需データそのものではなく、統計発表の運営改善に関する行政手続きである。"
+  },
+  {
+    "title": "The Commodities Feed: Oil under pressure as Persian Gulf supply recovers - ING Think",
+    "timestamp": "2026-12-16T08:07:09+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "inline",
+    "source": "鉱業・金属レポート",
+    "commodity": "原油",
+    "summary": "ペルシャ湾の石油供給が回復する中、原油は売り圧力を受けている。ING Thinkの分析では、地域供給の正常化が市場に供給緩和をもたらし、価格抑制要因となっている。需給バランスの改善が価格下押し圧力となる見通し。"
+  },
+  {
+    "title": "Saudi Oil Loadings Rise Despite Ship-Attack Surge, Images Show - Bloomberg.com",
+    "timestamp": "2026-12-16T15:13:48+00:00",
+    "importance": 3,
+    "direction": "中立",
+    "event_type": "breaking",
+    "surprise": "unknown",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "原油",
+    "summary": "サウジアラビアの石油積み出しが紅海での船舶攻撃の増加にもかかわらず増加していることが衛星画像で確認された。地政学的リスクが高まる中でも供給能力を維持している状況を示しており、市場の供給途絶懸念を軽減する可能性がある。"
   }
 ]
