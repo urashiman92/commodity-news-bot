@@ -1,38 +1,5 @@
 [
   {
-    "title": "地政学的な変動にもかかわらず、金価格は1オンスあたり3,731.24ドルまで下落し、国際機関は2027年までの推移を予測している。 - Vietnam.vn",
-    "timestamp": "2026-12-13T16:14:16+00:00",
-    "importance": 2,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "金価格が1オンス3,731.24ドルまで下落。地政学的リスクがあるにもかかわらず価格は弱含み。国際機関が2027年までの見通しを示唆している。"
-  },
-  {
-    "title": "韓国の金価格、今年20％台下落…KRX金市場開設以来最大 - 조선일보",
-    "timestamp": "2026-12-13T15:34:00+00:00",
-    "importance": 2,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "韓国の金価格が2024年に20%台の下落を記録し、KRX金市場開設以来の最大下落となった。この下落は世界的な金価格低下トレンドの一部であり、地域別市場データとしての報告。"
-  },
-  {
-    "title": "原油価格が急落…2027年の見通しは？｜モーサテサタデー - テレ東BIZ",
-    "timestamp": "2026-12-13T13:00:44+00:00",
-    "importance": 3,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "原油価格が急落している状況についての解説記事。2027年の見通しを含めた相場分析が提示されている。具体的な急落の理由や数値は記事概要では不明。"
-  },
-  {
     "title": "ゴールドマン・サックスが中国金鉱株に「買い」推奨：金価格は2028年に5,600ドルへ回帰、紫金黄金国際の目標株価は170香港ドル - BigGo ファイナンス",
     "timestamp": "2026-12-14T06:26:00+00:00",
     "importance": 3,
@@ -97,17 +64,6 @@
     "source": "Google News",
     "commodity": "金",
     "summary": "過去10年の金価格上昇を円建てとドル建てで比較した解説記事。円安の影響を除くと、実際のドル建て上昇率（3.10倍）は円建て上昇率（4.57倍）より低いことを指摘している。"
-  },
-  {
-    "title": "インドネシアのアンタム金地金価格、2026年12月12日は前日比変わらず 買い戻し価格は1グラム222万ルピア（約2万円） - BigGo ファイナンス",
-    "timestamp": "2026-12-13T18:55:00+00:00",
-    "importance": 1,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "インドネシアのアンタム社の金地金買い戻し価格が1グラム222万ルピア（約2万円）で前日比変わらず。ローカルな価格情報であり、グローバル金価格への直接的な影響は限定的。"
   },
   {
     "title": "本日12月14日の金価格は、激動の取引週を経て推移しています。投資家は慎重に行動し、資金を段階的に分配すべきです。 - Vietnam.vn",
@@ -834,5 +790,126 @@
     "source": "Google News",
     "commodity": "コモディティ全般",
     "summary": "米コモディティ市場で金銀銅と穀物が上昇、エネルギーと大豆が下落。個別商品の方向性がバラバラで、市場内での需給シフトを反映している。"
+  },
+  {
+    "title": "TSX、金価格下落が原油高を相殺し続落で始まる - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+    "timestamp": "2026-12-16T12:22:00+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "TSXが金価格下落により続落で始まった。原油高がポジティブ要因だが、金価格の下げが相殺している。コモディティ相場の短期的な値動きを反映した市場の揺らぎ。"
+  },
+  {
+    "title": "米ドル高の影響で、世界の金価格は1オンスあたり90ドル下落した。 - Vietnam.vn",
+    "timestamp": "2026-12-16T19:43:53+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "米ドル高進行に伴い、金価格が1オンスあたり90ドル下落した。ドル高環境では金のドル建てコストが上昇し、ドル資産への選好が強まるため、金売却圧力が生じる構造的な背景がある。"
+  },
+  {
+    "title": "ニューヨーク金先物市場概況・15日 4日ぶりに反発 - TradingView",
+    "timestamp": "2026-12-15T20:28:05+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "ニューヨーク金先物が4日ぶりに反発した。市場の短期的なテクニカルな動きを示すニュースで、相場振り返りの性質が強い。"
+  },
+  {
+    "title": "【原油価格の高騰】花農家は暖房費節約で生育の遅れを懸念 灯油は値上げ＆暖冬で売り上げ落ち込む - TVer",
+    "timestamp": "2026-12-16T13:11:39+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "原油高に伴う灯油値上げにより、花農家が暖房費節約で生育遅れを懸念。同時に暖冬で灯油需要も減少し売上が落ち込む状況。セクター別の経営課題の報道。"
+  },
+  {
+    "title": "$WTI 原油先物2702 (CL2702.US)$ - Moomoo",
+    "timestamp": "2026-12-16T12:50:25+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "WTI原油先物2702の取引情報が提示されているが、具体的なニュース内容が不明確。価格データのみでは市場への影響判断ができない。"
+  },
+  {
+    "title": "貿易赤字1兆2166億円／11月 原油価格高止まり - 沖縄タイムス社",
+    "timestamp": "2026-12-16T18:57:00+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "日本の11月貿易赤字が1兆2166億円に達し、原油価格の高止まりが主要因として指摘された。エネルギー輸入コスト増加が日本の貿易収支を圧迫している状況が明らかになった。"
+  },
+  {
+    "title": "【原油価格の高騰】花農家は暖房費節約で生育の遅れを懸念 灯油は値上げ＆暖冬で売り上げ落ち込む - 日テレNEWS NNN",
+    "timestamp": "2026-12-16T10:57:00+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "原油価格高騰に伴う灯油値上げと暖冬により、花農家の暖房費コスト増加と灯油販売業者の売上減少が報告されている。これはエネルギー価格上昇の下流への波及効果を示すが、原油市場自体の需給に新情報をもたらさない。"
+  },
+  {
+    "title": "【速報】NY原油先物反発、78.03ドル｜FX・為替ニュース - ザイFX！",
+    "timestamp": "2026-12-16T13:29:00+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "NY原油先物が78.03ドルまで反発した。具体的な材料や前日比の騰落率が示されていない。速報値のみの報道で分析に不十分。"
+  },
+  {
+    "title": "NY外為：ドル一段高、原油価格の反発や安全資産としての米国債買い後退で米長期金利が上昇 執筆 Fisco - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+    "timestamp": "2026-12-16T16:58:00+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "ドル高進行により米長期金利が上昇。原油価格は反発しているがドル高が重石となる可能性。安全資産としての米国債買いが減退し、金利上昇圧力が続いている。"
+  },
+  {
+    "title": "銅価格「史上最高値」1万4875ドルから2カ月半で2割強下落！AI関連株の急落が直撃しても今後の銅相場は底堅いとみる理由 - ダイヤモンド・オンライン",
+    "timestamp": "2026-12-16T19:14:00+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "銅",
+    "summary": "銅が史上最高値1万4875ドルから2カ月半で2割強下落。AI関連株の急落が影響。ただしアナリストは今後の銅相場は底堅いと見通している。"
+  },
+  {
+    "title": "コンゴ、燃料使用を巡り中国系事業者含む45鉱山会社の銅輸出を停止 - BigGo ファイナンス",
+    "timestamp": "2026-12-16T13:35:00+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "high",
+    "source": "Google News",
+    "commodity": "銅",
+    "summary": "コンゴが燃料使用に関する規制強化に伴い、中国系を含む45鉱山会社の銅輸出を停止。世界最大級の銅産出国による突発的な供給制限で、供給逼迫への懸念が急速に高まる。"
   }
 ]
