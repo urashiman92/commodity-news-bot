@@ -44,17 +44,6 @@
     "summary": "サウジアラビアがOPECに対し、先月の原油生産が前月比12%減少したことを報告。12%という大幅な減産は市場予想を超えるサプライズであり、OPECの減産方針が予想以上に厳格に実行されていることを示唆。供給タイト化による上昇圧力が強まる可能性が高い。"
   },
   {
-    "title": "Iraq stays in OPEC and seeks higher output despite the regional war | energynews.pro - Howl.Link",
-    "timestamp": "2026-12-14T05:31:47+00:00",
-    "importance": 3,
-    "direction": "混合",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "OPEC関連",
-    "commodity": "原油",
-    "summary": "イラクがOPEC加盟を継続し、地域紛争にもかかわらず石油生産量の増加を目指すと表明。同国はOPECの減産合意への参加姿勢を保つ一方で、生産能力の拡大に向けた投資継続の方針を示唆。地政学リスク下での増産志向が、OPECの統一行動との緊張を反映している。"
-  },
-  {
     "title": "OPEC crude production rises by 447,000 bpd in November - Anadolu Ajansı",
     "timestamp": "2026-12-14T14:01:42+00:00",
     "importance": 2,
@@ -460,17 +449,6 @@
     "source": "OPEC関連",
     "commodity": "原油",
     "summary": "サウジアラビアがペルシャ湾の石油生産を増加させる一方、ロシアの生産が減少している。サウジの増産はロシア減産をカバーするには不十分な可能性があり、市場の需給バランスに対する相反するシグナルが混在。短期的には原油供給の地域的シフトを反映。"
-  },
-  {
-    "title": "Iraq stays in OPEC and seeks higher output despite the regional war - energynews.pro",
-    "timestamp": "2026-12-14T05:31:47+00:00",
-    "importance": 3,
-    "direction": "混合",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "OPEC関連",
-    "commodity": "原油",
-    "summary": "イラクがOPEC加盟を継続し、地域紛争下でも原油増産を追求する方針を表明。同国はOPEC減産合意の枠組み内での増産を目指しており、供給サイドの複雑性が増す。地政学リスクと増産意欲の相克により、原油市場に上下両方向の圧力が作用する可能性がある。"
   },
   {
     "title": "Saudi Arabia cuts oil production by more than 10% in November - Middle East Online",
@@ -1131,5 +1109,60 @@
     "source": "Bloomberg商品ニュース",
     "commodity": "原油",
     "summary": "OPEC事務局長が、広く予想されている世界的な石油供給過剰見通しを否定。市場では2024年後半から2025年にかけての供給過剰を織り込んでいたが、OPEC指導部は需給バランスが予想より堅調であると主張。この発言は減産継続・積極的なサプライズメッセージとして機能し、原油価格の下値支援材料となる可能性が高い。"
+  },
+  {
+    "title": "Saudi Arabia signals continued uncertainty over OPEC+ output quotas - Oil & Gas 360",
+    "timestamp": "2026-12-15T21:49:45+00:00",
+    "importance": 3,
+    "direction": "混合",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "OPEC関連",
+    "commodity": "原油",
+    "summary": "サウジアラビアがOPEC+の生産割当に関する継続的な不確実性を示唆。減産政策の維持または調整の可能性が言及されており、市場は供給政策の方向性を探っている状況。今後のOPEC+会合での決定内容が原油価格の重要なカタリストとなる見通し。"
+  },
+  {
+    "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
+    "timestamp": "2026-12-17T03:56:50+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "high",
+    "source": "Reuters商品ニュース",
+    "commodity": "原油",
+    "summary": "中東でのタンカー攻撃が懸念されており、原油供給リスクへの懸念から原油価格が上昇を続けている。地政学的リスクが顕在化し、市場が供給途絶のシナリオを織り込み始めている。短期的には供給ショックへの警戒が価格を支えている。"
+  },
+  {
+    "title": "Oil Extends Gain as Iran Tanker Attacks Dampen Supply Optimism - Bloomberg.com",
+    "timestamp": "2026-12-17T05:13:00+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "high",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "原油",
+    "summary": "イランのタンカーへの攻撃が発生し、供給懸念が再燃したことで原油価格が上昇を継続している。地政学的リスクの高まりが、供給の楽観的見通しを打ち消す形で市場に作用。ペルシャ湾での緊張が原油市場の重要な価格ドライバーとなっている。"
+  },
+  {
+    "title": "Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand - Bloomberg.com",
+    "timestamp": "2026-12-17T03:11:00+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "inline",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "銅",
+    "summary": "テック株の上昇が銅需要を下支えし、銅相場が反発を継続している。半導体・エレクトロニクス産業における銅の構造的需要が買い材料となり、相場は堅調推移。ただし詳細な価格水準や上昇幅は報道からは不明。"
+  },
+  {
+    "title": "Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand - Bloomberg.com",
+    "timestamp": "2026-12-17T03:11:00+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "inline",
+    "source": "Bloomberg商品ニュース",
+    "commodity": "コモディティ全般",
+    "summary": "テック株の上昇が銅需要を下支えし、銅相場が反発を継続している。半導体・エレクトロニクス産業における銅の構造的需要が買い材料となり、相場は堅調推移。ただし詳細な価格水準や上昇幅は報道からは不明。"
   }
 ]
