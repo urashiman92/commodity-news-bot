@@ -44,28 +44,6 @@
     "summary": "金が高値から30%下落した局面で、押し目買いの機会について市場参加者が検討している。技術的リバウンドの可能性を探る解説記事。"
   },
   {
-    "title": "アーレスティ Research Memo（5）：地金価格転嫁の遅れと中国減速で2027年3月期中間期は営業損失計上 - ｄメニューニュース",
-    "timestamp": "2026-12-13T23:45:00+00:00",
-    "importance": 4,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "金採掘企業アーレスティが2027年3月期中間期に営業損失を計上する見通し。地金価格の転嫁遅延と中国景気減速が主因。金需要の弱材料として作用する可能性がある。"
-  },
-  {
-    "title": "金価格は10年で4.57倍、ドル建ては3.10倍。円安がなければ100万円分の金は312万円にとどまる計算（LIMO） - Yahoo!ニュース",
-    "timestamp": "2026-12-13T20:30:12+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "金",
-    "summary": "過去10年の金価格上昇を円建てとドル建てで比較した解説記事。円安の影響を除くと、実際のドル建て上昇率（3.10倍）は円建て上昇率（4.57倍）より低いことを指摘している。"
-  },
-  {
     "title": "本日12月14日の金価格は、激動の取引週を経て推移しています。投資家は慎重に行動し、資金を段階的に分配すべきです。 - Vietnam.vn",
     "timestamp": "2026-12-14T04:33:20+00:00",
     "importance": 2,
@@ -132,17 +110,6 @@
     "summary": "原油価格の大幅下落を受けてINPEXが軟調に推移している。石油開発・生産企業の収益性悪化が懸念される状況。コモディティ価格と連動する石油関連銘柄の典型的な反応。"
   },
   {
-    "title": "原油価格の動向やカナダCPIが相場材料に!? - マネースクエア",
-    "timestamp": "2026-12-14T00:15:00+00:00",
-    "importance": 2,
-    "direction": "中立",
-    "event_type": "commentary",
-    "surprise": "unknown",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "原油価格動向とカナダCPIが相場材料として挙げられている解説記事。具体的な指標発表内容や価格変動を示す情報が不足。マネースクエアによる相場観察・観測の提示。"
-  },
-  {
     "title": "ＪＡＬ、ＡＮＡＨＤといった空運株が高い、原油価格の下落が追い風に - 株探",
     "timestamp": "2026-12-14T02:14:00+00:00",
     "importance": 2,
@@ -163,17 +130,6 @@
     "source": "Google News",
     "commodity": "原油",
     "summary": "中東の地政学的緊張が緩和され、原油価格が6%の急落を記録。供給途絶リスクの低下により、エネルギー価格の圧力が大きく軽減。航空会社など燃料コスト関連産業に好材料。"
-  },
-  {
-    "title": "日経平均株価 一時1400円以上値上がり AI・半導体関連銘柄に割安感広がる 原油先物価格下落も下支え - TBS NEWS DIG",
-    "timestamp": "2026-12-14T00:28:21+00:00",
-    "importance": 2,
-    "direction": "下落",
-    "event_type": "commentary",
-    "surprise": "low",
-    "source": "Google News",
-    "commodity": "原油",
-    "summary": "日経平均株価が上昇する中で、原油先物価格の下落が相場を下支えしたとの報道。AI・半導体関連銘柄の割安感が買いの主因。原油下落は付随的な好材料として言及されている。"
   },
   {
     "title": "ＩＮＰＥＸが軟調、原油価格の大幅下落を嫌気 - ニューズウィーク日本版",
@@ -911,5 +867,137 @@
     "source": "Google News",
     "commodity": "銅",
     "summary": "コンゴが燃料使用に関する規制強化に伴い、中国系を含む45鉱山会社の銅輸出を停止。世界最大級の銅産出国による突発的な供給制限で、供給逼迫への懸念が急速に高まる。"
+  },
+  {
+    "title": "Gold Price on 01 December 2026 - Gold Price",
+    "timestamp": "2026-12-16T14:27:50+00:00",
+    "importance": 1,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "2026年12月1日の金価格に関する情報提供記事。具体的な価格データや市場材料が不明。日付が未来であり、現時点での予測記事と推測される。"
+  },
+  {
+    "title": "金価格は10年で4.57倍、ドル建ては3.10倍。円安がなければ100万円分の金は312万円にとどまる計算（LIMO） - Yahoo!ニュース",
+    "timestamp": "2026-12-16T10:44:00+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "過去10年間の金価格上昇を円建てとドル建てで比較した解説記事。円安の影響を除くと、金の実質的な価格上昇幅はドル建ての3.10倍に留まることを指摘。"
+  },
+  {
+    "title": "ニューヨーク金先物市場概況・16日 大幅反落 - TradingView",
+    "timestamp": "2026-12-16T20:28:05+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "ニューヨーク金先物市場が16日に大幅反落した。具体的な要因は記事の要約文からは不明。市場の振り返り・解説記事と判定される。"
+  },
+  {
+    "title": "ニューヨーク原油・金先物市場概況（16日）原油は反発 - Moomoo",
+    "timestamp": "2026-12-16T22:12:14+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "ニューヨーク原油先物が前日比で反発した市場概況の報道。金先物を含む商品市場の日々の値動きを伝えるルーチン記事。具体的な材料や数値が不明。"
+  },
+  {
+    "title": "2026年12月17日の金価格：世界の金価格が下落、SJCは変化を待つ。 - Vietnam.vn",
+    "timestamp": "2026-12-17T01:16:09+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "世界の金価格が下落している状況を伝えるコモディティニュース。ベトナムのSJC金価格は市場の変動を観察中。既知の価格調整の報告。"
+  },
+  {
+    "title": "2026年12月17日現在の金価格：SJC金価格は横ばい、世界の金価格は米ドルの影響で下落圧力にさらされている。 - Vietnam.vn",
+    "timestamp": "2026-12-17T01:10:11+00:00",
+    "importance": 2,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "金",
+    "summary": "ベトナムのSJC金価格は横ばいだが、世界市場は米ドル強化による下落圧力を受けている。ドル高が金価格の重しになっており、相場環境は弱気気味。"
+  },
+  {
+    "title": "原油先物3％上昇、湾岸地域で複数のタンカー攻撃 米在庫も予想外の減少 - Reuters",
+    "timestamp": "2026-12-16T20:52:43+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "high",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "湾岸地域での複数タンカー攻撃による供給懸念と米原油在庫の予想外の減少により、原油先物が3％上昇。地政学的リスク顕在化に加え、需給引き締まりシグナルが確認された。"
+  },
+  {
+    "title": "原油先物3％上昇、湾岸地域で複数のタンカー攻撃 米在庫も予想外の減少 - ニューズウィーク日本版",
+    "timestamp": "2026-12-16T20:52:00+00:00",
+    "importance": 4,
+    "direction": "上昇",
+    "event_type": "breaking",
+    "surprise": "high",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "湾岸地域でのタンカー攻撃による供給リスク懸念と米原油在庫の予想外の減少により、原油先物が3%上昇。地政学的緊張と需給逼迫の双方が価格を押し上げた。"
+  },
+  {
+    "title": "11月貿易赤字1兆2166億円 原油価格高止まり響く - 聖教新聞",
+    "timestamp": "2026-12-16T20:03:41+00:00",
+    "importance": 3,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "11月の日本の貿易赤字が1兆2166億円に達した。原油価格の高止まりがエネルギー輸入増加の主要因として響いている。これは既知のトレンドを確認する統計発表。"
+  },
+  {
+    "title": "NY外為：ドル一段高、原油価格の反発や安全資産としての米国債買い後退で米長期金利が上昇 - ザイFX！",
+    "timestamp": "2026-12-16T17:07:00+00:00",
+    "importance": 3,
+    "direction": "下落",
+    "event_type": "commentary",
+    "surprise": "low",
+    "source": "Google News",
+    "commodity": "原油",
+    "summary": "ドル高進行により米長期金利が上昇。原油価格の反発にもかかわらず、安全資産志向の後退がドル買いを加速。ドル高は原油（ドル建て商品）の価格下押し要因となる。"
+  },
+  {
+    "title": "商品市場概況：原油高、銅価格反発、金安 - Moomoo",
+    "timestamp": "2026-12-16T23:04:17+00:00",
+    "importance": 2,
+    "direction": "上昇",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "銅",
+    "summary": "商品市場全体の日次サマリー。銅価格が反発し、原油は堅調、金は軟調という複数商品の価格動向を並記したもの。具体的な数値やドライバーの詳細は不明。"
+  },
+  {
+    "title": "米コモディティー市場－原油、ガソリン、天然ガス、大豆が上昇 金、銀、銅、トウモロコシ、小麦が下落(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+    "timestamp": "2026-12-16T23:29:03+00:00",
+    "importance": 2,
+    "direction": "中立",
+    "event_type": "commentary",
+    "surprise": "unknown",
+    "source": "Google News",
+    "commodity": "コモディティ全般",
+    "summary": "米コモディティ市場で上昇品目（原油、ガソリン、天然ガス、大豆）と下落品目（金、銀、銅、トウモロコシ、小麦）が混在。エネルギーと穀物で異なる方向性を示している相場の振り返り。"
   }
 ]
